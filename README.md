@@ -6,8 +6,8 @@
 | --- | --- | --- |
 | Vendor ratings | 137 | One product assessed against one accessibility requirement per row |
 | Government ratings | 0 | Government edition rows within the ratings above |
-| Issue leads | 400 | Public tickets that may need investigation |
-| Tickets without a candidate check | 265 | We cannot yet tell which requirement to investigate |
+| Issue leads | 636 | Public tickets that may need investigation |
+| Tickets without a candidate check | 418 | We cannot yet tell which requirement to investigate |
 | Independent task tests | 0 | Approved reproductions with synthetic inputs |
 | Ratings linked to tests | 0 | Exact report rows with an approved test for review |
 | Sources with collection failures | 4 | Inspect coverage before relying on older evidence |
@@ -20,7 +20,7 @@ Use this index to check vendor statements, public issue histories and known limi
 
 ## What the sources cover
 
-The catalog contains 137 vendor criterion rows across 2 mapped reports. The issue index contains 400 public GitHub records. One issue may describe several barriers. Counts measure sampled tickets, not people or verified failures.
+The catalog contains 137 vendor criterion rows across 2 mapped reports. The issue index contains 636 public GitHub records. One issue may describe several barriers. Counts measure sampled tickets, not people or verified failures.
 
 - [Commercial and government reports, coverage gaps and vendor claims](VPAT_GAP_TRACKER.md)
 - [Accessibility issues, source links and closure history](A11Y_TRACKER.md)
@@ -29,12 +29,12 @@ The catalog contains 137 vendor criterion rows across 2 mapped reports. The issu
 
 ## Public issue sample
 
-Collection time in UTC · 2026-12-23T03:44:34Z
+Collection time in UTC · 2026-12-23T18:13:45Z
 
 | Project | Indexed | Open | Bot closures | Unresolved manual closures | Unknown |
 | --- | --- | --- | --- | --- | --- |
-| Claude Code | 163 | 63 | 0 | 0 | 100 |
-| OpenAI Codex | 174 | 118 | 0 | 5 | 50 |
+| Claude Code | 311 | 98 | 18 | 0 | 194 |
+| OpenAI Codex | 262 | 192 | 0 | 9 | 58 |
 | Gemini CLI | 63 | 0 | 4 | 6 | 44 |
 
 The index also retains duplicates and claimed fixes separately. A closed ticket does not establish remediation. Check the source table for sampling limits and date coverage. Only the designated auditor verifies a fix.
