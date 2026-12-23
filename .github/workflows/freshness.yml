@@ -1,0 +1,33 @@
+name: Check evidence freshness
+on:
+  schedule:
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Report missing or stale captures
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          now=dt.datetime.now(dt.timezone.utc)
+          issues=json.load(open("a11y_audit_state.json"))
+          checks=json.load(open("public-acr.json"))["checks"]
+          if len(checks)<6 or not issues["issues"]:
+              raise SystemExit("Missing source inventory")
+          times=[issues["checked_at"]]+[x["checkedAt"] for x in checks]
+          for stamp in times:
+              age=now-dt.datetime.fromisoformat(stamp.replace("Z","+00:00"))
+              if age.total_seconds() < 0 or age > dt.timedelta(hours=30):
+                  raise SystemExit("Capture out of date. Check daily run and last good snapshot.")
+          for check in checks:
+              if check["status"]!="checked":
+                  print("::warning::Review source availability for",check["platform"])
+          PY

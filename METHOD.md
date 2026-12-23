@@ -18,3 +18,5 @@ A vendor row is a transcription for the named product and edition. The product d
 ## Corrections
 
 Reference the public repository, issue number, product version, report locator and conflicting evidence. Avoid personal or confidential data. A disputed entry requires human review. A change in a ticket's status cannot certify remediation. Only the designated auditor can approve scoped resolution.
+
+A separate read-only check runs at 18:17 UTC. It fails if an inventory is missing or a collection timestamp is over 30 hours old. A timely check can still report individual vendor outages. See the Actions warnings and the source status table. The date of an attempt is distinct from the publication date of a report.

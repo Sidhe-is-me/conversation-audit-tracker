@@ -74,3 +74,18 @@ class Defects(unittest.TestCase):
             with self.assertRaises(d.Unavailable):
                 d.run({})
             self.assertEqual(d.inspect(self.row)["timeline"],"unavailable")
+
+    def test_two_day_replay(self):
+        cursors={r:{name:{"through":EARLIER} for name in d.QUERIES} for r in d.REPOS}
+        day1=dict(self.row,state="OPEN",closed_at=None)
+        first=d.bundle(EARLIER,{}, {d.key(day1):day1},cursors,{})
+        day2=d.classify(self.row,[dict(event="commented",user=self.bot["actor"],body="stale"),self.bot])
+        before=json.dumps(first)
+        second=d.bundle(NOW,first,{d.key(day2):day2},cursors,{REPO:["ui"]})
+        self.assertEqual(second["issues"][0]["state"],"BOT_SWEPT")
+        self.assertEqual(second["delta"]["newly_closed"],[day2["url"]])
+        self.assertEqual(second["sources"][0]["status"],"partial")
+        self.assertEqual(before,json.dumps(first))
+        replay=d.bundle(NOW,second,{d.key(day2):day2},cursors,{})
+        self.assertFalse(replay["delta"]["newly_closed"])
+        self.assertEqual(replay["issues"],second["issues"])
