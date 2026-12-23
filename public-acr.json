@@ -1,0 +1,1321 @@
+{
+  "schema": 1,
+  "reports": [
+    {
+      "platform": "ChatGPT",
+      "edition": "commercial",
+      "product": "ChatGPT Enterprise and Edu · web and mobile",
+      "title": "Voluntary Product Accessibility Template® (VPAT®)",
+      "url": "https://trust.openai.com/",
+      "dated": null,
+      "status": "request",
+      "note": "OpenAI lists an evaluation for ChatGPT web and mobile. Request the report for the relevant client, plan and version. No public ratings confirmed.",
+      "sha256": null,
+      "announced": null,
+      "surface": "web and mobile",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "ChatGPT",
+      "edition": "government",
+      "product": "ChatGPT Gov",
+      "title": "ChatGPT Gov · report unverified",
+      "url": "https://openai.com/global-affairs/introducing-chatgpt-gov/",
+      "dated": null,
+      "status": "unavailable",
+      "note": "No public Gov-specific report located. Obtain the ACR for the agency deployment from the vendor or contracting office.",
+      "sha256": null,
+      "announced": null,
+      "surface": "unspecified",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Claude",
+      "edition": "commercial",
+      "product": "Claude.ai Enterprise (web)",
+      "title": "[Anthropic] VPAT - Accessibility Conformance Report (ACR) - Claude.ai Enterprise (web)",
+      "url": "https://trust.anthropic.com/resources",
+      "dated": null,
+      "status": "listed",
+      "note": "April 2026. Replaces the December 2025 report. Published in the Trust Center. Criterion ratings await source review.",
+      "sha256": null,
+      "announced": "2026-04-24",
+      "surface": "web",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Claude",
+      "edition": "commercial",
+      "product": "Claude Enterprise Desktop app",
+      "title": "[Anthropic] VPAT - Accessibility Conformance Report (ACR) - Claude Enterprise Desktop app",
+      "url": "https://trust.anthropic.com/resources",
+      "dated": null,
+      "status": "listed",
+      "note": "Assessed November 2026. WCAG 2.2 A and AA. Published in the Trust Center. Criterion ratings await source review.",
+      "sha256": null,
+      "announced": "2026-12-12",
+      "surface": "desktop",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Claude",
+      "edition": "commercial",
+      "product": "Claude Enterprise Android app",
+      "title": "[Anthropic] VPAT - Accessibility Conformance Report (ACR) - Claude Enterprise Android app",
+      "url": "https://trust.anthropic.com/resources",
+      "dated": null,
+      "status": "listed",
+      "note": "May 2026. Android only. Published in the Trust Center. Criterion ratings await source review.",
+      "sha256": null,
+      "announced": "2026-06-02",
+      "surface": "android",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Claude",
+      "edition": "commercial",
+      "product": "Claude Enterprise iOS app",
+      "title": "[Anthropic] VPAT - Accessibility Conformance Report (ACR) - Claude Enterprise iOS app",
+      "url": "https://trust.anthropic.com/resources",
+      "dated": null,
+      "status": "listed",
+      "note": "May 2026. iOS only. Published in the Trust Center. Criterion ratings await source review.",
+      "sha256": null,
+      "announced": "2026-05-20",
+      "surface": "ios",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Claude",
+      "edition": "commercial",
+      "product": "Claude Code CLI",
+      "title": "[Anthropic] VPAT - Accessibility Conformance Report (ACR) - Claude Code CLI",
+      "url": "https://trust.anthropic.com/resources",
+      "dated": null,
+      "status": "listed",
+      "note": "October 2026. Command line only. WCAG 2.2 A and AA. Published in the Trust Center. Criterion ratings await source review.",
+      "sha256": null,
+      "announced": "2026-10-06",
+      "surface": "cli",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Claude",
+      "edition": "government",
+      "product": "Claude for Government Desktop app",
+      "title": "[Anthropic] VPAT - Accessibility Conformance Report (ACR) - Claude for Government Desktop app",
+      "url": "https://trust.anthropic.com/resources",
+      "dated": null,
+      "status": "listed",
+      "note": "Assessed November 2026. International Edition covering WCAG 2.2 A and AA and Revised Section 508. Published in the Trust Center. Criterion ratings await source review.",
+      "sha256": null,
+      "announced": "2026-12-12",
+      "surface": "desktop",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Claude",
+      "edition": "government",
+      "product": "Claude for Government Admin Console",
+      "title": "[Anthropic] VPAT - Accessibility Conformance Report (ACR) - Claude for Government Admin Console",
+      "url": "https://trust.anthropic.com/resources",
+      "dated": null,
+      "status": "listed",
+      "note": "Assessed November 2026. International Edition covering WCAG 2.2 A and AA and Revised Section 508. Published in the Trust Center. Criterion ratings await source review.",
+      "sha256": null,
+      "announced": "2026-12-12",
+      "surface": "admin console",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Claude",
+      "edition": "government",
+      "product": "Claude for Government web chat",
+      "title": "Government web chat · scope unverified",
+      "url": "https://trust.anthropic.com/resources",
+      "dated": null,
+      "status": "unavailable",
+      "note": "No separate government web chat ACR identified. Confirm coverage before applying a desktop, administration or commercial web report.",
+      "sha256": null,
+      "announced": null,
+      "surface": "web",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Perplexity",
+      "edition": "commercial",
+      "product": "Perplexity Enterprise Pro",
+      "title": "Perplexity Enterprise Pro · report unverified",
+      "url": "https://trust.perplexity.ai/resources",
+      "dated": null,
+      "status": "unavailable",
+      "note": "No matching ACR found in the public resource list. Ask for an edition-specific report. Security assessments do not establish accessibility conformance.",
+      "sha256": null,
+      "announced": null,
+      "surface": "unspecified",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Perplexity",
+      "edition": "government",
+      "product": "Perplexity Enterprise Pro for Government",
+      "title": "Perplexity Enterprise Pro for Government · report unverified",
+      "url": "https://trust.perplexity.ai/resources",
+      "dated": null,
+      "status": "unavailable",
+      "note": "No matching ACR found in the public resource list. Ask for an edition-specific report. Security assessments do not establish accessibility conformance.",
+      "sha256": null,
+      "announced": null,
+      "surface": "unspecified",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Gemini",
+      "edition": "commercial",
+      "product": "Gemini in Workspace · web",
+      "title": "Gemini in Workspace Accessibility Conformance Report",
+      "url": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "dated": "2025-10-08",
+      "status": "published",
+      "note": "Workspace integration only. Confirm the tested feature and host app. Exclude standalone Gemini, Education and government deployments. WCAG 2.1 A and AA. AAA was not evaluated.",
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "announced": null,
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "reviewedOn": "2026-12-22",
+      "vpat": "2.5Rev",
+      "build": null,
+      "environment": "Chrome, NVDA, Workspace web integration",
+      "flags": null,
+      "rows": {
+        "1.1.1": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 7.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 7"
+        },
+        "1.2.1": {
+          "rating": "Not Applicable",
+          "remarks": "Workspace web, p. 8.",
+          "sourceRating": "Not Applicable",
+          "locator": "p. 8"
+        },
+        "1.2.2": {
+          "rating": "Not Applicable",
+          "remarks": "Workspace web, p. 8.",
+          "sourceRating": "Not Applicable",
+          "locator": "p. 8"
+        },
+        "1.2.3": {
+          "rating": "Not Applicable",
+          "remarks": "Workspace web, p. 9.",
+          "sourceRating": "Not Applicable",
+          "locator": "p. 9"
+        },
+        "1.3.1": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 9.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 9"
+        },
+        "1.3.2": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 12.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 12"
+        },
+        "1.3.3": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 13.",
+          "sourceRating": "Supports",
+          "locator": "p. 13"
+        },
+        "1.4.1": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 14.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 14"
+        },
+        "1.4.2": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 14.",
+          "sourceRating": "Supports",
+          "locator": "p. 14"
+        },
+        "2.1.1": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 15.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 15"
+        },
+        "2.1.2": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 16.",
+          "sourceRating": "Supports",
+          "locator": "p. 16"
+        },
+        "2.1.4": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 16.",
+          "sourceRating": "Supports",
+          "locator": "p. 16"
+        },
+        "2.2.1": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 17.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 17"
+        },
+        "2.2.2": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 17.",
+          "sourceRating": "Supports",
+          "locator": "p. 17"
+        },
+        "2.3.1": {
+          "rating": "Not Applicable",
+          "remarks": "Workspace web, p. 18.",
+          "sourceRating": "Not Applicable",
+          "locator": "p. 18"
+        },
+        "2.4.1": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 19.",
+          "sourceRating": "Supports",
+          "locator": "p. 19"
+        },
+        "2.4.2": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 19.",
+          "sourceRating": "Supports",
+          "locator": "p. 19"
+        },
+        "2.4.3": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 20.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 20"
+        },
+        "2.4.4": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 22.",
+          "sourceRating": "Supports",
+          "locator": "p. 22"
+        },
+        "2.5.1": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 22.",
+          "sourceRating": "Supports",
+          "locator": "p. 22"
+        },
+        "2.5.2": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 23.",
+          "sourceRating": "Supports",
+          "locator": "p. 23"
+        },
+        "2.5.3": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 23.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 23"
+        },
+        "2.5.4": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 24.",
+          "sourceRating": "Supports",
+          "locator": "p. 24"
+        },
+        "3.1.1": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 24.",
+          "sourceRating": "Supports",
+          "locator": "p. 24"
+        },
+        "3.2.1": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 25.",
+          "sourceRating": "Supports",
+          "locator": "p. 25"
+        },
+        "3.2.2": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 26.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 26"
+        },
+        "3.3.1": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 26. Some error messages fail to identify the affected field or associate it programmatically.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 26"
+        },
+        "3.3.2": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 28.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 28"
+        },
+        "4.1.1": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 29.",
+          "sourceRating": "Supports",
+          "locator": "p. 29"
+        },
+        "4.1.2": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 29.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 29"
+        },
+        "1.2.4": {
+          "rating": "Not Applicable",
+          "remarks": "Workspace web, p. 37.",
+          "sourceRating": "Not Applicable",
+          "locator": "p. 37"
+        },
+        "1.2.5": {
+          "rating": "Not Applicable",
+          "remarks": "Workspace web, p. 37.",
+          "sourceRating": "Not Applicable",
+          "locator": "p. 37"
+        },
+        "1.3.4": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 38.",
+          "sourceRating": "Supports",
+          "locator": "p. 38"
+        },
+        "1.3.5": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 38.",
+          "sourceRating": "Supports",
+          "locator": "p. 38"
+        },
+        "1.4.3": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 39.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 39"
+        },
+        "1.4.4": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 40.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 40"
+        },
+        "1.4.5": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 41.",
+          "sourceRating": "Supports",
+          "locator": "p. 41"
+        },
+        "1.4.10": {
+          "rating": "Does Not Support",
+          "remarks": "Workspace web, p. 41.",
+          "sourceRating": "Does not Support",
+          "locator": "p. 41"
+        },
+        "1.4.11": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 43.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 43"
+        },
+        "1.4.12": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 45.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 45"
+        },
+        "1.4.13": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 45.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 45"
+        },
+        "2.4.5": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 46.",
+          "sourceRating": "Supports",
+          "locator": "p. 46"
+        },
+        "2.4.6": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 47.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 47"
+        },
+        "2.4.7": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 48.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 48"
+        },
+        "3.1.2": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 49.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 49"
+        },
+        "3.2.3": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 50.",
+          "sourceRating": "Supports",
+          "locator": "p. 50"
+        },
+        "3.2.4": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 50.",
+          "sourceRating": "Supports",
+          "locator": "p. 50"
+        },
+        "3.3.3": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 51. Some Chat fields omit instructions for correcting errors.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 51"
+        },
+        "3.3.4": {
+          "rating": "Supports",
+          "remarks": "Workspace web, p. 51. The report describes reversibility, checks or confirmation for covered transactions.",
+          "sourceRating": "Supports",
+          "locator": "p. 51"
+        },
+        "4.1.3": {
+          "rating": "Partially Supports",
+          "remarks": "Workspace web, p. 52. Screen readers can miss status updates in Docs, Chat, Gmail and Drive.",
+          "sourceRating": "Partially Supports",
+          "locator": "p. 52"
+        }
+      }
+    },
+    {
+      "platform": "Gemini",
+      "edition": "commercial",
+      "product": "Standalone Gemini · web",
+      "title": "Request the applicable ACR",
+      "url": "https://accessibility.google/accessibility-conformance-reports/",
+      "dated": null,
+      "status": "request",
+      "note": "No matching standalone commercial ACR confirmed. Ask Google for the precise product and release.",
+      "sha256": null,
+      "announced": null,
+      "surface": "web",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Gemini",
+      "edition": "government",
+      "product": "Gemini · government deployment",
+      "title": "Request the applicable ACR",
+      "url": "https://accessibility.google/accessibility-conformance-reports/",
+      "dated": null,
+      "status": "request",
+      "note": "No separate government ACR verified. Ask Google to confirm coverage for the purchased service.",
+      "sha256": null,
+      "announced": null,
+      "surface": "unspecified",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "edition": "commercial",
+      "product": "Microsoft Copilot · web",
+      "title": "Microsoft Accessibility Conformance Report · WCAG 2.2 Edition",
+      "url": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "dated": "2026-10-06",
+      "status": "published",
+      "note": "Continuous web release. Confirm tenant, date and workflow. No government-specific coverage assumed. AAA rows are marked as reported.",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "announced": null,
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "reviewedOn": "2026-12-22",
+      "vpat": "2.5",
+      "build": "Continuous release",
+      "environment": null,
+      "flags": null,
+      "rows": {
+        "1.1.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 2"
+        },
+        "1.2.1": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 2 row 3"
+        },
+        "1.2.2": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 2 row 4"
+        },
+        "1.2.3": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 2 row 5"
+        },
+        "1.3.1": {
+          "rating": "Partially Supports",
+          "remarks": "Cowork screen readers may miss instructions, text formatting or Word preview content.",
+          "sourceRating": "Partially Supports",
+          "locator": "Table 2 row 6"
+        },
+        "1.3.2": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 7"
+        },
+        "1.3.3": {
+          "rating": "Partially Supports",
+          "remarks": "Left navigation uses inconsistent visual selection cues.",
+          "sourceRating": "Partially Supports",
+          "locator": "Table 2 row 8"
+        },
+        "1.4.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 9"
+        },
+        "1.4.2": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 2 row 10"
+        },
+        "2.1.1": {
+          "rating": "Partially Supports",
+          "remarks": "Keyboard users may have difficulty leaving side-by-side Office documents.",
+          "sourceRating": "Partially Supports",
+          "locator": "Table 2 row 11"
+        },
+        "2.1.2": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 12"
+        },
+        "2.1.4": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 2 row 13"
+        },
+        "2.2.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 14"
+        },
+        "2.2.2": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 15"
+        },
+        "2.3.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 16"
+        },
+        "2.4.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 17"
+        },
+        "2.4.2": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 18"
+        },
+        "2.4.3": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 19"
+        },
+        "2.4.4": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 20"
+        },
+        "2.5.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 21"
+        },
+        "2.5.2": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 22"
+        },
+        "2.5.3": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 23"
+        },
+        "2.5.4": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 2 row 24"
+        },
+        "3.1.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 25"
+        },
+        "3.2.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 26"
+        },
+        "3.2.2": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 27"
+        },
+        "3.2.6": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 28"
+        },
+        "3.3.1": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 29"
+        },
+        "3.3.2": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 30"
+        },
+        "3.3.7": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 2 row 31"
+        },
+        "4.1.1": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 2 row 32"
+        },
+        "4.1.2": {
+          "rating": "Partially Supports",
+          "remarks": "Nested controls may disrupt screen reader output in slide content.",
+          "sourceRating": "Partially Supports",
+          "locator": "Table 2 row 33"
+        },
+        "1.2.4": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 3 row 2"
+        },
+        "1.2.5": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 3 row 3"
+        },
+        "1.3.4": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 4"
+        },
+        "1.3.5": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 5"
+        },
+        "1.4.3": {
+          "rating": "Partially Supports",
+          "remarks": "Some count text may have insufficient contrast in Cowork or Word previews.",
+          "sourceRating": "Partially Supports",
+          "locator": "Table 3 row 6"
+        },
+        "1.4.4": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 7"
+        },
+        "1.4.5": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 8"
+        },
+        "1.4.10": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 9"
+        },
+        "1.4.11": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 10"
+        },
+        "1.4.12": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 11"
+        },
+        "1.4.13": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 12"
+        },
+        "2.4.5": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 13"
+        },
+        "2.4.6": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 14"
+        },
+        "2.4.7": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 15"
+        },
+        "2.4.11": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 16"
+        },
+        "2.5.7": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 17"
+        },
+        "2.5.8": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 18"
+        },
+        "3.1.2": {
+          "rating": "Not Applicable",
+          "remarks": "",
+          "sourceRating": "Not Applicable",
+          "locator": "Table 3 row 19"
+        },
+        "3.2.3": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 20"
+        },
+        "3.2.4": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 21"
+        },
+        "3.3.3": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 22"
+        },
+        "3.3.4": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 23"
+        },
+        "3.3.8": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 24"
+        },
+        "4.1.3": {
+          "rating": "Supports",
+          "remarks": "",
+          "sourceRating": "Supports",
+          "locator": "Table 3 row 25"
+        },
+        "1.2.6": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 2"
+        },
+        "1.2.7": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 3"
+        },
+        "1.2.8": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 4"
+        },
+        "1.2.9": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 5"
+        },
+        "1.3.6": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 6"
+        },
+        "1.4.6": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 7"
+        },
+        "1.4.7": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 8"
+        },
+        "1.4.8": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 9"
+        },
+        "1.4.9": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 10"
+        },
+        "2.1.3": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 11"
+        },
+        "2.2.3": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 12"
+        },
+        "2.2.4": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 13"
+        },
+        "2.2.5": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 14"
+        },
+        "2.2.6": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 15"
+        },
+        "2.3.2": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 16"
+        },
+        "2.3.3": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 17"
+        },
+        "2.4.8": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 18"
+        },
+        "2.4.9": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 19"
+        },
+        "2.4.10": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 20"
+        },
+        "2.4.12": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 21"
+        },
+        "2.4.13": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 22"
+        },
+        "2.5.5": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 23"
+        },
+        "2.5.6": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 24"
+        },
+        "3.1.3": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 25"
+        },
+        "3.1.4": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 26"
+        },
+        "3.1.5": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 27"
+        },
+        "3.1.6": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 28"
+        },
+        "3.2.5": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 29"
+        },
+        "3.3.5": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 30"
+        },
+        "3.3.6": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 31"
+        },
+        "3.3.9": {
+          "rating": "Not Evaluated",
+          "remarks": "",
+          "sourceRating": "Not Evaluated",
+          "locator": "Table 4 row 32"
+        }
+      }
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "edition": "government",
+      "product": "Copilot · US government cloud",
+      "title": "Request the applicable ACR",
+      "url": "https://aka.ms/AccessibilityReports",
+      "dated": null,
+      "status": "request",
+      "note": "No deployment-specific ACR confirmed for GCC, GCC High or DoD. Ask Microsoft’s enterprise Disability Answer Desk for tenant and release coverage.",
+      "sha256": null,
+      "announced": null,
+      "surface": "unspecified",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Grok",
+      "edition": "commercial",
+      "product": "Grok · commercial",
+      "title": "No public ACR verified",
+      "url": "https://x.ai/news/grok-business",
+      "dated": null,
+      "status": "unavailable",
+      "note": "This product announcement supplies context only. Request a product-specific ACR from the vendor.",
+      "sha256": null,
+      "announced": null,
+      "surface": "unspecified",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    },
+    {
+      "platform": "Grok",
+      "edition": "government",
+      "product": "Grok · US federal deployment",
+      "title": "No public ACR verified",
+      "url": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-xai-partner-to-accelerate-federal-ai-adoption-09252025",
+      "dated": null,
+      "status": "unavailable",
+      "note": "The GSA agreement documents procurement only. Obtain an ACR for the purchased configuration.",
+      "sha256": null,
+      "announced": null,
+      "surface": "unspecified",
+      "standard": null,
+      "reviewedOn": "2026-12-22",
+      "vpat": null,
+      "build": null,
+      "environment": null,
+      "flags": null,
+      "rows": {}
+    }
+  ],
+  "documents": [
+    {
+      "platform": "Gemini",
+      "url": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "product": "Gemini in Workspace",
+      "dated": "2025-10-08",
+      "surface": "web",
+      "standard": "International",
+      "vpat": "2.5Rev",
+      "edition": "commercial"
+    },
+    {
+      "platform": "Gemini",
+      "url": "https://services.google.com/fh/files/misc/google_gemini_desktop_vpat.pdf",
+      "sha256": "c522edc1f5e12bc2c07596842653cc9bf4461b6ce8e0856f4951901b5e2cc48d",
+      "product": "Google Education – Gemini",
+      "dated": "2025-12",
+      "surface": "web",
+      "standard": "International",
+      "vpat": "2.5",
+      "edition": "education"
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "url": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/8107aab4-8d07-4cfe-9542-b394b485e77b/f/Microsoft%20Copilot.Web.EN.docx",
+      "sha256": "7b091ba9c956aac9713bf9528fe3dd786a1bc83072ce4551c891cac1bd9fe9c2",
+      "product": "Microsoft Copilot",
+      "dated": "2026-10-06",
+      "surface": "web",
+      "standard": "EN 301 549",
+      "vpat": "2.5",
+      "edition": "commercial"
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "url": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/7d42290c-abca-4cb6-8952-c8db12784094/f/Microsoft%20Copilot.Web.WCAG.docx",
+      "sha256": "eb6508090bae931dcbabfbbb413d752b68aec3845af46781e167ee1324aa0a13",
+      "product": "Microsoft Copilot",
+      "dated": "2026-10-06",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "vpat": "2.4Rev",
+      "edition": "commercial"
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "url": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "product": "Microsoft Copilot",
+      "dated": "2026-10-06",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "vpat": "2.5",
+      "edition": "commercial"
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "url": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f6185fcf-abee-4c33-8d95-480f1d834f71/f/Microsoft%20Copilot.Web.REVISEDSECTION508.docx",
+      "sha256": "3d02ebded1ed76bcfc3b7a7e55599093dcf45a5c1e137738afe497a922f966d2",
+      "product": "Microsoft Copilot",
+      "dated": "2026-10-06",
+      "surface": "web",
+      "standard": "Revised Section 508",
+      "vpat": "2.5",
+      "edition": "commercial"
+    }
+  ],
+  "checks": [
+    {
+      "platform": "ChatGPT",
+      "status": "unavailable",
+      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "error": "HTTPError"
+    },
+    {
+      "platform": "Claude",
+      "status": "unavailable",
+      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "error": "HTTPError"
+    },
+    {
+      "platform": "Gemini",
+      "status": "checked",
+      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "catalogCount": 1,
+      "matchedDocuments": [
+        "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0"
+      ]
+    },
+    {
+      "platform": "Grok",
+      "status": "unavailable",
+      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "error": "HTTPError"
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "status": "checked",
+      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "catalogCount": 4,
+      "matchedDocuments": [
+        "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258"
+      ]
+    },
+    {
+      "platform": "Perplexity",
+      "status": "unavailable",
+      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "error": "HTTPError"
+    }
+  ]
+}

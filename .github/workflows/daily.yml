@@ -1,0 +1,48 @@
+name: Daily public evidence
+on:
+  schedule:
+    - cron: "43 11 * * *"
+  workflow_dispatch:
+concurrency: evidence-main
+permissions:
+  contents: write
+jobs:
+  evidence:
+    if: github.repository == 'Sidhe-is-me/conversation-audit-tracker' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s scripts
+      - name: Inspect vendor reports
+        id: reports
+        continue-on-error: true
+        run: python3 -B scripts/refresh-acr.py --public
+      - name: Refresh issue timelines
+        id: tickets
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/defects.py --out .
+      - name: Render and validate
+        run: |
+          if [ "${{ steps.reports.outcome }}" != success ]; then git restore public-acr.json; fi
+          if [ "${{ steps.tickets.outcome }}" != success ]; then git restore A11Y_TRACKER.md a11y_audit_state.json; fi
+          python3 -B scripts/publish.py
+          python3 -B -m unittest discover -s scripts
+          git add -- README.md HARMS.md catalog.json VPAT_GAP_TRACKER.md public-acr.json A11Y_TRACKER.md a11y_audit_state.json
+          git diff --cached --stat >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish evidence together
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public conformance evidence and issue timelines"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+      - name: Flag failed collection after retaining last good data
+        if: steps.reports.outcome == 'failure' || steps.tickets.outcome == 'failure'
+        run: exit 1

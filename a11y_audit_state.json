@@ -1,0 +1,3962 @@
+{
+  "checked_at": "2026-12-23T03:39:23Z",
+  "delta": {
+    "first_seen": [
+      "https://github.com/anthropics/claude-code/issues/42700",
+      "https://github.com/anthropics/claude-code/issues/72468",
+      "https://github.com/anthropics/claude-code/issues/84197",
+      "https://github.com/anthropics/claude-code/issues/89910",
+      "https://github.com/anthropics/claude-code/issues/90425",
+      "https://github.com/anthropics/claude-code/issues/90737",
+      "https://github.com/anthropics/claude-code/issues/90958",
+      "https://github.com/anthropics/claude-code/issues/91058",
+      "https://github.com/anthropics/claude-code/issues/91232",
+      "https://github.com/anthropics/claude-code/issues/91368",
+      "https://github.com/anthropics/claude-code/issues/91407",
+      "https://github.com/anthropics/claude-code/issues/91466",
+      "https://github.com/anthropics/claude-code/issues/91606",
+      "https://github.com/anthropics/claude-code/issues/91656",
+      "https://github.com/anthropics/claude-code/issues/97389",
+      "https://github.com/anthropics/claude-code/issues/99818",
+      "https://github.com/anthropics/claude-code/issues/100392",
+      "https://github.com/anthropics/claude-code/issues/100429",
+      "https://github.com/anthropics/claude-code/issues/101940",
+      "https://github.com/anthropics/claude-code/issues/105140",
+      "https://github.com/anthropics/claude-code/issues/106088",
+      "https://github.com/anthropics/claude-code/issues/106094",
+      "https://github.com/anthropics/claude-code/issues/106394",
+      "https://github.com/anthropics/claude-code/issues/109648",
+      "https://github.com/anthropics/claude-code/issues/109744",
+      "https://github.com/anthropics/claude-code/issues/111062",
+      "https://github.com/anthropics/claude-code/issues/111683",
+      "https://github.com/anthropics/claude-code/issues/112894",
+      "https://github.com/anthropics/claude-code/issues/113362",
+      "https://github.com/anthropics/claude-code/issues/113618",
+      "https://github.com/anthropics/claude-code/issues/116743",
+      "https://github.com/anthropics/claude-code/issues/117610",
+      "https://github.com/anthropics/claude-code/issues/118444",
+      "https://github.com/anthropics/claude-code/issues/118798",
+      "https://github.com/anthropics/claude-code/issues/118884",
+      "https://github.com/anthropics/claude-code/issues/118922",
+      "https://github.com/anthropics/claude-code/issues/119026",
+      "https://github.com/anthropics/claude-code/issues/119070",
+      "https://github.com/anthropics/claude-code/issues/119328",
+      "https://github.com/anthropics/claude-code/issues/119386",
+      "https://github.com/anthropics/claude-code/issues/119469",
+      "https://github.com/anthropics/claude-code/issues/119717",
+      "https://github.com/anthropics/claude-code/issues/119805",
+      "https://github.com/google-gemini/gemini-cli/issues/1553",
+      "https://github.com/google-gemini/gemini-cli/issues/3325",
+      "https://github.com/google-gemini/gemini-cli/issues/4155",
+      "https://github.com/google-gemini/gemini-cli/issues/4669",
+      "https://github.com/google-gemini/gemini-cli/issues/7868",
+      "https://github.com/google-gemini/gemini-cli/issues/10724",
+      "https://github.com/google-gemini/gemini-cli/issues/12572",
+      "https://github.com/google-gemini/gemini-cli/issues/12584",
+      "https://github.com/google-gemini/gemini-cli/issues/12714",
+      "https://github.com/google-gemini/gemini-cli/issues/12740",
+      "https://github.com/google-gemini/gemini-cli/issues/12857",
+      "https://github.com/google-gemini/gemini-cli/issues/15014",
+      "https://github.com/google-gemini/gemini-cli/issues/15961",
+      "https://github.com/google-gemini/gemini-cli/issues/15962",
+      "https://github.com/google-gemini/gemini-cli/issues/15964",
+      "https://github.com/google-gemini/gemini-cli/issues/16154",
+      "https://github.com/google-gemini/gemini-cli/issues/16787",
+      "https://github.com/google-gemini/gemini-cli/issues/17913",
+      "https://github.com/google-gemini/gemini-cli/issues/18152",
+      "https://github.com/google-gemini/gemini-cli/issues/18298",
+      "https://github.com/google-gemini/gemini-cli/issues/18640",
+      "https://github.com/google-gemini/gemini-cli/issues/19465",
+      "https://github.com/google-gemini/gemini-cli/issues/20213",
+      "https://github.com/google-gemini/gemini-cli/issues/20285",
+      "https://github.com/google-gemini/gemini-cli/issues/20672",
+      "https://github.com/google-gemini/gemini-cli/issues/20889",
+      "https://github.com/google-gemini/gemini-cli/issues/21097",
+      "https://github.com/google-gemini/gemini-cli/issues/21099",
+      "https://github.com/google-gemini/gemini-cli/issues/21100",
+      "https://github.com/google-gemini/gemini-cli/issues/21170",
+      "https://github.com/google-gemini/gemini-cli/issues/22514",
+      "https://github.com/google-gemini/gemini-cli/issues/23238",
+      "https://github.com/google-gemini/gemini-cli/issues/23369",
+      "https://github.com/google-gemini/gemini-cli/issues/23589",
+      "https://github.com/google-gemini/gemini-cli/issues/24591",
+      "https://github.com/google-gemini/gemini-cli/issues/25218",
+      "https://github.com/google-gemini/gemini-cli/issues/25428",
+      "https://github.com/google-gemini/gemini-cli/issues/25429",
+      "https://github.com/google-gemini/gemini-cli/issues/25441",
+      "https://github.com/google-gemini/gemini-cli/issues/29555",
+      "https://github.com/openai/codex/issues/4008",
+      "https://github.com/openai/codex/issues/21137",
+      "https://github.com/openai/codex/issues/21191",
+      "https://github.com/openai/codex/issues/22817",
+      "https://github.com/openai/codex/issues/25740",
+      "https://github.com/openai/codex/issues/26851",
+      "https://github.com/openai/codex/issues/28637",
+      "https://github.com/openai/codex/issues/30968",
+      "https://github.com/openai/codex/issues/32293",
+      "https://github.com/openai/codex/issues/34339",
+      "https://github.com/openai/codex/issues/34892",
+      "https://github.com/openai/codex/issues/37004",
+      "https://github.com/openai/codex/issues/37413",
+      "https://github.com/openai/codex/issues/38324",
+      "https://github.com/openai/codex/issues/38839",
+      "https://github.com/openai/codex/issues/39181",
+      "https://github.com/openai/codex/issues/43692",
+      "https://github.com/openai/codex/issues/45234",
+      "https://github.com/openai/codex/issues/45460",
+      "https://github.com/openai/codex/issues/45478",
+      "https://github.com/openai/codex/issues/46813",
+      "https://github.com/openai/codex/issues/47229",
+      "https://github.com/openai/codex/issues/50174",
+      "https://github.com/openai/codex/issues/50245",
+      "https://github.com/openai/codex/issues/50362",
+      "https://github.com/openai/codex/issues/52719",
+      "https://github.com/openai/codex/issues/53734",
+      "https://github.com/openai/codex/issues/56739",
+      "https://github.com/openai/codex/issues/57303",
+      "https://github.com/openai/codex/issues/57334",
+      "https://github.com/openai/codex/issues/58149",
+      "https://github.com/openai/codex/issues/58386",
+      "https://github.com/openai/codex/issues/58552",
+      "https://github.com/openai/codex/issues/59321",
+      "https://github.com/openai/codex/issues/61086",
+      "https://github.com/openai/codex/issues/61530",
+      "https://github.com/openai/codex/issues/63127",
+      "https://github.com/openai/codex/issues/65301",
+      "https://github.com/openai/codex/issues/65694",
+      "https://github.com/openai/codex/issues/65843",
+      "https://github.com/openai/codex/issues/66633",
+      "https://github.com/openai/codex/issues/67427",
+      "https://github.com/openai/codex/issues/67463",
+      "https://github.com/openai/codex/issues/68318",
+      "https://github.com/openai/codex/issues/69180",
+      "https://github.com/openai/codex/issues/69242",
+      "https://github.com/openai/codex/issues/69457",
+      "https://github.com/openai/codex/issues/69935",
+      "https://github.com/openai/codex/issues/70151"
+    ],
+    "newly_closed": [],
+    "regression_signals": [
+      "https://github.com/anthropics/claude-code/issues/90737",
+      "https://github.com/anthropics/claude-code/issues/111683",
+      "https://github.com/google-gemini/gemini-cli/issues/18298",
+      "https://github.com/google-gemini/gemini-cli/issues/25428",
+      "https://github.com/google-gemini/gemini-cli/issues/25441",
+      "https://github.com/openai/codex/issues/67427"
+    ],
+    "reopened": []
+  },
+  "issues": [
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-04-02T17:36:22Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 42700,
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T16:38:25Z",
+      "url": "https://github.com/anthropics/claude-code/issues/42700"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-16T10:14:53Z",
+      "created_at": "2026-06-30T10:44:15Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 72468,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T14:16:25Z",
+      "url": "https://github.com/anthropics/claude-code/issues/72468"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T22:11:19Z",
+      "created_at": "2026-08-05T15:04:38Z",
+      "criteria": [],
+      "labels": [],
+      "number": 84197,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T22:11:19Z",
+      "url": "https://github.com/anthropics/claude-code/issues/84197"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-22T10:13:50Z",
+      "created_at": "2026-08-26T20:22:36Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 89910,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-22T10:13:50Z",
+      "url": "https://github.com/anthropics/claude-code/issues/89910"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-08-28T18:27:59Z",
+      "criteria": [],
+      "labels": [],
+      "number": 90425,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T22:09:43Z",
+      "url": "https://github.com/anthropics/claude-code/issues/90425"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-01T22:12:20Z",
+      "created_at": "2026-08-30T11:55:21Z",
+      "criteria": [],
+      "labels": [],
+      "number": 90737,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": true,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-18T14:13:13Z",
+      "url": "https://github.com/anthropics/claude-code/issues/90737"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-03T22:11:38Z",
+      "created_at": "2026-08-31T10:40:49Z",
+      "criteria": [],
+      "labels": [],
+      "number": 90958,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T14:09:52Z",
+      "url": "https://github.com/anthropics/claude-code/issues/90958"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-04T10:14:54Z",
+      "created_at": "2026-08-31T18:52:30Z",
+      "criteria": [
+        "1.3.1"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 91058,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T14:12:22Z",
+      "url": "https://github.com/anthropics/claude-code/issues/91058"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-05T22:11:36Z",
+      "created_at": "2026-09-01T14:16:03Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 91232,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-21T14:09:31Z",
+      "url": "https://github.com/anthropics/claude-code/issues/91232"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-06T22:11:03Z",
+      "created_at": "2026-09-02T02:03:03Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 91368,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-21T14:15:43Z",
+      "url": "https://github.com/anthropics/claude-code/issues/91368"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-06T22:11:49Z",
+      "created_at": "2026-09-02T06:25:21Z",
+      "criteria": [],
+      "labels": [],
+      "number": 91407,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-22T14:08:18Z",
+      "url": "https://github.com/anthropics/claude-code/issues/91407"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-07T10:10:37Z",
+      "created_at": "2026-09-02T10:36:22Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 91466,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-22T14:10:56Z",
+      "url": "https://github.com/anthropics/claude-code/issues/91466"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-07T22:09:36Z",
+      "created_at": "2026-09-02T20:25:32Z",
+      "criteria": [
+        "1.1.1",
+        "4.1.2"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 91606,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-22T14:12:40Z",
+      "url": "https://github.com/anthropics/claude-code/issues/91606"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-08T22:11:15Z",
+      "created_at": "2026-09-03T00:06:04Z",
+      "criteria": [],
+      "labels": [],
+      "number": 91656,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Magnification"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-22T14:16:39Z",
+      "url": "https://github.com/anthropics/claude-code/issues/91656"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-22T22:10:46Z",
+      "created_at": "2026-09-26T08:26:20Z",
+      "criteria": [],
+      "labels": [],
+      "number": 97389,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-22T22:10:46Z",
+      "url": "https://github.com/anthropics/claude-code/issues/97389"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-02T00:16:07Z",
+      "created_at": "2026-10-06T00:00:18Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 99818,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-18T14:14:08Z",
+      "url": "https://github.com/anthropics/claude-code/issues/99818"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-21T10:10:58Z",
+      "created_at": "2026-10-08T03:39:34Z",
+      "criteria": [],
+      "labels": [],
+      "number": 100392,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-21T10:10:58Z",
+      "url": "https://github.com/anthropics/claude-code/issues/100392"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-21T10:11:03Z",
+      "created_at": "2026-10-08T07:15:02Z",
+      "criteria": [],
+      "labels": [],
+      "number": 100429,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-21T10:11:03Z",
+      "url": "https://github.com/anthropics/claude-code/issues/100429"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-10-14T03:09:42Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 101940,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T09:34:19Z",
+      "url": "https://github.com/anthropics/claude-code/issues/101940"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-02T10:11:05Z",
+      "created_at": "2026-10-26T08:02:38Z",
+      "criteria": [],
+      "labels": [],
+      "number": 105140,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T14:05:29Z",
+      "url": "https://github.com/anthropics/claude-code/issues/105140"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-06T10:10:33Z",
+      "created_at": "2026-10-30T02:33:42Z",
+      "criteria": [],
+      "labels": [],
+      "number": 106088,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-21T14:12:20Z",
+      "url": "https://github.com/anthropics/claude-code/issues/106088"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-06T10:09:51Z",
+      "created_at": "2026-10-30T03:05:34Z",
+      "criteria": [],
+      "labels": [],
+      "number": 106094,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-21T14:12:10Z",
+      "url": "https://github.com/anthropics/claude-code/issues/106094"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-07T22:07:37Z",
+      "created_at": "2026-10-31T12:11:12Z",
+      "criteria": [],
+      "labels": [],
+      "number": 106394,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-22T14:12:10Z",
+      "url": "https://github.com/anthropics/claude-code/issues/106394"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-11-13T16:17:03Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 109648,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-19T22:06:04Z",
+      "url": "https://github.com/anthropics/claude-code/issues/109648"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-11-14T00:42:50Z",
+      "criteria": [],
+      "labels": [],
+      "number": 109744,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T10:06:03Z",
+      "url": "https://github.com/anthropics/claude-code/issues/109744"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-17T10:13:26Z",
+      "created_at": "2026-11-19T00:25:12Z",
+      "criteria": [],
+      "labels": [],
+      "number": 111062,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-17T10:13:26Z",
+      "url": "https://github.com/anthropics/claude-code/issues/111062"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-25T14:48:13Z",
+      "created_at": "2026-11-22T15:40:03Z",
+      "criteria": [],
+      "labels": [],
+      "number": 111683,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": true,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-21T15:00:02Z",
+      "url": "https://github.com/anthropics/claude-code/issues/111683"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-11-28T18:55:20Z",
+      "criteria": [],
+      "labels": [],
+      "number": 112894,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T00:49:54Z",
+      "url": "https://github.com/anthropics/claude-code/issues/112894"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-01T18:43:06Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 113362,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-19T22:06:13Z",
+      "url": "https://github.com/anthropics/claude-code/issues/113362"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-02T20:49:59Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 113618,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T10:07:07Z",
+      "url": "https://github.com/anthropics/claude-code/issues/113618"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-13T01:36:48Z",
+      "criteria": [],
+      "labels": [],
+      "number": 116743,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-19T15:29:36Z",
+      "url": "https://github.com/anthropics/claude-code/issues/116743"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-18T22:09:03Z",
+      "created_at": "2026-12-15T20:26:44Z",
+      "criteria": [],
+      "labels": [],
+      "number": 117610,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-18T22:09:03Z",
+      "url": "https://github.com/anthropics/claude-code/issues/117610"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-18T11:04:16Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 118444,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-18T11:05:48Z",
+      "url": "https://github.com/anthropics/claude-code/issues/118444"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-19T18:24:59Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 118798,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-19T18:25:40Z",
+      "url": "https://github.com/anthropics/claude-code/issues/118798"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-20T00:42:42Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 118884,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T22:58:10Z",
+      "url": "https://github.com/anthropics/claude-code/issues/118884"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-20T06:31:24Z",
+      "criteria": [
+        "4.1.3"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 118922,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T06:32:51Z",
+      "url": "https://github.com/anthropics/claude-code/issues/118922"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-20T16:19:36Z",
+      "criteria": [],
+      "labels": [],
+      "number": 119026,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T16:20:16Z",
+      "url": "https://github.com/anthropics/claude-code/issues/119026"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-20T18:41:45Z",
+      "criteria": [],
+      "labels": [],
+      "number": 119070,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T18:42:38Z",
+      "url": "https://github.com/anthropics/claude-code/issues/119070"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-21T17:55:58Z",
+      "criteria": [],
+      "labels": [],
+      "number": 119328,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T18:13:45Z",
+      "url": "https://github.com/anthropics/claude-code/issues/119328"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-21T22:35:47Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 119386,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T22:36:31Z",
+      "url": "https://github.com/anthropics/claude-code/issues/119386"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-22T05:52:48Z",
+      "criteria": [],
+      "labels": [],
+      "number": 119469,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T05:53:28Z",
+      "url": "https://github.com/anthropics/claude-code/issues/119469"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-22T19:46:10Z",
+      "criteria": [],
+      "labels": [],
+      "number": 119717,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T19:47:34Z",
+      "url": "https://github.com/anthropics/claude-code/issues/119717"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-23T03:17:50Z",
+      "criteria": [],
+      "labels": [],
+      "number": 119805,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-23T03:18:44Z",
+      "url": "https://github.com/anthropics/claude-code/issues/119805"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2025-12-03T21:30:53Z",
+      "created_at": "2025-06-25T18:09:24Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 1553,
+      "parent": null,
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2025-12-03T21:30:53Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/1553"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2025-12-03T21:38:51Z",
+      "created_at": "2025-07-05T17:20:45Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 3325,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-12-03T21:38:51Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/3325"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2025-12-03T21:43:42Z",
+      "created_at": "2025-07-14T20:22:48Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 4155,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2025-12-03T21:43:42Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/4155"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2025-12-23T21:00:56Z",
+      "created_at": "2025-07-22T16:20:55Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 4669,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-12-23T21:00:57Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/4669"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2025-12-07T00:31:04Z",
+      "created_at": "2025-09-06T12:26:18Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 7868,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-12-07T00:31:04Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/7868"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2025-10-14T16:16:07Z",
+      "created_at": "2025-10-08T17:04:53Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 10724,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-10-14T16:16:07Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/10724"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-08T00:45:12Z",
+      "created_at": "2025-11-05T07:21:55Z",
+      "criteria": [
+        "2.1.1",
+        "2.4.3"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 12572,
+      "parent": null,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-08T00:45:12Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12572"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-08T00:45:19Z",
+      "created_at": "2025-11-05T14:35:12Z",
+      "criteria": [
+        "1.4.3"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 12584,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-09T14:58:58Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12584"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-08T00:46:28Z",
+      "created_at": "2025-11-07T14:49:35Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 12714,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-02-08T00:46:28Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12714"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-01-29T16:06:59Z",
+      "created_at": "2025-11-07T22:06:48Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 12740,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Gemini CLI",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [
+        "502.3.12"
+      ],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-01-29T16:06:59Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12740"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-15T00:38:24Z",
+      "created_at": "2025-11-11T00:18:06Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 12857,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-02-15T00:38:24Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12857"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-05-15T17:51:18Z",
+      "created_at": "2025-12-12T20:27:19Z",
+      "criteria": [],
+      "labels": [],
+      "number": 15014,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-05-15T17:51:18Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/15014"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-24T18:02:07Z",
+      "created_at": "2026-01-06T03:11:48Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 15961,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-24T18:02:07Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/15961"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-24T18:02:45Z",
+      "created_at": "2026-01-06T03:13:03Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 15962,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-24T18:02:45Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/15962"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-24T18:04:07Z",
+      "created_at": "2026-01-06T03:14:56Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 15964,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-24T18:04:07Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/15964"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-01-13T20:32:57Z",
+      "created_at": "2026-01-08T09:30:41Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 16154,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Gemini CLI",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-01-13T20:32:57Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/16154"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-23T18:14:08Z",
+      "created_at": "2026-01-15T23:41:38Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 16787,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-23T18:15:27Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/16787"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-01-30T03:28:30Z",
+      "created_at": "2026-01-29T22:58:56Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": true,
+      "number": 17913,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-01-30T03:28:30Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/17913"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-05-10T15:11:18Z",
+      "created_at": "2026-02-03T00:35:08Z",
+      "criteria": [
+        "1.4.3"
+      ],
+      "labels": [],
+      "number": 18152,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-05-10T19:35:48Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/18152"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-11T12:55:45Z",
+      "created_at": "2026-02-04T09:53:22Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 18298,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": true,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader",
+        "Braille"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-02-13T02:19:02Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/18298"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-03-05T16:41:10Z",
+      "created_at": "2026-02-09T16:51:21Z",
+      "criteria": [
+        "1.4.3"
+      ],
+      "labels": [],
+      "linked_code": true,
+      "number": 18640,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-27T16:15:38Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/18640"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-05-10T15:08:45Z",
+      "created_at": "2026-02-18T20:06:24Z",
+      "criteria": [],
+      "labels": [],
+      "number": 19465,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-05-10T15:08:45Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/19465"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-05-08T20:24:58Z",
+      "created_at": "2026-02-24T19:20:00Z",
+      "criteria": [],
+      "labels": [],
+      "number": 20213,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-05-08T20:24:58Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/20213"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-03-06T16:08:54Z",
+      "created_at": "2026-02-25T09:04:42Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": true,
+      "number": 20285,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader",
+        "Braille"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-06T16:08:54Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/20285"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-05-08T14:45:27Z",
+      "created_at": "2026-02-28T08:21:58Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 20672,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-05-08T14:45:27Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/20672"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-24T02:20:01Z",
+      "created_at": "2026-03-02T22:03:28Z",
+      "criteria": [],
+      "labels": [],
+      "number": 20889,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-07-24T02:20:01Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/20889"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-03-10T20:27:27Z",
+      "created_at": "2026-03-04T11:52:12Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "linked_code": true,
+      "number": 21097,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-10T20:27:27Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/21097"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-25T02:18:57Z",
+      "created_at": "2026-03-04T11:58:53Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 21099,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-07-25T02:18:57Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/21099"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-03-12T11:41:34Z",
+      "created_at": "2026-03-04T11:59:56Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "linked_code": true,
+      "number": 21100,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-17T17:21:28Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/21100"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-03-05T23:44:22Z",
+      "created_at": "2026-03-04T22:07:05Z",
+      "criteria": [
+        "1.4.3"
+      ],
+      "labels": [],
+      "linked_code": true,
+      "number": 21170,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-05T23:44:22Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/21170"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-03-15T12:49:36Z",
+      "created_at": "2026-03-15T10:00:03Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 22514,
+      "parent": null,
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-15T12:49:36Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/22514"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-03-24T12:25:22Z",
+      "created_at": "2026-03-20T14:22:00Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 23238,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-25T08:29:41Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/23238"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-04-20T19:34:25Z",
+      "created_at": "2026-03-21T11:59:09Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 23369,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Gemini CLI",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-04-20T19:34:25Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/23369"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-03-24T15:01:00Z",
+      "created_at": "2026-03-23T21:25:58Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 23589,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-24T15:01:00Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/23589"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-04-28T21:30:09Z",
+      "created_at": "2026-04-03T04:19:13Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": true,
+      "number": 24591,
+      "parent": null,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-04-28T21:30:09Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/24591"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-05-10T03:02:08Z",
+      "created_at": "2026-04-12T15:36:02Z",
+      "criteria": [],
+      "labels": [],
+      "number": 25218,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-05-10T03:02:08Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/25218"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-29T02:20:02Z",
+      "created_at": "2026-04-15T02:59:43Z",
+      "criteria": [],
+      "labels": [],
+      "number": 25428,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": true,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-07-29T02:20:02Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/25428"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-05-06T19:18:55Z",
+      "created_at": "2026-04-15T03:02:55Z",
+      "criteria": [],
+      "labels": [],
+      "number": 25429,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-05-06T19:18:55Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/25429"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-04-28T15:50:49Z",
+      "created_at": "2026-04-15T07:00:12Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 25441,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Gemini CLI",
+      "reason": "not_planned",
+      "regression_signal": true,
+      "release_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNRESOLVED_CLOSED",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader",
+        "Braille"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-04-28T15:50:49Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/25441"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-06T19:53:59Z",
+      "created_at": "2026-09-29T15:15:48Z",
+      "criteria": [],
+      "labels": [],
+      "number": 29555,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Gemini CLI",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "google-gemini/gemini-cli",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-06T19:53:59Z",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/29555"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-01-24T07:34:03Z",
+      "created_at": "2025-09-21T15:38:56Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [
+        "accessibility"
+      ],
+      "linked_code": false,
+      "number": 4008,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNRESOLVED_CLOSED",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-01-24T07:34:03Z",
+      "url": "https://github.com/openai/codex/issues/4008"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-20T04:41:41Z",
+      "created_at": "2026-05-05T03:40:14Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 21137,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T04:41:41Z",
+      "url": "https://github.com/openai/codex/issues/21137"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T21:32:03Z",
+      "created_at": "2026-05-05T13:13:07Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 21191,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T21:32:03Z",
+      "url": "https://github.com/openai/codex/issues/21191"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-05T03:53:15Z",
+      "created_at": "2026-05-15T10:13:47Z",
+      "criteria": [],
+      "labels": [],
+      "number": 22817,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop",
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-27T14:41:56Z",
+      "url": "https://github.com/openai/codex/issues/22817"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-06-02T01:12:13Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 25740,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-11-10T18:00:01Z",
+      "url": "https://github.com/openai/codex/issues/25740"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T20:19:25Z",
+      "created_at": "2026-06-07T05:19:14Z",
+      "criteria": [],
+      "labels": [],
+      "number": 26851,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T20:19:25Z",
+      "url": "https://github.com/openai/codex/issues/26851"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-22T00:24:30Z",
+      "created_at": "2026-06-17T01:40:36Z",
+      "criteria": [
+        "4.1.2",
+        "4.1.3"
+      ],
+      "labels": [],
+      "number": 28637,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-22T00:24:30Z",
+      "url": "https://github.com/openai/codex/issues/28637"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-20T06:38:38Z",
+      "created_at": "2026-07-03T03:07:52Z",
+      "criteria": [],
+      "labels": [],
+      "number": 30968,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T06:38:38Z",
+      "url": "https://github.com/openai/codex/issues/30968"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T21:03:07Z",
+      "created_at": "2026-07-11T00:04:48Z",
+      "criteria": [],
+      "labels": [],
+      "number": 32293,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T21:03:07Z",
+      "url": "https://github.com/openai/codex/issues/32293"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T19:57:20Z",
+      "created_at": "2026-07-20T13:16:35Z",
+      "criteria": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 34339,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T19:57:21Z",
+      "url": "https://github.com/openai/codex/issues/34339"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T20:21:30Z",
+      "created_at": "2026-07-23T07:09:19Z",
+      "criteria": [],
+      "labels": [],
+      "number": 34892,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T20:21:30Z",
+      "url": "https://github.com/openai/codex/issues/34892"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-20T01:13:23Z",
+      "created_at": "2026-08-05T01:51:14Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 37004,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T01:13:23Z",
+      "url": "https://github.com/openai/codex/issues/37004"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-20T00:38:44Z",
+      "created_at": "2026-08-07T08:42:30Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 37413,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T00:38:44Z",
+      "url": "https://github.com/openai/codex/issues/37413"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-08-13T07:45:19Z",
+      "criteria": [],
+      "labels": [],
+      "number": 38324,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Voice control"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T12:02:27Z",
+      "url": "https://github.com/openai/codex/issues/38324"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-09T02:27:22Z",
+      "created_at": "2026-08-16T06:30:37Z",
+      "criteria": [],
+      "labels": [],
+      "number": 38839,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-09T02:27:22Z",
+      "url": "https://github.com/openai/codex/issues/38839"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T21:09:41Z",
+      "created_at": "2026-08-18T10:18:05Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 39181,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T21:09:41Z",
+      "url": "https://github.com/openai/codex/issues/39181"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-09-08T04:14:45Z",
+      "criteria": [],
+      "labels": [],
+      "number": 43692,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T23:45:00Z",
+      "url": "https://github.com/openai/codex/issues/43692"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-09-13T14:50:23Z",
+      "criteria": [],
+      "labels": [],
+      "number": 45234,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T02:44:11Z",
+      "url": "https://github.com/openai/codex/issues/45234"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-09-14T16:33:32Z",
+      "criteria": [],
+      "labels": [],
+      "number": 45460,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Voice control"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T16:23:45Z",
+      "url": "https://github.com/openai/codex/issues/45460"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-09-14T17:54:36Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 45478,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Web"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T19:05:54Z",
+      "url": "https://github.com/openai/codex/issues/45478"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-09-20T14:10:47Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 46813,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T18:45:50Z",
+      "url": "https://github.com/openai/codex/issues/46813"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-09-22T08:49:58Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 47229,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop",
+        "Mobile"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-05T20:22:50Z",
+      "url": "https://github.com/openai/codex/issues/47229"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T20:01:01Z",
+      "created_at": "2026-10-02T04:13:49Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 50174,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T20:01:01Z",
+      "url": "https://github.com/openai/codex/issues/50174"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T20:01:04Z",
+      "created_at": "2026-10-02T08:54:07Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 50245,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T20:01:04Z",
+      "url": "https://github.com/openai/codex/issues/50245"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T23:32:04Z",
+      "created_at": "2026-10-02T16:57:12Z",
+      "criteria": [],
+      "labels": [],
+      "number": 50362,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T23:32:04Z",
+      "url": "https://github.com/openai/codex/issues/50362"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T20:26:55Z",
+      "created_at": "2026-10-09T22:53:24Z",
+      "criteria": [
+        "2.1.1",
+        "2.4.7"
+      ],
+      "labels": [],
+      "number": 52719,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T20:26:55Z",
+      "url": "https://github.com/openai/codex/issues/52719"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T23:23:01Z",
+      "created_at": "2026-10-13T18:09:07Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 53734,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T23:23:01Z",
+      "url": "https://github.com/openai/codex/issues/53734"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-20T06:31:16Z",
+      "created_at": "2026-10-24T15:01:10Z",
+      "criteria": [],
+      "labels": [],
+      "number": 56739,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T06:31:16Z",
+      "url": "https://github.com/openai/codex/issues/56739"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-10-26T23:17:06Z",
+      "criteria": [],
+      "labels": [],
+      "number": 57303,
+      "platforms": [
+        "iOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Mobile"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-09T15:28:02Z",
+      "url": "https://github.com/openai/codex/issues/57303"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-10-27T02:46:54Z",
+      "criteria": [],
+      "labels": [],
+      "number": 57334,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-10-27T02:48:07Z",
+      "url": "https://github.com/openai/codex/issues/57334"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-10-29T18:45:40Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 58149,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-10-29T18:46:19Z",
+      "url": "https://github.com/openai/codex/issues/58149"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-20T01:18:10Z",
+      "created_at": "2026-10-30T16:38:23Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 58386,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T01:18:10Z",
+      "url": "https://github.com/openai/codex/issues/58386"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-10-31T14:19:43Z",
+      "criteria": [],
+      "labels": [],
+      "number": 58552,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop",
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T16:32:42Z",
+      "url": "https://github.com/openai/codex/issues/58552"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-20T18:13:32Z",
+      "created_at": "2026-11-04T05:38:01Z",
+      "criteria": [],
+      "labels": [],
+      "number": 59321,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Voice control"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-20T18:13:32Z",
+      "url": "https://github.com/openai/codex/issues/59321"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-11-12T08:45:56Z",
+      "criteria": [],
+      "labels": [],
+      "number": 61086,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-11-12T08:47:05Z",
+      "url": "https://github.com/openai/codex/issues/61086"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-11-14T15:31:00Z",
+      "criteria": [],
+      "labels": [],
+      "number": 61530,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-11-14T15:31:22Z",
+      "url": "https://github.com/openai/codex/issues/61530"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-23T20:02:51Z",
+      "created_at": "2026-11-22T12:09:14Z",
+      "criteria": [],
+      "labels": [],
+      "number": 63127,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Braille"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-23T20:03:09Z",
+      "url": "https://github.com/openai/codex/issues/63127"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-02T17:09:55Z",
+      "criteria": [
+        "1.3.1"
+      ],
+      "labels": [],
+      "number": 65301,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-02T17:09:55Z",
+      "url": "https://github.com/openai/codex/issues/65301"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-04T13:13:54Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 65694,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-20T13:07:52Z",
+      "url": "https://github.com/openai/codex/issues/65694"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-05T08:22:19Z",
+      "criteria": [],
+      "labels": [],
+      "number": 65843,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Braille"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-05T08:22:41Z",
+      "url": "https://github.com/openai/codex/issues/65843"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-09T13:11:23Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 66633,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-09T13:24:11Z",
+      "url": "https://github.com/openai/codex/issues/66633"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-12-19T16:37:51Z",
+      "created_at": "2026-12-12T09:45:18Z",
+      "criteria": [],
+      "labels": [],
+      "number": 67427,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": true,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-19T16:37:51Z",
+      "url": "https://github.com/openai/codex/issues/67427"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-12T13:11:55Z",
+      "criteria": [],
+      "labels": [],
+      "number": 67463,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T07:13:29Z",
+      "url": "https://github.com/openai/codex/issues/67463"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-15T20:40:54Z",
+      "criteria": [],
+      "labels": [],
+      "number": 68318,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T18:18:07Z",
+      "url": "https://github.com/openai/codex/issues/68318"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-18T16:54:10Z",
+      "criteria": [],
+      "labels": [],
+      "number": 69180,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-18T19:30:25Z",
+      "url": "https://github.com/openai/codex/issues/69180"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-18T21:56:44Z",
+      "criteria": [],
+      "labels": [],
+      "number": 69242,
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Mobile"
+      ],
+      "technologies": [
+        "Voice control"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-18T22:02:29Z",
+      "url": "https://github.com/openai/codex/issues/69242"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-19T18:50:50Z",
+      "criteria": [],
+      "labels": [],
+      "number": 69457,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T11:56:36Z",
+      "url": "https://github.com/openai/codex/issues/69457"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-21T21:30:37Z",
+      "criteria": [],
+      "labels": [],
+      "number": 69935,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop",
+        "Mobile"
+      ],
+      "technologies": [],
+      "timeline": "not required",
+      "updated_at": "2026-12-21T21:31:38Z",
+      "url": "https://github.com/openai/codex/issues/69935"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-12-22T18:01:51Z",
+      "criteria": [],
+      "labels": [],
+      "number": 70151,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "OpenAI Codex",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Voice control"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-12-22T18:03:13Z",
+      "url": "https://github.com/openai/codex/issues/70151"
+    }
+  ],
+  "schema": 1,
+  "sources": [
+    {
+      "failed": [],
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "status": "partial",
+      "streams": {
+        "at": {
+          "before": "2026-12-18T14:13:13Z",
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "display": {
+          "before": "2026-12-18T14:08:21Z",
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "labels": {
+          "before": "2026-12-18T23:22:38Z",
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "speech": {
+          "before": "2026-12-21T00:49:54Z",
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "ui": {
+          "before": "2026-12-16T13:09:15Z",
+          "through": "2026-12-23T03:39:23Z"
+        }
+      }
+    },
+    {
+      "failed": [],
+      "product": "OpenAI Codex",
+      "repo": "openai/codex",
+      "status": "partial",
+      "streams": {
+        "at": {
+          "before": "2026-10-27T02:48:07Z",
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "display": {
+          "before": "2026-12-19T20:04:13Z",
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "labels": {
+          "before": null,
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "speech": {
+          "before": "2026-12-18T14:48:55Z",
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "ui": {
+          "before": "2026-12-19T19:57:21Z",
+          "through": "2026-12-23T03:39:23Z"
+        }
+      }
+    },
+    {
+      "failed": [],
+      "product": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "status": "partial",
+      "streams": {
+        "at": {
+          "before": "2026-01-29T16:06:59Z",
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "display": {
+          "before": null,
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "labels": {
+          "before": null,
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "speech": {
+          "before": null,
+          "through": "2026-12-23T03:39:23Z"
+        },
+        "ui": {
+          "before": "2025-12-03T21:30:53Z",
+          "through": "2026-12-23T03:39:23Z"
+        }
+      }
+    }
+  ]
+}

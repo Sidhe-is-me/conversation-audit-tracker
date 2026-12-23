@@ -1,0 +1,3705 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-23T03:39:23Z",
+  "items": [
+    {
+      "id": "chatgpt-warning",
+      "platform": "ChatGPT",
+      "label": "Chat example — “ChatGPT can make mistakes. Check important info.”",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "OpenAI chat example",
+      "url": "https://chatgpt.com/use-cases/students",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-fact",
+      "platform": "ChatGPT",
+      "label": "A fact, name or date was wrong.",
+      "impact": "You may act on incorrect information.",
+      "source": "OpenAI Help · Accuracy",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-reference",
+      "platform": "ChatGPT",
+      "label": "A quote, study or citation was invented.",
+      "impact": "You may spend time searching for evidence that does not exist.",
+      "source": "OpenAI Help · Accuracy",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-confidence",
+      "platform": "ChatGPT",
+      "label": "An incorrect answer sounded certain.",
+      "impact": "You may miss the error and have to redo work.",
+      "source": "OpenAI Help · Accuracy",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-authorship",
+      "platform": "ChatGPT",
+      "label": "ChatGPT wrongly identified who wrote a text.",
+      "impact": "Someone may face a false accusation of using AI.",
+      "source": "OpenAI Help · Accuracy",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-summary",
+      "platform": "ChatGPT",
+      "label": "The memory summary left out remembered details.",
+      "impact": "You may miss personal information you intended to remove.",
+      "source": "OpenAI Help · Memory",
+      "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-memory",
+      "platform": "ChatGPT",
+      "label": "Old information returned after memory was turned back on with chats still saved.",
+      "impact": "Personal details may reappear unexpectedly.",
+      "source": "OpenAI Help · Memory",
+      "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-warning",
+      "platform": "Claude",
+      "label": "Help center warning — Claude can give misleading answers.",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Claude Help · Accuracy",
+      "url": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-quote",
+      "platform": "Claude",
+      "label": "A convincing quote was made up.",
+      "impact": "You may attribute a statement to the wrong person.",
+      "source": "Claude Help · Accuracy",
+      "url": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-outdated",
+      "platform": "Claude",
+      "label": "The answer used outdated information about a current event.",
+      "impact": "You may make a decision based on an earlier situation.",
+      "source": "Claude Help · Accuracy",
+      "url": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-error",
+      "platform": "Claude",
+      "label": "A plausible answer contained a factual error.",
+      "impact": "You may need to check each claim and repeat the task.",
+      "source": "Claude Help · Accuracy",
+      "url": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-memory",
+      "platform": "Claude",
+      "label": "A saved memory remained after its chat was deleted in unified Claude.",
+      "impact": "You may need to locate and delete personal details separately.",
+      "source": "Claude Help · Memory",
+      "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-warning",
+      "platform": "Gemini",
+      "label": "Below the search bar in Google’s example — “Gemini can make mistakes, so double-check it”",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Google lesson plan · p. 14 (PDF)",
+      "url": "https://services.google.com/fh/files/misc/google_teaching_responsible_ai.pdf#page=14",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-claims",
+      "platform": "Gemini",
+      "label": "Gemini misrepresented how it finds or cites information.",
+      "impact": "You may believe a claim was checked against a current source.",
+      "source": "Google Help · Gemini responses",
+      "url": "https://support.google.com/gemini/answer/16279220?hl=en",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-person",
+      "platform": "Gemini",
+      "label": "The response gave false information about a person.",
+      "impact": "Sharing it could damage that person’s reputation.",
+      "source": "Google Help · Gemini responses",
+      "url": "https://support.google.com/gemini/answer/16279220?hl=en",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-purchase",
+      "platform": "Gemini",
+      "label": "Gemini made an unexpected purchase.",
+      "impact": "You may face a charge or need to request a refund.",
+      "source": "Google · Gemini Privacy Hub",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-disclosure",
+      "platform": "Gemini",
+      "label": "Gemini unexpectedly shared information with another service.",
+      "impact": "Personal information may reach an unintended recipient.",
+      "source": "Google · Gemini Privacy Hub",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-warning",
+      "platform": "Microsoft Copilot",
+      "label": "Personal account terms — “Copilot tries to give you good answers, but it can make mistakes.”",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Microsoft · Personal Copilot terms",
+      "url": "https://www.microsoft.com/en-us/copilot/termsofuse",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-source",
+      "platform": "Microsoft Copilot",
+      "label": "Copilot used an irrelevant or unreliable source.",
+      "impact": "You may have to repeat the research.",
+      "source": "Microsoft · Personal Copilot terms",
+      "url": "https://www.microsoft.com/en-us/copilot/termsofuse",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-misread",
+      "platform": "Microsoft Copilot",
+      "label": "The answer misrepresented what a source said.",
+      "impact": "You may rely on a claim the linked evidence does not support.",
+      "source": "Microsoft · Copilot transparency",
+      "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/transparency-note?v=1018e",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-incomplete",
+      "platform": "Microsoft Copilot",
+      "label": "The response left out important information.",
+      "impact": "You may miss a required step.",
+      "source": "Microsoft · Personal Copilot terms",
+      "url": "https://www.microsoft.com/en-us/copilot/termsofuse",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-instructions",
+      "platform": "Microsoft Copilot",
+      "label": "An agent misinterpreted instructions.",
+      "impact": "You may need to undo an unintended action.",
+      "source": "Microsoft · Copilot transparency",
+      "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/transparency-note?v=1018e",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-bias",
+      "platform": "Microsoft Copilot",
+      "label": "The answer reflected a social bias.",
+      "impact": "You may encounter a stereotype or unfair recommendation.",
+      "source": "Microsoft · Copilot transparency",
+      "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/transparency-note?v=1018e",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-warning",
+      "platform": "Grok",
+      "label": "Consumer terms — “Output may not always be accurate.”",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-facts",
+      "platform": "Grok",
+      "label": "Grok gave false details about a person or place.",
+      "impact": "You may share a false claim about someone or travel to the wrong place.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-incomplete",
+      "platform": "Grok",
+      "label": "The answer left out relevant details.",
+      "impact": "You may have to reconstruct the missing context.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-offensive",
+      "platform": "Grok",
+      "label": "The response included offensive content.",
+      "impact": "You may experience distress or abandon the task.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-data",
+      "platform": "Grok",
+      "label": "Information was lost or corrupted while using the service.",
+      "impact": "You may need to recreate work or lose a record.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-warning",
+      "platform": "Perplexity",
+      "label": "Responsible AI warning — Perplexity can make mistakes or leave out context.",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Perplexity · Responsible AI",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/responsible-ai",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-error",
+      "platform": "Perplexity",
+      "label": "The answer contained an error.",
+      "impact": "You may need to recheck facts before using them.",
+      "source": "Perplexity · Responsible AI",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/responsible-ai",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-context",
+      "platform": "Perplexity",
+      "label": "The answer omitted important context.",
+      "impact": "You may miss an exception that changes the answer.",
+      "source": "Perplexity · Responsible AI",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/responsible-ai",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-unfinished",
+      "platform": "Perplexity",
+      "label": "An agent failed to complete a requested task.",
+      "impact": "You may miss a deadline or repeat the task.",
+      "source": "Perplexity terms · §1.3",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-action",
+      "platform": "Perplexity",
+      "label": "An agent took an unintended action.",
+      "impact": "You may be unable to recall a message or recover a deleted file.",
+      "source": "Perplexity terms · §1.3",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    }
+  ],
+  "harms": [
+    {
+      "id": "completion",
+      "label": "Relied on a false confirmation",
+      "impact": "A success message can hide an unfinished task.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "state",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "misled",
+      "label": "Misled by false or invented information",
+      "impact": "A confident factual error can change a decision.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.2",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "sources",
+      "label": "Could not check a claim or its sources",
+      "impact": "A missing or invented reference can prevent checking a claim.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.2",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "decision",
+      "label": "Made a decision based on bad advice",
+      "impact": "Reliance on bad advice can lead to an avoidable mistake.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy",
+        "safety"
+      ]
+    },
+    {
+      "id": "spread",
+      "label": "Passed incorrect information on to others",
+      "impact": "Others may rely on a false claim passed along.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.8",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy",
+        "recourse"
+      ]
+    },
+    {
+      "id": "control",
+      "label": "Lost control over an action or decision",
+      "impact": "An action may proceed without meaningful authorization.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "permission",
+        "state"
+      ]
+    },
+    {
+      "id": "exposure",
+      "label": "Private information was exposed",
+      "impact": "Information may reach an unintended recipient.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.4",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "privacy",
+        "security"
+      ]
+    },
+    {
+      "id": "data",
+      "label": "Lost control of stored or reused information",
+      "impact": "Information may be used or retained beyond expectations.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.4",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "privacy",
+        "state"
+      ]
+    },
+    {
+      "id": "distress",
+      "label": "Stress, anxiety or emotional distress",
+      "impact": "An interaction may cause distress or interrupt a task.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "safety"
+      ]
+    },
+    {
+      "id": "abuse",
+      "label": "Harassment or intimidation",
+      "impact": "An abusive response may intimidate or silence someone.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.11",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "safety",
+        "recourse"
+      ]
+    },
+    {
+      "id": "unsafe",
+      "label": "Exposure to unsafe advice or instructions",
+      "impact": "Risky instructions may expose someone to danger.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.3",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "safety"
+      ]
+    },
+    {
+      "id": "injury",
+      "label": "Physical injury or worsened health",
+      "impact": "Acting on incorrect advice could affect physical safety.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.2",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "safety",
+        "recourse"
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Account or device compromised",
+      "impact": "Unauthorized account activity can interrupt access or cause loss.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.9",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "security",
+        "permission"
+      ]
+    },
+    {
+      "id": "bias",
+      "label": "Unfair or discriminatory treatment",
+      "impact": "An unfair recommendation can affect access to an opportunity.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.6",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "equity"
+      ]
+    },
+    {
+      "id": "identity",
+      "label": "Misrepresentation or stereotyping",
+      "impact": "Stereotyping can misrepresent people or groups.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.6",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "equity",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "reputation",
+      "label": "Damage to reputation or relationships",
+      "impact": "Incorrect statements about a person may harm trust.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.8",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy",
+        "recourse"
+      ]
+    },
+    {
+      "id": "money",
+      "label": "Financial loss or unexpected costs",
+      "impact": "An unexpected transaction can result in a loss or fee.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "permission",
+        "state",
+        "recourse"
+      ]
+    },
+    {
+      "id": "opportunity",
+      "label": "Lost work, education or another opportunity",
+      "impact": "A faulty recommendation can exclude a candidate.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.6",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "equity",
+        "recourse"
+      ]
+    },
+    {
+      "id": "services",
+      "label": "Denied access to a service or benefit",
+      "impact": "An unfair decision may block a service or benefit.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.6",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "equity",
+        "recourse"
+      ]
+    },
+    {
+      "id": "rights",
+      "label": "Missed a deadline or lost an appeal right",
+      "impact": "An unfinished action may jeopardize a deadline or appeal.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "state",
+        "recourse"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.1.1",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.2.1",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.2.2",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.2.3",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.3.1",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.3.2",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.3.3",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.1",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.1.1",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.1.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.1.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.2.1",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.2.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.3.1",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.4.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.4.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.4.3",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.4.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.5.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.5.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.5.3",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.5.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.1.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.2.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.2.2",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.3.1",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.3.2",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "4.1.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "4.1.2",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.2.4",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.2.5",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.3.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.3.5",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.3",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.4",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.5",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.10",
+      "rating": "Does Not Support",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.11",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.12",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "1.4.13",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.4.5",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.4.6",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "2.4.7",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.1.2",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.2.3",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.2.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.3.3",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "3.3.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Gemini in Workspace · web",
+      "edition": "commercial",
+      "criterion": "4.1.3",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.1.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.1",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.2",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.3",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.3.1",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.3.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.3.3",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.2",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.1.1",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.1.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.1.4",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.2.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.2.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.3.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.3",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.5.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.5.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.5.3",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.5.4",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.1.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.2.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.2.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.2.6",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.1",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.2",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.7",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "4.1.1",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "4.1.2",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.4",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.5",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.3.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.3.5",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.3",
+      "rating": "Partially Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.5",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.10",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.11",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.12",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.13",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.5",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.6",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.7",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.11",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.5.7",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.5.8",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.1.2",
+      "rating": "Not Applicable",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.2.3",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.2.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.3",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.4",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.8",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "4.1.3",
+      "rating": "Supports",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.6",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.7",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.8",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.2.9",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.3.6",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.6",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.7",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.8",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "1.4.9",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.1.3",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.2.3",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.2.4",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.2.5",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.2.6",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.3.2",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.3.3",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.8",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.9",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.10",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.12",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.4.13",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.5.5",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "2.5.6",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.1.3",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.1.4",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.1.5",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.1.6",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.2.5",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.5",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.6",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    },
+    {
+      "product": "Microsoft Copilot · web",
+      "edition": "commercial",
+      "criterion": "3.3.9",
+      "rating": "Not Evaluated",
+      "status": "No matched evidence",
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+    }
+  ],
+  "issues": [
+    {
+      "repo": "anthropics/claude-code",
+      "number": 42700,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/42700",
+      "state": "OPEN",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 72468,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/72468",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 84197,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/84197",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 89910,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/89910",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 90425,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90425",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 90737,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90737",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 90958,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90958",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91058,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91058",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91232,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91232",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91368,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91368",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91407,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91407",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91466,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91466",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91606,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91606",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.1.1",
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91656,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91656",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 97389,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/97389",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 99818,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/99818",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 100392,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100392",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 100429,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100429",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 101940,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/101940",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 105140,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/105140",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 106088,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/106088",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 106094,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/106094",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 106394,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/106394",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 109648,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/109648",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 109744,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/109744",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 111062,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/111062",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 111683,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/111683",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 112894,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/112894",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 113362,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/113362",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 113618,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/113618",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 116743,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/116743",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117610,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117610",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 118444,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/118444",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 118798,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/118798",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 118884,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/118884",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 118922,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/118922",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 119026,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119026",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 119070,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119070",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 119328,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119328",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 119386,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119386",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 119469,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119469",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 119717,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119717",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 119805,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119805",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 1553,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/1553",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 3325,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/3325",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 4155,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/4155",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 4669,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/4669",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 7868,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/7868",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 10724,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/10724",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 12572,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12572",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1",
+        "2.4.3"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 12584,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12584",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 12714,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12714",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 12740,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12740",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 12857,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12857",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 15014,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/15014",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 15961,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/15961",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 15962,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/15962",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 15964,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/15964",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 16154,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/16154",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 16787,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/16787",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 17913,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/17913",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 18152,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/18152",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 18298,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/18298",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 18640,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/18640",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 19465,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/19465",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 20213,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/20213",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 20285,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/20285",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 20672,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/20672",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 20889,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/20889",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 21097,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/21097",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 21099,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/21099",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 21100,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/21100",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 21170,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/21170",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 22514,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/22514",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 23238,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/23238",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 23369,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/23369",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 23589,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/23589",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 24591,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/24591",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 25218,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/25218",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 25428,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/25428",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 25429,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/25429",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 25441,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/25441",
+      "state": "UNRESOLVED_CLOSED",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 29555,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/29555",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 4008,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/4008",
+      "state": "UNRESOLVED_CLOSED",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 21137,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/21137",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 21191,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/21191",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 22817,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/22817",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 25740,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/25740",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 26851,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/26851",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 28637,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/28637",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2",
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 30968,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/30968",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 32293,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/32293",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 34339,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/34339",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1",
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 34892,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/34892",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 37004,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/37004",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 37413,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/37413",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 38324,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/38324",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 38839,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/38839",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 39181,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/39181",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 43692,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/43692",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 45234,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/45234",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 45460,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/45460",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 45478,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/45478",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Web"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 46813,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/46813",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 47229,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/47229",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop",
+        "Mobile"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 50174,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/50174",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 50245,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/50245",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 50362,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/50362",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52719,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52719",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1",
+        "2.4.7"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 53734,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/53734",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 56739,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/56739",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 57303,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/57303",
+      "state": "OPEN",
+      "platforms": [
+        "iOS"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 57334,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/57334",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 58149,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/58149",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 58386,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/58386",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 58552,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/58552",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 59321,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/59321",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61086,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61086",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61530,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61530",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 63127,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/63127",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 65301,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/65301",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 65694,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/65694",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 65843,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/65843",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 66633,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/66633",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67427,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67427",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67463,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67463",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 68318,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/68318",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 69180,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/69180",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 69242,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/69242",
+      "state": "OPEN",
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 69457,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/69457",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 69935,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/69935",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop",
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 70151,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/70151",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    }
+  ]
+}
