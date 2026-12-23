@@ -1278,19 +1278,19 @@
     {
       "platform": "ChatGPT",
       "status": "unavailable",
-      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "checkedAt": "2026-12-23T03:44:32+00:00",
       "error": "HTTPError"
     },
     {
       "platform": "Claude",
       "status": "unavailable",
-      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "checkedAt": "2026-12-23T03:44:32+00:00",
       "error": "HTTPError"
     },
     {
       "platform": "Gemini",
       "status": "checked",
-      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "checkedAt": "2026-12-23T03:44:32+00:00",
       "catalogCount": 1,
       "matchedDocuments": [
         "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0"
@@ -1299,13 +1299,13 @@
     {
       "platform": "Grok",
       "status": "unavailable",
-      "checkedAt": "2026-12-23T03:40:53+00:00",
-      "error": "HTTPError"
+      "checkedAt": "2026-12-23T03:44:32+00:00",
+      "error": "ValueError"
     },
     {
       "platform": "Microsoft Copilot",
       "status": "checked",
-      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "checkedAt": "2026-12-23T03:44:32+00:00",
       "catalogCount": 4,
       "matchedDocuments": [
         "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258"
@@ -1314,7 +1314,7 @@
     {
       "platform": "Perplexity",
       "status": "unavailable",
-      "checkedAt": "2026-12-23T03:40:53+00:00",
+      "checkedAt": "2026-12-23T03:44:32+00:00",
       "error": "HTTPError"
     }
   ]

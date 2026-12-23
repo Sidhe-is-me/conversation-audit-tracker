@@ -4,7 +4,7 @@ Use this index to check vendor statements, public issue histories and known limi
 
 ## What the sources cover
 
-The catalog contains 137 vendor criterion rows across 2 mapped reports. The issue index contains 132 public GitHub records. One issue may describe several barriers. Counts measure sampled tickets, not people or verified failures.
+The catalog contains 137 vendor criterion rows across 2 mapped reports. The issue index contains 400 public GitHub records. One issue may describe several barriers. Counts measure sampled tickets, not people or verified failures.
 
 - [Commercial and government reports, coverage gaps and vendor claims](VPAT_GAP_TRACKER.md)
 - [Accessibility issues, source links and closure history](A11Y_TRACKER.md)
@@ -13,12 +13,12 @@ The catalog contains 137 vendor criterion rows across 2 mapped reports. The issu
 
 ## Public issue sample
 
-Collection time in UTC · 2026-12-23T03:39:23Z
+Collection time in UTC · 2026-12-23T03:44:34Z
 
 | Project | Indexed | Open | Bot closures | Unresolved manual closures | Unknown |
 | --- | --- | --- | --- | --- | --- |
-| Claude Code | 43 | 20 | 0 | 0 | 23 |
-| OpenAI Codex | 49 | 25 | 0 | 1 | 23 |
-| Gemini CLI | 40 | 0 | 1 | 1 | 34 |
+| Claude Code | 163 | 63 | 0 | 0 | 100 |
+| OpenAI Codex | 174 | 118 | 0 | 5 | 50 |
+| Gemini CLI | 63 | 0 | 4 | 6 | 44 |
 
 The index also retains duplicates and claimed fixes separately. A closed ticket does not establish remediation. Check the source table for sampling limits and date coverage. Only the designated auditor verifies a fix.

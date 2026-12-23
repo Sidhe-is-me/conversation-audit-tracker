@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T03:39:23Z",
+  "checked_at": "2026-12-23T03:44:34Z",
   "items": [
     {
       "id": "chatgpt-warning",
@@ -1732,6 +1732,34 @@
   "issues": [
     {
       "repo": "anthropics/claude-code",
+      "number": 3412,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/3412",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 38005,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/38005",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 42700,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/42700",
@@ -1742,6 +1770,72 @@
       ],
       "surfaces": [
         "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 50719,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/50719",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1",
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 70577,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/70577",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 70678,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/70678",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1",
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 71944,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/71944",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
       ],
       "criteria": []
     },
@@ -1761,6 +1855,96 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 74632,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/74632",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 82288,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/82288",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 82289,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/82289",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 83670,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/83670",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 83929,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/83929",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 83994,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/83994",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 84197,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/84197",
@@ -1771,6 +1955,142 @@
       "surfaces": [
         "CLI",
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 84671,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/84671",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 85972,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/85972",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 86823,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/86823",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 87978,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/87978",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 88298,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/88298",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 88839,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/88839",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 89269,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/89269",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 89489,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/89489",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 89893,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/89893",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "IDE"
       ],
       "criteria": []
     },
@@ -1793,6 +2113,64 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 89949,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/89949",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 90185,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90185",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 90244,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90244",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 90280,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90280",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE",
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 90425,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/90425",
@@ -1807,9 +2185,51 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 90530,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90530",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 90635,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90635",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 90737,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/90737",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 90922,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90922",
       "state": "UNKNOWN",
       "platforms": [
         "macOS"
@@ -1851,6 +2271,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 91118,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91118",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 91232,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/91232",
@@ -1864,6 +2298,20 @@
       "criteria": [
         "4.1.2"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91286,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91286",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -1942,6 +2390,132 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 92409,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/92409",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 93603,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/93603",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 94242,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/94242",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 94353,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/94353",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2",
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 95937,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/95937",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1",
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 95971,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/95971",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 96343,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/96343",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 96521,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/96521",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 97389,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/97389",
@@ -1951,6 +2525,64 @@
       ],
       "surfaces": [
         "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 98465,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/98465",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 99332,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/99332",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 99368,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/99368",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 99660,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/99660",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -1969,6 +2601,34 @@
       "criteria": [
         "4.1.2"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 99851,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/99851",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 99902,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/99902",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -2000,6 +2660,168 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 100479,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100479",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 100485,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100485",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 100492,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100492",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 100756,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100756",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 100909,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100909",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 100911,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100911",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 100922,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/100922",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 101237,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/101237",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 101259,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/101259",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 101787,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/101787",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 101865,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/101865",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "Desktop",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 101940,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/101940",
@@ -2009,6 +2831,189 @@
       ],
       "surfaces": [
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 102102,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/102102",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 102211,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/102211",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1",
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 102387,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/102387",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 103214,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/103214",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 103457,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/103457",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 103570,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/103570",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows",
+        "iOS",
+        "Android"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "Mobile"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 104078,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/104078",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 104344,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/104344",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 104351,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/104351",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 104413,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/104413",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 104536,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/104536",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 104995,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/104995",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -2025,6 +3030,81 @@
         "IDE"
       ],
       "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 105261,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/105261",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1",
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 105276,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/105276",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 105380,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/105380",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 105672,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/105672",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 105975,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/105975",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
     },
     {
       "repo": "anthropics/claude-code",
@@ -2056,6 +3136,34 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 106165,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/106165",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 106287,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/106287",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 106394,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/106394",
@@ -2065,6 +3173,121 @@
       ],
       "surfaces": [
         "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 106395,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/106395",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 106406,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/106406",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 106417,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/106417",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 107855,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/107855",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2",
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 108109,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/108109",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 108228,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/108228",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 108384,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/108384",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 108705,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/108705",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
       ],
       "criteria": []
     },
@@ -2100,6 +3323,34 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 110390,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/110390",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 110810,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/110810",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 111062,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/111062",
@@ -2109,6 +3360,34 @@
       ],
       "surfaces": [
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 111068,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/111068",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 111654,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/111654",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "IDE"
       ],
       "criteria": []
     },
@@ -2143,6 +3422,34 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 113130,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/113130",
+      "state": "OPEN",
+      "platforms": [
+        "iOS"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 113163,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/113163",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 113362,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/113362",
@@ -2152,6 +3459,20 @@
       ],
       "surfaces": [
         "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 113505,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/113505",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -2173,6 +3494,179 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 113943,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/113943",
+      "state": "UNKNOWN",
+      "platforms": [
+        "iOS"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 114100,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/114100",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 114379,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/114379",
+      "state": "OPEN",
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 114463,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/114463",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 114914,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/114914",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 115148,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/115148",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 115379,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/115379",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 115788,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/115788",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 116386,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/116386",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 116542,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/116542",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 116625,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/116625",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 116716,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/116716",
+      "state": "OPEN",
+      "platforms": [
+        "Android"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 116743,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/116743",
@@ -2183,6 +3677,106 @@
       "surfaces": [
         "CLI",
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117116,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117116",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117121,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117121",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117148,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117148",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117172,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117172",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117284,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117284",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117434,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117434",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117557,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117557",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
       ],
       "criteria": []
     },
@@ -2202,6 +3796,134 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 117640,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117640",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117647,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117647",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117662,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117662",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117813,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117813",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117830,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117830",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117861,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117861",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 117946,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/117946",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 118063,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/118063",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 118365,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/118365",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 118444,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/118444",
@@ -2215,6 +3937,20 @@
       "criteria": [
         "2.1.1"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 118515,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/118515",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -2290,6 +4026,35 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 119077,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119077",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 119105,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/119105",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 119328,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/119328",
@@ -2360,6 +4125,22 @@
     },
     {
       "repo": "google-gemini/gemini-cli",
+      "number": 1220,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/1220",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
       "number": 1553,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/1553",
@@ -2374,6 +4155,50 @@
       "criteria": [
         "2.1.1"
       ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 1776,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/1776",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 2451,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/2451",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 2795,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/2795",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "google-gemini/gemini-cli",
@@ -2393,6 +4218,20 @@
     },
     {
       "repo": "google-gemini/gemini-cli",
+      "number": 3435,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/3435",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
       "number": 4155,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/4155",
@@ -2405,6 +4244,22 @@
       ],
       "criteria": [
         "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 4646,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/4646",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
       ]
     },
     {
@@ -2425,6 +4280,137 @@
     },
     {
       "repo": "google-gemini/gemini-cli",
+      "number": 5148,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/5148",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 5152,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/5152",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 6316,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/6316",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 6435,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/6435",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 6654,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/6654",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 7309,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/7309",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 7594,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/7594",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 7776,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/7776",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 7777,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/7777",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
       "number": 7868,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/7868",
@@ -2441,12 +4427,127 @@
     },
     {
       "repo": "google-gemini/gemini-cli",
+      "number": 8210,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/8210",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 8212,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/8212",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 9009,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/9009",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
       "number": 10724,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/10724",
       "state": "UNKNOWN",
       "platforms": [
         "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 10907,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/10907",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 11102,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/11102",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 11305,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/11305",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 11399,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/11399",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "number": 12392,
+      "product": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/12392",
+      "state": "UNRESOLVED_CLOSED",
+      "platforms": [
+        "Windows"
       ],
       "surfaces": [
         "CLI"
@@ -2535,7 +4636,7 @@
       "number": 15014,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/15014",
-      "state": "UNKNOWN",
+      "state": "UNRESOLVED_CLOSED",
       "platforms": [
         "Windows"
       ],
@@ -2641,7 +4742,7 @@
       "number": 18152,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/18152",
-      "state": "UNKNOWN",
+      "state": "UNRESOLVED_CLOSED",
       "platforms": [
         "Linux"
       ],
@@ -2689,7 +4790,7 @@
       "number": 19465,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/19465",
-      "state": "UNKNOWN",
+      "state": "UNRESOLVED_CLOSED",
       "platforms": [
         "Unknown"
       ],
@@ -2703,7 +4804,7 @@
       "number": 20213,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/20213",
-      "state": "UNKNOWN",
+      "state": "UNRESOLVED_CLOSED",
       "platforms": [
         "Linux"
       ],
@@ -2747,7 +4848,7 @@
       "number": 20889,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/20889",
-      "state": "UNKNOWN",
+      "state": "BOT_SWEPT",
       "platforms": [
         "macOS"
       ],
@@ -2777,7 +4878,7 @@
       "number": 21099,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/21099",
-      "state": "UNKNOWN",
+      "state": "BOT_SWEPT",
       "platforms": [
         "Unknown"
       ],
@@ -2910,7 +5011,7 @@
       "number": 25428,
       "product": "Gemini CLI",
       "url": "https://github.com/google-gemini/gemini-cli/issues/25428",
-      "state": "UNKNOWN",
+      "state": "BOT_SWEPT",
       "platforms": [
         "Linux"
       ],
@@ -2965,6 +5066,52 @@
     },
     {
       "repo": "openai/codex",
+      "number": 150,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/150",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 2084,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/2084",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 3933,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/3933",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 4008,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/4008",
@@ -2977,6 +5124,187 @@
       ],
       "criteria": [
         "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 11823,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/11823",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 11856,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/11856",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 14187,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/14187",
+      "state": "UNRESOLVED_CLOSED",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 15070,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/15070",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 15241,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/15241",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 15938,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/15938",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 17102,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/17102",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 17530,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/17530",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop",
+        "Web"
+      ],
+      "criteria": [
+        "2.4.3"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 17552,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/17552",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 18855,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/18855",
+      "state": "UNRESOLVED_CLOSED",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1",
+        "2.4.3",
+        "2.4.7"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 20489,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/20489",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 20886,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/20886",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
       ]
     },
     {
@@ -3013,6 +5341,36 @@
     },
     {
       "repo": "openai/codex",
+      "number": 21615,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/21615",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 22816,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/22816",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "2.4.3"
+      ]
+    },
+    {
+      "repo": "openai/codex",
       "number": 22817,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/22817",
@@ -3028,6 +5386,41 @@
     },
     {
       "repo": "openai/codex",
+      "number": 23048,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/23048",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2",
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 24810,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/24810",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI",
+        "Mobile"
+      ],
+      "criteria": [
+        "1.3.1",
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
       "number": 25740,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/25740",
@@ -3040,6 +5433,22 @@
       ],
       "criteria": [
         "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 26491,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/26491",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
       ]
     },
     {
@@ -3075,6 +5484,20 @@
     },
     {
       "repo": "openai/codex",
+      "number": 30708,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/30708",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 30968,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/30968",
@@ -3084,6 +5507,20 @@
       ],
       "surfaces": [
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 31382,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/31382",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Unknown"
       ],
       "criteria": []
     },
@@ -3100,6 +5537,99 @@
         "Desktop"
       ],
       "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 32375,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/32375",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.2",
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 32709,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/32709",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 33005,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/33005",
+      "state": "UNRESOLVED_CLOSED",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 33323,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/33323",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 34112,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/34112",
+      "state": "OPEN",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 34211,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/34211",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
     },
     {
       "repo": "openai/codex",
@@ -3131,6 +5661,129 @@
         "Desktop"
       ],
       "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 34974,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/34974",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 35447,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/35447",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 35660,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/35660",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 35848,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/35848",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1",
+        "2.4.7"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 35919,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/35919",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 35975,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/35975",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 36813,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/36813",
+      "state": "OPEN",
+      "platforms": [
+        "iOS"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 36833,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/36833",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
     },
     {
       "repo": "openai/codex",
@@ -3166,6 +5819,39 @@
     },
     {
       "repo": "openai/codex",
+      "number": 38013,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/38013",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 38246,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/38246",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "openai/codex",
       "number": 38324,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/38324",
@@ -3180,6 +5866,23 @@
     },
     {
       "repo": "openai/codex",
+      "number": 38398,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/38398",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2",
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "openai/codex",
       "number": 38839,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/38839",
@@ -3189,6 +5892,21 @@
       ],
       "surfaces": [
         "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 38873,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/38873",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop",
+        "IDE"
       ],
       "criteria": []
     },
@@ -3210,6 +5928,125 @@
     },
     {
       "repo": "openai/codex",
+      "number": 39229,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/39229",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 39884,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/39884",
+      "state": "OPEN",
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 40246,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/40246",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 40694,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/40694",
+      "state": "OPEN",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 41374,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/41374",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 41582,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/41582",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 41763,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/41763",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 41813,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/41813",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 43692,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/43692",
@@ -3224,6 +6061,50 @@
     },
     {
       "repo": "openai/codex",
+      "number": 44684,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/44684",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 44728,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/44728",
+      "state": "UNRESOLVED_CLOSED",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 44827,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/44827",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 45234,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/45234",
@@ -3233,6 +6114,21 @@
       ],
       "surfaces": [
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 45453,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/45453",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -3268,6 +6164,34 @@
     },
     {
       "repo": "openai/codex",
+      "number": 46280,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/46280",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 46452,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/46452",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 46813,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/46813",
@@ -3297,6 +6221,80 @@
       ],
       "criteria": [
         "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 47522,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/47522",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 47528,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/47528",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 48559,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/48559",
+      "state": "OPEN",
+      "platforms": [
+        "iOS"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 48705,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/48705",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 49101,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/49101",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
       ]
     },
     {
@@ -3347,6 +6345,158 @@
     },
     {
       "repo": "openai/codex",
+      "number": 51143,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/51143",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 51531,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/51531",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 51863,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/51863",
+      "state": "OPEN",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52168,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52168",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52319,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52319",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52473,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52473",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52596,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52596",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Web"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52598,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52598",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Web"
+      ],
+      "criteria": [
+        "1.1.1",
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52599,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52599",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Web"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52602,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52602",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Web"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 52719,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/52719",
@@ -3360,6 +6510,36 @@
       "criteria": [
         "2.1.1",
         "2.4.7"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 52784,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/52784",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 53321,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/53321",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
       ]
     },
     {
@@ -3380,6 +6560,79 @@
     },
     {
       "repo": "openai/codex",
+      "number": 53900,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/53900",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop",
+        "Web"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 54471,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/54471",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 54979,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/54979",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 56136,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/56136",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 56145,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/56145",
+      "state": "OPEN",
+      "platforms": [
+        "iOS"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 56739,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/56739",
@@ -3389,6 +6642,70 @@
       ],
       "surfaces": [
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 56849,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/56849",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 57010,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/57010",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 57020,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/57020",
+      "state": "OPEN",
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 57156,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/57156",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Unknown"
       ],
       "criteria": []
     },
@@ -3422,6 +6739,34 @@
     },
     {
       "repo": "openai/codex",
+      "number": 57428,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/57428",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 57881,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/57881",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 58149,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/58149",
@@ -3438,6 +6783,22 @@
     },
     {
       "repo": "openai/codex",
+      "number": 58353,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/58353",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
       "number": 58386,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/58386",
@@ -3450,6 +6811,22 @@
       ],
       "criteria": [
         "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 58442,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/58442",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
       ]
     },
     {
@@ -3483,6 +6860,81 @@
     },
     {
       "repo": "openai/codex",
+      "number": 59353,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/59353",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 59419,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/59419",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop",
+        "Web"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 60202,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/60202",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 60254,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/60254",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 60348,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/60348",
+      "state": "OPEN",
+      "platforms": [
+        "Linux",
+        "Android"
+      ],
+      "surfaces": [
+        "CLI",
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 61086,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/61086",
@@ -3496,6 +6948,80 @@
         "IDE"
       ],
       "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61149,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61149",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61171,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61171",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61360,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61360",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61497,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61497",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61512,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61512",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
     },
     {
       "repo": "openai/codex",
@@ -3513,6 +7039,80 @@
     },
     {
       "repo": "openai/codex",
+      "number": 61623,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61623",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61745,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61745",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 61816,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/61816",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 62597,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/62597",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 62598,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/62598",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 63127,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/63127",
@@ -3522,6 +7122,160 @@
       ],
       "surfaces": [
         "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 63150,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/63150",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 63547,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/63547",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 63573,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/63573",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 63840,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/63840",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 64283,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/64283",
+      "state": "OPEN",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 64693,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/64693",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 64709,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/64709",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 64922,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/64922",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 64967,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/64967",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 65293,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/65293",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Unknown"
       ],
       "criteria": []
     },
@@ -3573,6 +7327,36 @@
     },
     {
       "repo": "openai/codex",
+      "number": 66049,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/66049",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 66533,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/66533",
+      "state": "OPEN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "openai/codex",
       "number": 66633,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/66633",
@@ -3586,6 +7370,48 @@
       "criteria": [
         "2.1.1"
       ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 66810,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/66810",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67008,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67008",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67118,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67118",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "openai/codex",
@@ -3617,6 +7443,127 @@
     },
     {
       "repo": "openai/codex",
+      "number": 67503,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67503",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67534,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67534",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67645,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67645",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67722,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67722",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67826,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67826",
+      "state": "OPEN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 67846,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/67846",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 68123,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/68123",
+      "state": "OPEN",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 68233,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/68233",
+      "state": "OPEN",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 68318,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/68318",
@@ -3628,6 +7575,38 @@
         "CLI"
       ],
       "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 68363,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/68363",
+      "state": "OPEN",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 68850,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/68850",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
     },
     {
       "repo": "openai/codex",
@@ -3652,6 +7631,20 @@
       "platforms": [
         "Windows",
         "Android"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 69455,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/69455",
+      "state": "OPEN",
+      "platforms": [
+        "iOS"
       ],
       "surfaces": [
         "Mobile"

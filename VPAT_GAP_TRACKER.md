@@ -8,12 +8,12 @@ These checks describe the current retrieval attempt. Reviewed claims below stay 
 
 | Vendor | Checked UTC | Source check |
 | --- | --- | --- |
-| ChatGPT | 2026-12-23T03:40:53+00:00 | unavailable |
-| Claude | 2026-12-23T03:40:53+00:00 | unavailable |
-| Gemini | 2026-12-23T03:40:53+00:00 | checked |
-| Grok | 2026-12-23T03:40:53+00:00 | unavailable |
-| Microsoft Copilot | 2026-12-23T03:40:53+00:00 | checked |
-| Perplexity | 2026-12-23T03:40:53+00:00 | unavailable |
+| ChatGPT | 2026-12-23T03:44:32+00:00 | unavailable |
+| Claude | 2026-12-23T03:44:32+00:00 | unavailable |
+| Gemini | 2026-12-23T03:44:32+00:00 | checked |
+| Grok | 2026-12-23T03:44:32+00:00 | unavailable |
+| Microsoft Copilot | 2026-12-23T03:44:32+00:00 | checked |
+| Perplexity | 2026-12-23T03:44:32+00:00 | unavailable |
 
 ## Coverage
 
