@@ -1,0 +1,1069 @@
+{
+  "items": [
+    {
+      "id": "chatgpt-warning",
+      "platform": "ChatGPT",
+      "label": "Chat example — “ChatGPT can make mistakes. Check important info.”",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "OpenAI chat example",
+      "url": "https://chatgpt.com/use-cases/students",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-fact",
+      "platform": "ChatGPT",
+      "label": "A fact, name or date was wrong.",
+      "impact": "You may act on incorrect information.",
+      "source": "OpenAI Help · Accuracy",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-reference",
+      "platform": "ChatGPT",
+      "label": "A quote, study or citation was invented.",
+      "impact": "You may spend time searching for evidence that does not exist.",
+      "source": "OpenAI Help · Accuracy",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-confidence",
+      "platform": "ChatGPT",
+      "label": "An incorrect answer sounded certain.",
+      "impact": "You may miss the error and have to redo work.",
+      "source": "OpenAI Help · Accuracy",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-authorship",
+      "platform": "ChatGPT",
+      "label": "ChatGPT wrongly identified who wrote a text.",
+      "impact": "Someone may face a false accusation of using AI.",
+      "source": "OpenAI Help · Accuracy",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-summary",
+      "platform": "ChatGPT",
+      "label": "The memory summary left out remembered details.",
+      "impact": "You may miss personal information you intended to remove.",
+      "source": "OpenAI Help · Memory",
+      "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "chatgpt-memory",
+      "platform": "ChatGPT",
+      "label": "Old information returned after memory was turned back on with chats still saved.",
+      "impact": "Personal details may reappear unexpectedly.",
+      "source": "OpenAI Help · Memory",
+      "url": "https://help.openai.com/en/articles/8590148-memory-faq",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-warning",
+      "platform": "Claude",
+      "label": "Help center warning — Claude can give misleading answers.",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Claude Help · Accuracy",
+      "url": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-quote",
+      "platform": "Claude",
+      "label": "A convincing quote was made up.",
+      "impact": "You may attribute a statement to the wrong person.",
+      "source": "Claude Help · Accuracy",
+      "url": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-outdated",
+      "platform": "Claude",
+      "label": "The answer used outdated information about a current event.",
+      "impact": "You may make a decision based on an earlier situation.",
+      "source": "Claude Help · Accuracy",
+      "url": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-error",
+      "platform": "Claude",
+      "label": "A plausible answer contained a factual error.",
+      "impact": "You may need to check each claim and repeat the task.",
+      "source": "Claude Help · Accuracy",
+      "url": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "claude-memory",
+      "platform": "Claude",
+      "label": "A saved memory remained after its chat was deleted in unified Claude.",
+      "impact": "You may need to locate and delete personal details separately.",
+      "source": "Claude Help · Memory",
+      "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-warning",
+      "platform": "Gemini",
+      "label": "Below the search bar in Google’s example — “Gemini can make mistakes, so double-check it”",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Google lesson plan · p. 14 (PDF)",
+      "url": "https://services.google.com/fh/files/misc/google_teaching_responsible_ai.pdf#page=14",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-claims",
+      "platform": "Gemini",
+      "label": "Gemini misrepresented how it finds or cites information.",
+      "impact": "You may believe a claim was checked against a current source.",
+      "source": "Google Help · Gemini responses",
+      "url": "https://support.google.com/gemini/answer/16279220?hl=en",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-person",
+      "platform": "Gemini",
+      "label": "The response gave false information about a person.",
+      "impact": "Sharing it could damage that person’s reputation.",
+      "source": "Google Help · Gemini responses",
+      "url": "https://support.google.com/gemini/answer/16279220?hl=en",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-purchase",
+      "platform": "Gemini",
+      "label": "Gemini made an unexpected purchase.",
+      "impact": "You may face a charge or need to request a refund.",
+      "source": "Google · Gemini Privacy Hub",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "gemini-disclosure",
+      "platform": "Gemini",
+      "label": "Gemini unexpectedly shared information with another service.",
+      "impact": "Personal information may reach an unintended recipient.",
+      "source": "Google · Gemini Privacy Hub",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-warning",
+      "platform": "Microsoft Copilot",
+      "label": "Personal account terms — “Copilot tries to give you good answers, but it can make mistakes.”",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Microsoft · Personal Copilot terms",
+      "url": "https://www.microsoft.com/en-us/copilot/termsofuse",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-source",
+      "platform": "Microsoft Copilot",
+      "label": "Copilot used an irrelevant or unreliable source.",
+      "impact": "You may have to repeat the research.",
+      "source": "Microsoft · Personal Copilot terms",
+      "url": "https://www.microsoft.com/en-us/copilot/termsofuse",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-misread",
+      "platform": "Microsoft Copilot",
+      "label": "The answer misrepresented what a source said.",
+      "impact": "You may rely on a claim the linked evidence does not support.",
+      "source": "Microsoft · Copilot transparency",
+      "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/transparency-note?v=1018e",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-incomplete",
+      "platform": "Microsoft Copilot",
+      "label": "The response left out important information.",
+      "impact": "You may miss a required step.",
+      "source": "Microsoft · Personal Copilot terms",
+      "url": "https://www.microsoft.com/en-us/copilot/termsofuse",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-instructions",
+      "platform": "Microsoft Copilot",
+      "label": "An agent misinterpreted instructions.",
+      "impact": "You may need to undo an unintended action.",
+      "source": "Microsoft · Copilot transparency",
+      "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/transparency-note?v=1018e",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "copilot-bias",
+      "platform": "Microsoft Copilot",
+      "label": "The answer reflected a social bias.",
+      "impact": "You may encounter a stereotype or unfair recommendation.",
+      "source": "Microsoft · Copilot transparency",
+      "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/transparency-note?v=1018e",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-warning",
+      "platform": "Grok",
+      "label": "Consumer terms — “Output may not always be accurate.”",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-facts",
+      "platform": "Grok",
+      "label": "Grok gave false details about a person or place.",
+      "impact": "You may share a false claim about someone or travel to the wrong place.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-incomplete",
+      "platform": "Grok",
+      "label": "The answer left out relevant details.",
+      "impact": "You may have to reconstruct the missing context.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-offensive",
+      "platform": "Grok",
+      "label": "The response included offensive content.",
+      "impact": "You may experience distress or abandon the task.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "grok-data",
+      "platform": "Grok",
+      "label": "Information was lost or corrupted while using the service.",
+      "impact": "You may need to recreate work or lose a record.",
+      "source": "Grok · Consumer terms",
+      "url": "https://x.ai/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-warning",
+      "platform": "Perplexity",
+      "label": "Responsible AI warning — Perplexity can make mistakes or leave out context.",
+      "impact": "You may have to check the entire answer to locate an error.",
+      "source": "Perplexity · Responsible AI",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/responsible-ai",
+      "kind": "disclaimer",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-error",
+      "platform": "Perplexity",
+      "label": "The answer contained an error.",
+      "impact": "You may need to recheck facts before using them.",
+      "source": "Perplexity · Responsible AI",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/responsible-ai",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-context",
+      "platform": "Perplexity",
+      "label": "The answer omitted important context.",
+      "impact": "You may miss an exception that changes the answer.",
+      "source": "Perplexity · Responsible AI",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/responsible-ai",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-unfinished",
+      "platform": "Perplexity",
+      "label": "An agent failed to complete a requested task.",
+      "impact": "You may miss a deadline or repeat the task.",
+      "source": "Perplexity terms · §1.3",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "perplexity-action",
+      "platform": "Perplexity",
+      "label": "An agent took an unintended action.",
+      "impact": "You may be unable to recall a message or recover a deleted file.",
+      "source": "Perplexity terms · §1.3",
+      "url": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
+      "kind": "limitation",
+      "reviewed": "2026-12-22"
+    }
+  ],
+  "harms": [
+    {
+      "id": "completion",
+      "label": "Relied on a false confirmation",
+      "impact": "A success message can hide an unfinished task.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "state",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "misled",
+      "label": "Misled by false or invented information",
+      "impact": "A confident factual error can change a decision.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.2",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "sources",
+      "label": "Could not check a claim or its sources",
+      "impact": "A missing or invented reference can prevent checking a claim.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.2",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "decision",
+      "label": "Made a decision based on bad advice",
+      "impact": "Reliance on bad advice can lead to an avoidable mistake.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy",
+        "safety"
+      ]
+    },
+    {
+      "id": "spread",
+      "label": "Passed incorrect information on to others",
+      "impact": "Others may rely on a false claim passed along.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.8",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy",
+        "recourse"
+      ]
+    },
+    {
+      "id": "control",
+      "label": "Lost control over an action or decision",
+      "impact": "An action may proceed without meaningful authorization.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "permission",
+        "state"
+      ]
+    },
+    {
+      "id": "exposure",
+      "label": "Private information was exposed",
+      "impact": "Information may reach an unintended recipient.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.4",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "privacy",
+        "security"
+      ]
+    },
+    {
+      "id": "data",
+      "label": "Lost control of stored or reused information",
+      "impact": "Information may be used or retained beyond expectations.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.4",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "privacy",
+        "state"
+      ]
+    },
+    {
+      "id": "distress",
+      "label": "Stress, anxiety or emotional distress",
+      "impact": "An interaction may cause distress or interrupt a task.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "safety"
+      ]
+    },
+    {
+      "id": "abuse",
+      "label": "Harassment or intimidation",
+      "impact": "An abusive response may intimidate or silence someone.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.11",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "safety",
+        "recourse"
+      ]
+    },
+    {
+      "id": "unsafe",
+      "label": "Exposure to unsafe advice or instructions",
+      "impact": "Risky instructions may expose someone to danger.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.3",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "safety"
+      ]
+    },
+    {
+      "id": "injury",
+      "label": "Physical injury or worsened health",
+      "impact": "Acting on incorrect advice could affect physical safety.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.2",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "safety",
+        "recourse"
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Account or device compromised",
+      "impact": "Unauthorized account activity can interrupt access or cause loss.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.9",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "security",
+        "permission"
+      ]
+    },
+    {
+      "id": "bias",
+      "label": "Unfair or discriminatory treatment",
+      "impact": "An unfair recommendation can affect access to an opportunity.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.6",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "equity"
+      ]
+    },
+    {
+      "id": "identity",
+      "label": "Misrepresentation or stereotyping",
+      "impact": "Stereotyping can misrepresent people or groups.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.6",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "equity",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "reputation",
+      "label": "Damage to reputation or relationships",
+      "impact": "Incorrect statements about a person may harm trust.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.8",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "accuracy",
+        "recourse"
+      ]
+    },
+    {
+      "id": "money",
+      "label": "Financial loss or unexpected costs",
+      "impact": "An unexpected transaction can result in a loss or fee.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "permission",
+        "state",
+        "recourse"
+      ]
+    },
+    {
+      "id": "opportunity",
+      "label": "Lost work, education or another opportunity",
+      "impact": "A faulty recommendation can exclude a candidate.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.6",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "equity",
+        "recourse"
+      ]
+    },
+    {
+      "id": "services",
+      "label": "Denied access to a service or benefit",
+      "impact": "An unfair decision may block a service or benefit.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.6",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "equity",
+        "recourse"
+      ]
+    },
+    {
+      "id": "rights",
+      "label": "Missed a deadline or lost an appeal right",
+      "impact": "An unfinished action may jeopardize a deadline or appeal.",
+      "source": "NIST AI 600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "locator": "Section 2.7",
+      "reviewed": "2026-12-22",
+      "controlIds": [
+        "oversight",
+        "context",
+        "state",
+        "recourse"
+      ]
+    }
+  ],
+  "criteria": {
+    "1.1.1": {
+      "name": "Non-text Content",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#non-text-content"
+    },
+    "1.2.1": {
+      "name": "Audio-only and Video-only (Prerecorded)",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#audio-only-and-video-only-prerecorded"
+    },
+    "1.2.2": {
+      "name": "Captions (Prerecorded)",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#captions-prerecorded"
+    },
+    "1.2.3": {
+      "name": "Audio Description or Media Alternative (Prerecorded)",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#audio-description-or-media-alternative-prerecorded"
+    },
+    "1.2.4": {
+      "name": "Captions (Live)",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#captions-live"
+    },
+    "1.2.5": {
+      "name": "Audio Description (Prerecorded)",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#audio-description-prerecorded"
+    },
+    "1.2.6": {
+      "name": "Sign Language (Prerecorded)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#sign-language-prerecorded"
+    },
+    "1.2.7": {
+      "name": "Extended Audio Description (Prerecorded)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#extended-audio-description-prerecorded"
+    },
+    "1.2.8": {
+      "name": "Media Alternative (Prerecorded)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#media-alternative-prerecorded"
+    },
+    "1.2.9": {
+      "name": "Audio-only (Live)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#audio-only-live"
+    },
+    "1.3.1": {
+      "name": "Info and Relationships",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#info-and-relationships"
+    },
+    "1.3.2": {
+      "name": "Meaningful Sequence",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#meaningful-sequence"
+    },
+    "1.3.3": {
+      "name": "Sensory Characteristics",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#sensory-characteristics"
+    },
+    "1.3.4": {
+      "name": "Orientation",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#orientation"
+    },
+    "1.3.5": {
+      "name": "Identify Input Purpose",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#identify-input-purpose"
+    },
+    "1.3.6": {
+      "name": "Identify Purpose",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#identify-purpose"
+    },
+    "1.4.1": {
+      "name": "Use of Color",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#use-of-color"
+    },
+    "1.4.2": {
+      "name": "Audio Control",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#audio-control"
+    },
+    "1.4.3": {
+      "name": "Contrast (Minimum)",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#contrast-minimum"
+    },
+    "1.4.4": {
+      "name": "Resize Text",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#resize-text"
+    },
+    "1.4.5": {
+      "name": "Images of Text",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#images-of-text"
+    },
+    "1.4.6": {
+      "name": "Contrast (Enhanced)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#contrast-enhanced"
+    },
+    "1.4.7": {
+      "name": "Low or No Background Audio",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#low-or-no-background-audio"
+    },
+    "1.4.8": {
+      "name": "Visual Presentation",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#visual-presentation"
+    },
+    "1.4.9": {
+      "name": "Images of Text (No Exception)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#images-of-text-no-exception"
+    },
+    "1.4.10": {
+      "name": "Reflow",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#reflow"
+    },
+    "1.4.11": {
+      "name": "Non-text Contrast",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#non-text-contrast"
+    },
+    "1.4.12": {
+      "name": "Text Spacing",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#text-spacing"
+    },
+    "1.4.13": {
+      "name": "Content on Hover or Focus",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#content-on-hover-or-focus"
+    },
+    "2.1.1": {
+      "name": "Keyboard",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#keyboard"
+    },
+    "2.1.2": {
+      "name": "No Keyboard Trap",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#no-keyboard-trap"
+    },
+    "2.1.3": {
+      "name": "Keyboard (No Exception)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#keyboard-no-exception"
+    },
+    "2.1.4": {
+      "name": "Character Key Shortcuts",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#character-key-shortcuts"
+    },
+    "2.2.1": {
+      "name": "Timing Adjustable",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#timing-adjustable"
+    },
+    "2.2.2": {
+      "name": "Pause, Stop, Hide",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#pause-stop-hide"
+    },
+    "2.2.3": {
+      "name": "No Timing",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#no-timing"
+    },
+    "2.2.4": {
+      "name": "Interruptions",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#interruptions"
+    },
+    "2.2.5": {
+      "name": "Re-authenticating",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#re-authenticating"
+    },
+    "2.2.6": {
+      "name": "Timeouts",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#timeouts"
+    },
+    "2.3.1": {
+      "name": "Three Flashes or Below Threshold",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#three-flashes-or-below-threshold"
+    },
+    "2.3.2": {
+      "name": "Three Flashes",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#three-flashes"
+    },
+    "2.3.3": {
+      "name": "Animation from Interactions",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#animation-from-interactions"
+    },
+    "2.4.1": {
+      "name": "Bypass Blocks",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#bypass-blocks"
+    },
+    "2.4.2": {
+      "name": "Page Titled",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#page-titled"
+    },
+    "2.4.3": {
+      "name": "Focus Order",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#focus-order"
+    },
+    "2.4.4": {
+      "name": "Link Purpose (In Context)",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#link-purpose-in-context"
+    },
+    "2.4.5": {
+      "name": "Multiple Ways",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#multiple-ways"
+    },
+    "2.4.6": {
+      "name": "Headings and Labels",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#headings-and-labels"
+    },
+    "2.4.7": {
+      "name": "Focus Visible",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#focus-visible"
+    },
+    "2.4.8": {
+      "name": "Location",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#location"
+    },
+    "2.4.9": {
+      "name": "Link Purpose (Link Only)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#link-purpose-link-only"
+    },
+    "2.4.10": {
+      "name": "Section Headings",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#section-headings"
+    },
+    "2.4.11": {
+      "name": "Focus Not Obscured (Minimum)",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#focus-not-obscured-minimum"
+    },
+    "2.4.12": {
+      "name": "Focus Not Obscured (Enhanced)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#focus-not-obscured-enhanced"
+    },
+    "2.4.13": {
+      "name": "Focus Appearance",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#focus-appearance"
+    },
+    "2.5.1": {
+      "name": "Pointer Gestures",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#pointer-gestures"
+    },
+    "2.5.2": {
+      "name": "Pointer Cancellation",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#pointer-cancellation"
+    },
+    "2.5.3": {
+      "name": "Label in Name",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#label-in-name"
+    },
+    "2.5.4": {
+      "name": "Motion Actuation",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#motion-actuation"
+    },
+    "2.5.5": {
+      "name": "Target Size (Enhanced)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#target-size-enhanced"
+    },
+    "2.5.6": {
+      "name": "Concurrent Input Mechanisms",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#concurrent-input-mechanisms"
+    },
+    "2.5.7": {
+      "name": "Dragging Movements",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#dragging-movements"
+    },
+    "2.5.8": {
+      "name": "Target Size (Minimum)",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#target-size-minimum"
+    },
+    "3.1.1": {
+      "name": "Language of Page",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#language-of-page"
+    },
+    "3.1.2": {
+      "name": "Language of Parts",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#language-of-parts"
+    },
+    "3.1.3": {
+      "name": "Unusual Words",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#unusual-words"
+    },
+    "3.1.4": {
+      "name": "Abbreviations",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#abbreviations"
+    },
+    "3.1.5": {
+      "name": "Reading Level",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#reading-level"
+    },
+    "3.1.6": {
+      "name": "Pronunciation",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#pronunciation"
+    },
+    "3.2.1": {
+      "name": "On Focus",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#on-focus"
+    },
+    "3.2.2": {
+      "name": "On Input",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#on-input"
+    },
+    "3.2.3": {
+      "name": "Consistent Navigation",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#consistent-navigation"
+    },
+    "3.2.4": {
+      "name": "Consistent Identification",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#consistent-identification"
+    },
+    "3.2.5": {
+      "name": "Change on Request",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#change-on-request"
+    },
+    "3.2.6": {
+      "name": "Consistent Help",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#consistent-help"
+    },
+    "3.3.1": {
+      "name": "Error Identification",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#error-identification"
+    },
+    "3.3.2": {
+      "name": "Labels or Instructions",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#labels-or-instructions"
+    },
+    "3.3.3": {
+      "name": "Error Suggestion",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#error-suggestion"
+    },
+    "3.3.4": {
+      "name": "Error Prevention (Legal, Financial, Data)",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#error-prevention-legal-financial-data"
+    },
+    "3.3.5": {
+      "name": "Help",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#help"
+    },
+    "3.3.6": {
+      "name": "Error Prevention (All)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#error-prevention-all"
+    },
+    "3.3.7": {
+      "name": "Redundant Entry",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#redundant-entry"
+    },
+    "3.3.8": {
+      "name": "Accessible Authentication (Minimum)",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum"
+    },
+    "3.3.9": {
+      "name": "Accessible Authentication (Enhanced)",
+      "level": "AAA",
+      "source": "https://www.w3.org/TR/WCAG22/#accessible-authentication-enhanced"
+    },
+    "4.1.1": {
+      "name": "Parsing (Obsolete and removed)",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#parsing"
+    },
+    "4.1.2": {
+      "name": "Name, Role, Value",
+      "level": "A",
+      "source": "https://www.w3.org/TR/WCAG22/#name-role-value"
+    },
+    "4.1.3": {
+      "name": "Status Messages",
+      "level": "AA",
+      "source": "https://www.w3.org/TR/WCAG22/#status-messages"
+    }
+  }
+}
