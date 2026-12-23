@@ -638,7 +638,18 @@
       "criterion": "1.1.1",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 7",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Non-text Content",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -646,7 +657,18 @@
       "criterion": "1.2.1",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 8",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Audio-only and Video-only (Prerecorded)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -654,7 +676,18 @@
       "criterion": "1.2.2",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 8",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Captions (Prerecorded)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -662,7 +695,18 @@
       "criterion": "1.2.3",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 9",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Audio Description or Media Alternative (Prerecorded)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -670,7 +714,18 @@
       "criterion": "1.3.1",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 9",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Info and Relationships",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -678,7 +733,18 @@
       "criterion": "1.3.2",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 12",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Meaningful Sequence",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -686,7 +752,18 @@
       "criterion": "1.3.3",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 13",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Sensory Characteristics",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -694,7 +771,18 @@
       "criterion": "1.4.1",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 14",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Use of Color",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -702,7 +790,18 @@
       "criterion": "1.4.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 14",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Audio Control",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -710,7 +809,18 @@
       "criterion": "2.1.1",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 15",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Keyboard",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -718,7 +828,18 @@
       "criterion": "2.1.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 16",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "No Keyboard Trap",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -726,7 +847,18 @@
       "criterion": "2.1.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 16",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Character Key Shortcuts",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -734,7 +866,18 @@
       "criterion": "2.2.1",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 17",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Timing Adjustable",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -742,7 +885,18 @@
       "criterion": "2.2.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 17",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Pause, Stop, Hide",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -750,7 +904,18 @@
       "criterion": "2.3.1",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 18",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Three Flashes or Below Threshold",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -758,7 +923,18 @@
       "criterion": "2.4.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 19",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Bypass Blocks",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -766,7 +942,18 @@
       "criterion": "2.4.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 19",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Page Titled",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -774,7 +961,18 @@
       "criterion": "2.4.3",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 20",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Focus Order",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -782,7 +980,18 @@
       "criterion": "2.4.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 22",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Link Purpose (In Context)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -790,7 +999,18 @@
       "criterion": "2.5.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 22",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Pointer Gestures",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -798,7 +1018,18 @@
       "criterion": "2.5.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 23",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Pointer Cancellation",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -806,7 +1037,18 @@
       "criterion": "2.5.3",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 23",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Label in Name",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -814,7 +1056,18 @@
       "criterion": "2.5.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 24",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Motion Actuation",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -822,7 +1075,18 @@
       "criterion": "3.1.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 24",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Language of Page",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -830,7 +1094,18 @@
       "criterion": "3.2.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 25",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "On Focus",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -838,7 +1113,18 @@
       "criterion": "3.2.2",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 26",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "On Input",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -846,7 +1132,18 @@
       "criterion": "3.3.1",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 26",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Error Identification",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -854,7 +1151,18 @@
       "criterion": "3.3.2",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 28",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Labels or Instructions",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -862,7 +1170,18 @@
       "criterion": "4.1.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 29",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Parsing (Obsolete and removed)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -870,7 +1189,18 @@
       "criterion": "4.1.2",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 29",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Name, Role, Value",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -878,7 +1208,18 @@
       "criterion": "1.2.4",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 37",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Captions (Live)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -886,7 +1227,18 @@
       "criterion": "1.2.5",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 37",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Audio Description (Prerecorded)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -894,7 +1246,18 @@
       "criterion": "1.3.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 38",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Orientation",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -902,7 +1265,18 @@
       "criterion": "1.3.5",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 38",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Identify Input Purpose",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -910,7 +1284,18 @@
       "criterion": "1.4.3",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 39",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Contrast (Minimum)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -918,7 +1303,18 @@
       "criterion": "1.4.4",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 40",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Resize Text",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -926,7 +1322,18 @@
       "criterion": "1.4.5",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 41",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Images of Text",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -934,7 +1341,18 @@
       "criterion": "1.4.10",
       "rating": "Does Not Support",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 41",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Reflow",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -942,7 +1360,18 @@
       "criterion": "1.4.11",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 43",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Non-text Contrast",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -950,7 +1379,18 @@
       "criterion": "1.4.12",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 45",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Text Spacing",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -958,7 +1398,18 @@
       "criterion": "1.4.13",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 45",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Content on Hover or Focus",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -966,7 +1417,18 @@
       "criterion": "2.4.5",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 46",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Multiple Ways",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -974,7 +1436,18 @@
       "criterion": "2.4.6",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 47",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Headings and Labels",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -982,7 +1455,18 @@
       "criterion": "2.4.7",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 48",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Focus Visible",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -990,7 +1474,18 @@
       "criterion": "3.1.2",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 49",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Language of Parts",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -998,7 +1493,18 @@
       "criterion": "3.2.3",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 50",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Consistent Navigation",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -1006,7 +1512,18 @@
       "criterion": "3.2.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 50",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Consistent Identification",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -1014,7 +1531,18 @@
       "criterion": "3.3.3",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 51",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Error Suggestion",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -1022,7 +1550,18 @@
       "criterion": "3.3.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 51",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Error Prevention (Legal, Financial, Data)",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Gemini in Workspace · web",
@@ -1030,7 +1569,18 @@
       "criterion": "4.1.3",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf"
+      "source": "https://services.google.com/fh/files/misc/google_gemini_in_workspace_vpat.pdf",
+      "surface": "web",
+      "standard": "WCAG 2.1",
+      "locator": "p. 52",
+      "dated": "2025-10-08",
+      "build": null,
+      "sha256": "40976f5f8ed820601a644a770b9181ea7db8648e63d703e79fafed7348b50bd0",
+      "name": "Status Messages",
+      "platform": "Gemini",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1038,7 +1588,18 @@
       "criterion": "1.1.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 2",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Non-text Content",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1046,7 +1607,18 @@
       "criterion": "1.2.1",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 3",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Audio-only and Video-only (Prerecorded)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1054,7 +1626,18 @@
       "criterion": "1.2.2",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 4",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Captions (Prerecorded)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1062,7 +1645,18 @@
       "criterion": "1.2.3",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 5",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Audio Description or Media Alternative (Prerecorded)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1070,7 +1664,18 @@
       "criterion": "1.3.1",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 6",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Info and Relationships",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1078,7 +1683,18 @@
       "criterion": "1.3.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 7",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Meaningful Sequence",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1086,7 +1702,18 @@
       "criterion": "1.3.3",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 8",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Sensory Characteristics",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1094,7 +1721,18 @@
       "criterion": "1.4.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 9",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Use of Color",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1102,7 +1740,18 @@
       "criterion": "1.4.2",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 10",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Audio Control",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1110,7 +1759,18 @@
       "criterion": "2.1.1",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 11",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Keyboard",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1118,7 +1778,18 @@
       "criterion": "2.1.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 12",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "No Keyboard Trap",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1126,7 +1797,18 @@
       "criterion": "2.1.4",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 13",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Character Key Shortcuts",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1134,7 +1816,18 @@
       "criterion": "2.2.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 14",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Timing Adjustable",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1142,7 +1835,18 @@
       "criterion": "2.2.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 15",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Pause, Stop, Hide",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1150,7 +1854,18 @@
       "criterion": "2.3.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 16",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Three Flashes or Below Threshold",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1158,7 +1873,18 @@
       "criterion": "2.4.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 17",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Bypass Blocks",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1166,7 +1892,18 @@
       "criterion": "2.4.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 18",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Page Titled",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1174,7 +1911,18 @@
       "criterion": "2.4.3",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 19",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Focus Order",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1182,7 +1930,18 @@
       "criterion": "2.4.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 20",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Link Purpose (In Context)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1190,7 +1949,18 @@
       "criterion": "2.5.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 21",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Pointer Gestures",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1198,7 +1968,18 @@
       "criterion": "2.5.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 22",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Pointer Cancellation",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1206,7 +1987,18 @@
       "criterion": "2.5.3",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 23",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Label in Name",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1214,7 +2006,18 @@
       "criterion": "2.5.4",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 24",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Motion Actuation",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1222,7 +2025,18 @@
       "criterion": "3.1.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 25",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Language of Page",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1230,7 +2044,18 @@
       "criterion": "3.2.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 26",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "On Focus",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1238,7 +2063,18 @@
       "criterion": "3.2.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 27",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "On Input",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1246,7 +2082,18 @@
       "criterion": "3.2.6",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 28",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Consistent Help",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1254,7 +2101,18 @@
       "criterion": "3.3.1",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 29",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Error Identification",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1262,7 +2120,18 @@
       "criterion": "3.3.2",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 30",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Labels or Instructions",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1270,7 +2139,18 @@
       "criterion": "3.3.7",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 31",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Redundant Entry",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1278,7 +2158,18 @@
       "criterion": "4.1.1",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 32",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Parsing (Obsolete and removed)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1286,7 +2177,18 @@
       "criterion": "4.1.2",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 2 row 33",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Name, Role, Value",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1294,7 +2196,18 @@
       "criterion": "1.2.4",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 2",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Captions (Live)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1302,7 +2215,18 @@
       "criterion": "1.2.5",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 3",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Audio Description (Prerecorded)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1310,7 +2234,18 @@
       "criterion": "1.3.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 4",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Orientation",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1318,7 +2253,18 @@
       "criterion": "1.3.5",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 5",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Identify Input Purpose",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1326,7 +2272,18 @@
       "criterion": "1.4.3",
       "rating": "Partially Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 6",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Contrast (Minimum)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1334,7 +2291,18 @@
       "criterion": "1.4.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 7",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Resize Text",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1342,7 +2310,18 @@
       "criterion": "1.4.5",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 8",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Images of Text",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1350,7 +2329,18 @@
       "criterion": "1.4.10",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 9",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Reflow",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1358,7 +2348,18 @@
       "criterion": "1.4.11",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 10",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Non-text Contrast",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1366,7 +2367,18 @@
       "criterion": "1.4.12",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 11",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Text Spacing",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1374,7 +2386,18 @@
       "criterion": "1.4.13",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 12",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Content on Hover or Focus",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1382,7 +2405,18 @@
       "criterion": "2.4.5",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 13",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Multiple Ways",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1390,7 +2424,18 @@
       "criterion": "2.4.6",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 14",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Headings and Labels",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1398,7 +2443,18 @@
       "criterion": "2.4.7",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 15",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Focus Visible",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1406,7 +2462,18 @@
       "criterion": "2.4.11",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 16",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Focus Not Obscured (Minimum)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1414,7 +2481,18 @@
       "criterion": "2.5.7",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 17",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Dragging Movements",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1422,7 +2500,18 @@
       "criterion": "2.5.8",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 18",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Target Size (Minimum)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1430,7 +2519,18 @@
       "criterion": "3.1.2",
       "rating": "Not Applicable",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 19",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Language of Parts",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1438,7 +2538,18 @@
       "criterion": "3.2.3",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 20",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Consistent Navigation",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1446,7 +2557,18 @@
       "criterion": "3.2.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 21",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Consistent Identification",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1454,7 +2576,18 @@
       "criterion": "3.3.3",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 22",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Error Suggestion",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1462,7 +2595,18 @@
       "criterion": "3.3.4",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 23",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Error Prevention (Legal, Financial, Data)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1470,7 +2614,18 @@
       "criterion": "3.3.8",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 24",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Accessible Authentication (Minimum)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1478,7 +2633,18 @@
       "criterion": "4.1.3",
       "rating": "Supports",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 3 row 25",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Status Messages",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1486,7 +2652,18 @@
       "criterion": "1.2.6",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 2",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Sign Language (Prerecorded)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1494,7 +2671,18 @@
       "criterion": "1.2.7",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 3",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Extended Audio Description (Prerecorded)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1502,7 +2690,18 @@
       "criterion": "1.2.8",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 4",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Media Alternative (Prerecorded)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1510,7 +2709,18 @@
       "criterion": "1.2.9",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 5",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Audio-only (Live)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1518,7 +2728,18 @@
       "criterion": "1.3.6",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 6",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Identify Purpose",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1526,7 +2747,18 @@
       "criterion": "1.4.6",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 7",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Contrast (Enhanced)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1534,7 +2766,18 @@
       "criterion": "1.4.7",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 8",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Low or No Background Audio",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1542,7 +2785,18 @@
       "criterion": "1.4.8",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 9",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Visual Presentation",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1550,7 +2804,18 @@
       "criterion": "1.4.9",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 10",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Images of Text (No Exception)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1558,7 +2823,18 @@
       "criterion": "2.1.3",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 11",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Keyboard (No Exception)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1566,7 +2842,18 @@
       "criterion": "2.2.3",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 12",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "No Timing",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1574,7 +2861,18 @@
       "criterion": "2.2.4",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 13",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Interruptions",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1582,7 +2880,18 @@
       "criterion": "2.2.5",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 14",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Re-authenticating",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1590,7 +2899,18 @@
       "criterion": "2.2.6",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 15",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Timeouts",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1598,7 +2918,18 @@
       "criterion": "2.3.2",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 16",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Three Flashes",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1606,7 +2937,18 @@
       "criterion": "2.3.3",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 17",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Animation from Interactions",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1614,7 +2956,18 @@
       "criterion": "2.4.8",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 18",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Location",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1622,7 +2975,18 @@
       "criterion": "2.4.9",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 19",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Link Purpose (Link Only)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1630,7 +2994,18 @@
       "criterion": "2.4.10",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 20",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Section Headings",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1638,7 +3013,18 @@
       "criterion": "2.4.12",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 21",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Focus Not Obscured (Enhanced)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1646,7 +3032,18 @@
       "criterion": "2.4.13",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 22",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Focus Appearance",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1654,7 +3051,18 @@
       "criterion": "2.5.5",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 23",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Target Size (Enhanced)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1662,7 +3070,18 @@
       "criterion": "2.5.6",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 24",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Concurrent Input Mechanisms",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1670,7 +3089,18 @@
       "criterion": "3.1.3",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 25",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Unusual Words",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1678,7 +3108,18 @@
       "criterion": "3.1.4",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 26",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Abbreviations",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1686,7 +3127,18 @@
       "criterion": "3.1.5",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 27",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Reading Level",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1694,7 +3146,18 @@
       "criterion": "3.1.6",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 28",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Pronunciation",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1702,7 +3165,18 @@
       "criterion": "3.2.5",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 29",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Change on Request",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1710,7 +3184,18 @@
       "criterion": "3.3.5",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 30",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Help",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1718,7 +3203,18 @@
       "criterion": "3.3.6",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 31",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Error Prevention (All)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     },
     {
       "product": "Microsoft Copilot · web",
@@ -1726,7 +3222,18 @@
       "criterion": "3.3.9",
       "rating": "Not Evaluated",
       "status": "No matched evidence",
-      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx"
+      "source": "https://cela-aat-acr-landing-prod-afd-cndxcghsfzcrfbfe.b01.azurefd.net/api/file/d/p/334f8d65-a1a3-443c-8968-e144882fe1cb/a/f3f548ff-fb20-4a10-bc29-01e07f432561/f/Microsoft%20Copilot.Web.WCAG_22.docx",
+      "surface": "web",
+      "standard": "WCAG 2.2",
+      "locator": "Table 4 row 32",
+      "dated": "2026-10-06",
+      "build": "Continuous release",
+      "sha256": "ebcfcd8d402158f6c58cace45ecd26b3e62cfdad7a17c7b36004ba61cbf75258",
+      "name": "Accessible Authentication (Enhanced)",
+      "platform": "Microsoft Copilot",
+      "sourceStatus": "checked",
+      "reason": "No tests or issue coverage for this product",
+      "comparisons": []
     }
   ],
   "issues": [
@@ -7694,5 +9201,123 @@
       ],
       "criteria": []
     }
-  ]
+  ],
+  "sources": [
+    {
+      "name": "ChatGPT",
+      "kind": "reports",
+      "status": "unavailable",
+      "attempt": "2026-12-23T03:44:32+00:00",
+      "lastGood": null,
+      "capture": "2026-12-23T03:44:32+00:00",
+      "rows": 0,
+      "failed": true,
+      "lastFailure": "2026-12-23T03:44:32+00:00",
+      "recovered": null
+    },
+    {
+      "name": "Claude",
+      "kind": "reports",
+      "status": "unavailable",
+      "attempt": "2026-12-23T03:44:32+00:00",
+      "lastGood": null,
+      "capture": "2026-12-23T03:44:32+00:00",
+      "rows": 0,
+      "failed": true,
+      "lastFailure": "2026-12-23T03:44:32+00:00",
+      "recovered": null
+    },
+    {
+      "name": "Gemini",
+      "kind": "reports",
+      "status": "checked",
+      "attempt": "2026-12-23T03:44:32+00:00",
+      "lastGood": "2026-12-23T03:44:32+00:00",
+      "capture": "2026-12-23T03:44:32+00:00",
+      "rows": 50,
+      "failed": false,
+      "lastFailure": null,
+      "recovered": null
+    },
+    {
+      "name": "Grok",
+      "kind": "reports",
+      "status": "unavailable",
+      "attempt": "2026-12-23T03:44:32+00:00",
+      "lastGood": null,
+      "capture": "2026-12-23T03:44:32+00:00",
+      "rows": 0,
+      "failed": true,
+      "lastFailure": "2026-12-23T03:44:32+00:00",
+      "recovered": null
+    },
+    {
+      "name": "Microsoft Copilot",
+      "kind": "reports",
+      "status": "checked",
+      "attempt": "2026-12-23T03:44:32+00:00",
+      "lastGood": "2026-12-23T03:44:32+00:00",
+      "capture": "2026-12-23T03:44:32+00:00",
+      "rows": 87,
+      "failed": false,
+      "lastFailure": null,
+      "recovered": null
+    },
+    {
+      "name": "Perplexity",
+      "kind": "reports",
+      "status": "unavailable",
+      "attempt": "2026-12-23T03:44:32+00:00",
+      "lastGood": null,
+      "capture": "2026-12-23T03:44:32+00:00",
+      "rows": 0,
+      "failed": true,
+      "lastFailure": "2026-12-23T03:44:32+00:00",
+      "recovered": null
+    },
+    {
+      "name": "anthropics/claude-code",
+      "kind": "tickets",
+      "status": "searches completed · older issues pending",
+      "attempt": "2026-12-23T03:44:34Z",
+      "lastGood": "2026-12-23T03:44:34Z",
+      "capture": "2026-12-23T03:44:34Z",
+      "rows": 163,
+      "failed": false,
+      "lastFailure": null,
+      "recovered": null
+    },
+    {
+      "name": "openai/codex",
+      "kind": "tickets",
+      "status": "searches completed · older issues pending",
+      "attempt": "2026-12-23T03:44:34Z",
+      "lastGood": "2026-12-23T03:44:34Z",
+      "capture": "2026-12-23T03:44:34Z",
+      "rows": 174,
+      "failed": false,
+      "lastFailure": null,
+      "recovered": null
+    },
+    {
+      "name": "google-gemini/gemini-cli",
+      "kind": "tickets",
+      "status": "searched",
+      "attempt": "2026-12-23T03:44:34Z",
+      "lastGood": "2026-12-23T03:44:34Z",
+      "capture": "2026-12-23T03:44:34Z",
+      "rows": 63,
+      "failed": false,
+      "lastFailure": null,
+      "recovered": null
+    }
+  ],
+  "independent": {
+    "observations": [],
+    "links": [],
+    "events": [],
+    "dependencies": [],
+    "benchmarks": [],
+    "decisions": []
+  }
 }
