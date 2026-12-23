@@ -1,0 +1,16 @@
+name: Check public evidence
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s scripts
+      - run: python3 -B scripts/publish.py
+      - run: git diff --exit-code -- README.md HARMS.md catalog.json VPAT_GAP_TRACKER.md OBSERVATIONS.md collection.json

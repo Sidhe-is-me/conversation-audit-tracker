@@ -27,6 +27,9 @@ jobs:
               age=now-dt.datetime.fromisoformat(stamp.replace("Z","+00:00"))
               if age.total_seconds() < 0 or age > dt.timedelta(hours=30):
                   raise SystemExit("Capture out of date. Check daily run and last good snapshot.")
+          for source in json.load(open("collection.json")):
+              if source["failed"]:
+                  print("::warning::Prior records retained for",source["name"],"last success",source["lastGood"] or "unknown")
           for check in checks:
               if check["status"]!="checked":
                   print("::warning::Review source availability for",check["platform"])

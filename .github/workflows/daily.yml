@@ -28,11 +28,12 @@ jobs:
         run: python3 -B scripts/defects.py --out .
       - name: Render and validate
         run: |
-          if [ "${{ steps.reports.outcome }}" != success ]; then git restore public-acr.json; fi
-          if [ "${{ steps.tickets.outcome }}" != success ]; then git restore A11Y_TRACKER.md a11y_audit_state.json; fi
-          python3 -B scripts/publish.py
+          failed=()
+          if [ "${{ steps.reports.outcome }}" != success ]; then git restore public-acr.json; failed+=(reports); fi
+          if [ "${{ steps.tickets.outcome }}" != success ]; then git restore A11Y_TRACKER.md a11y_audit_state.json; failed+=(tickets); fi
+          python3 -B scripts/publish.py "${failed[@]}"
           python3 -B -m unittest discover -s scripts
-          git add -- README.md HARMS.md catalog.json VPAT_GAP_TRACKER.md public-acr.json A11Y_TRACKER.md a11y_audit_state.json
+          git add -- OBSERVATIONS.md collection.json README.md HARMS.md catalog.json VPAT_GAP_TRACKER.md public-acr.json A11Y_TRACKER.md a11y_audit_state.json
           git diff --cached --stat >> "$GITHUB_STEP_SUMMARY"
       - name: Publish evidence together
         env:
