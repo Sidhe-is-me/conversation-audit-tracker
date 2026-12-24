@@ -20,15 +20,15 @@ The Rows column counts reviewed vendor ratings or indexed tickets retained for t
 
 | Source | Last attempt UTC | Result | Last success UTC | Last outage UTC | Recovered UTC | Rows |
 | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT | 2026-12-23T18:13:43+00:00 | unavailable | Unknown | 2026-12-23T18:13:43+00:00 | Unknown | 0 |
-| Claude | 2026-12-23T18:13:43+00:00 | unavailable | Unknown | 2026-12-23T18:13:43+00:00 | Unknown | 0 |
-| Gemini | 2026-12-23T18:13:43+00:00 | checked | 2026-12-23T18:13:43+00:00 | Unknown | Unknown | 50 |
-| Grok | 2026-12-23T18:13:43+00:00 | unavailable | Unknown | 2026-12-23T18:13:43+00:00 | Unknown | 0 |
-| Microsoft Copilot | 2026-12-23T18:13:43+00:00 | checked | 2026-12-23T18:13:43+00:00 | Unknown | Unknown | 87 |
-| Perplexity | 2026-12-23T18:13:43+00:00 | unavailable | Unknown | 2026-12-23T18:13:43+00:00 | Unknown | 0 |
-| anthropics/claude-code | 2026-12-23T18:13:45Z | searches completed · older issues pending | 2026-12-23T18:13:45Z | Unknown | Unknown | 311 |
-| openai/codex | 2026-12-23T18:13:45Z | searches completed · older issues pending | 2026-12-23T18:13:45Z | Unknown | Unknown | 262 |
-| google-gemini/gemini-cli | 2026-12-23T18:13:45Z | searched | 2026-12-23T18:13:45Z | Unknown | Unknown | 63 |
+| ChatGPT | 2026-12-24T17:56:17+00:00 | unavailable | Unknown | 2026-12-24T17:56:17+00:00 | Unknown | 0 |
+| Claude | 2026-12-24T17:56:17+00:00 | unavailable | Unknown | 2026-12-24T17:56:17+00:00 | Unknown | 0 |
+| Gemini | 2026-12-24T17:56:17+00:00 | checked | 2026-12-24T17:56:17+00:00 | Unknown | Unknown | 50 |
+| Grok | 2026-12-24T17:56:17+00:00 | unavailable | Unknown | 2026-12-24T17:56:17+00:00 | Unknown | 0 |
+| Microsoft Copilot | 2026-12-24T17:56:17+00:00 | checked | 2026-12-24T17:56:17+00:00 | Unknown | Unknown | 87 |
+| Perplexity | 2026-12-24T17:56:17+00:00 | unavailable | Unknown | 2026-12-24T17:56:17+00:00 | Unknown | 0 |
+| anthropics/claude-code | 2026-12-24T17:56:19Z | searches completed · older issues pending | 2026-12-24T17:56:19Z | Unknown | Unknown | 458 |
+| openai/codex | 2026-12-24T17:56:19Z | searches completed · older issues pending | 2026-12-24T17:56:19Z | Unknown | Unknown | 326 |
+| google-gemini/gemini-cli | 2026-12-24T17:56:19Z | searched | 2026-12-24T17:56:19Z | Unknown | Unknown | 63 |
 
 ## Coverage
 
