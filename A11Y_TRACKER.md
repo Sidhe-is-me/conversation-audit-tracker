@@ -1,13 +1,13 @@
 # Public accessibility issue watch
 
-Checked 2026-12-25T17:56:19Z UTC. This is a sample of public reports awaiting review. An issue may be unrelated or obsolete. No audit findings or confirmed fixes are inferred.
+Checked 2026-12-26T16:58:45Z UTC. This is a sample of public reports awaiting review. An issue may be unrelated or obsolete. No audit findings or confirmed fixes are inferred.
 
 ## Source coverage
 
 | Product | Search status | Issues observed | Open | Bot closure signals | Manual unresolved | Other closed |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [Claude Code](https://github.com/anthropics/claude-code/issues) | partial | 610 | 132 | 46 | 0 | 432 |
-| [OpenAI Codex](https://github.com/openai/codex/issues) | partial | 372 | 266 | 0 | 18 | 88 |
+| [Claude Code](https://github.com/anthropics/claude-code/issues) | partial | 749 | 134 | 65 | 0 | 550 |
+| [OpenAI Codex](https://github.com/openai/codex/issues) | searched | 375 | 266 | 0 | 18 | 91 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli/issues) | searched | 63 | 0 | 4 | 6 | 53 |
 
 Partial means backfill or a search stream is incomplete. Records are last observed values. Unavailable searches retain older observations. Counts are unique vendor issues, including duplicates, and cannot estimate prevalence. These products have distinct scopes from vendors’ consumer chat applications.
@@ -16,10 +16,10 @@ Partial means backfill or a search stream is incomplete. Records are last observ
 
 First seen includes historical backfill. A regression signal is a keyword in a title and requires investigation.
 
-- First seen · 198
-- Newly closed · 3
+- First seen · 142
+- Newly closed · 1
 - Reopened · 0
-- Regression signals · 0
+- Regression signals · 2
 
 ## Platform and criterion candidates
 
@@ -28,47 +28,49 @@ A report can mention several systems or checks. These rows overlap. Do not sum t
 | Platform | Potential WCAG criterion | Open | Closed without established fix |
 | --- | --- | ---: | ---: |
 | Android | 1.3.1 | 0 | 1 |
-| Android | Unknown | 6 | 3 |
+| Android | Unknown | 6 | 4 |
 | Linux | 1.3.1 | 2 | 1 |
 | Linux | 1.4.3 | 0 | 5 |
-| Linux | 2.1.1 | 2 | 11 |
+| Linux | 2.1.1 | 2 | 13 |
 | Linux | 2.4.3 | 0 | 1 |
 | Linux | 4.1.2 | 4 | 1 |
-| Linux | Unknown | 36 | 59 |
-| Unknown | 1.3.1 | 1 | 3 |
-| Unknown | 1.4.3 | 0 | 5 |
-| Unknown | 2.1.1 | 9 | 18 |
+| Linux | 4.1.3 | 0 | 2 |
+| Linux | Unknown | 36 | 73 |
+| Unknown | 1.3.1 | 1 | 4 |
+| Unknown | 1.4.11 | 0 | 1 |
+| Unknown | 1.4.3 | 0 | 7 |
+| Unknown | 2.1.1 | 9 | 24 |
 | Unknown | 2.4.3 | 1 | 1 |
-| Unknown | 2.4.7 | 0 | 1 |
-| Unknown | 4.1.2 | 3 | 9 |
-| Unknown | 4.1.3 | 1 | 1 |
-| Unknown | Unknown | 28 | 64 |
+| Unknown | 2.4.7 | 0 | 2 |
+| Unknown | 4.1.2 | 3 | 10 |
+| Unknown | 4.1.3 | 1 | 2 |
+| Unknown | Unknown | 28 | 84 |
 | Windows | 1.1.1 | 1 | 3 |
 | Windows | 1.3.1 | 11 | 12 |
 | Windows | 1.4.11 | 1 | 0 |
 | Windows | 1.4.3 | 2 | 4 |
-| Windows | 2.1.1 | 30 | 25 |
+| Windows | 2.1.1 | 30 | 26 |
 | Windows | 2.1.2 | 1 | 1 |
 | Windows | 2.2.2 | 0 | 1 |
 | Windows | 2.4.3 | 2 | 7 |
 | Windows | 2.4.7 | 2 | 0 |
-| Windows | 4.1.2 | 27 | 40 |
+| Windows | 4.1.2 | 27 | 47 |
 | Windows | 4.1.3 | 4 | 10 |
-| Windows | Unknown | 98 | 148 |
+| Windows | Unknown | 98 | 179 |
 | iOS | 1.3.1 | 0 | 1 |
-| iOS | 4.1.2 | 2 | 0 |
+| iOS | 4.1.2 | 2 | 1 |
 | iOS | 4.1.3 | 1 | 0 |
-| iOS | Unknown | 11 | 3 |
-| macOS | 1.3.1 | 4 | 12 |
+| iOS | Unknown | 11 | 4 |
+| macOS | 1.3.1 | 4 | 14 |
 | macOS | 1.4.11 | 0 | 1 |
-| macOS | 1.4.3 | 1 | 15 |
-| macOS | 2.1.1 | 16 | 33 |
+| macOS | 1.4.3 | 1 | 16 |
+| macOS | 2.1.1 | 16 | 38 |
 | macOS | 2.1.2 | 1 | 0 |
-| macOS | 2.4.3 | 1 | 4 |
+| macOS | 2.4.3 | 1 | 5 |
 | macOS | 2.4.7 | 0 | 2 |
-| macOS | 4.1.2 | 25 | 28 |
-| macOS | 4.1.3 | 1 | 9 |
-| macOS | Unknown | 116 | 200 |
+| macOS | 4.1.2 | 25 | 31 |
+| macOS | 4.1.3 | 1 | 10 |
+| macOS | Unknown | 118 | 246 |
 
 ## Closure watchlist
 
@@ -76,30 +78,105 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 
 | Vendor issue | State | Platform and surface | Assistive technology | Candidate WCAG | Severity | Last update | Closure date | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Claude Code #247](https://github.com/anthropics/claude-code/issues/247) | BOT_SWEPT | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-01-15 | 2026-01-08 | checked |
+| [Claude Code #942](https://github.com/anthropics/claude-code/issues/942) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2025-08-11 | 2025-06-11 | checked |
+| [Claude Code #2237](https://github.com/anthropics/claude-code/issues/2237) | BOT_SWEPT | macOS · CLI | Magnification | Unknown | Unassessed | 2026-01-15 | 2026-01-07 | checked |
 | [Claude Code #3412](https://github.com/anthropics/claude-code/issues/3412) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-12-11 | 2026-08-17 | pending |
+| [Claude Code #4857](https://github.com/anthropics/claude-code/issues/4857) | UNKNOWN | Unknown · CLI | Unknown | 1.4.3 | Unassessed | 2025-08-08 | 2025-07-31 | checked |
+| [Claude Code #5134](https://github.com/anthropics/claude-code/issues/5134) | BOT_SWEPT | macOS · CLI | Unknown | Unknown | Unassessed | 2026-01-14 | 2026-01-06 | checked |
+| [Claude Code #5586](https://github.com/anthropics/claude-code/issues/5586) | BOT_SWEPT | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-01-10 | 2026-01-03 | checked |
+| [Claude Code #7858](https://github.com/anthropics/claude-code/issues/7858) | BOT_SWEPT | macOS · CLI, IDE | Unknown | Unknown | Unassessed | 2026-02-07 | 2026-01-29 | checked |
+| [Claude Code #8508](https://github.com/anthropics/claude-code/issues/8508) | UNKNOWN | macOS · IDE | Unknown | 2.1.1 | Unassessed | 2025-10-12 | 2025-10-04 | checked |
+| [Claude Code #9158](https://github.com/anthropics/claude-code/issues/9158) | DUPLICATE | macOS, Linux · CLI, Desktop | Unknown | 4.1.3 | Unassessed | 2025-10-19 | 2025-10-12 | checked |
+| [Claude Code #9307](https://github.com/anthropics/claude-code/issues/9307) | BOT_SWEPT | Unknown · Unknown | Unknown | Unknown | Unassessed | 2026-01-18 | 2026-01-08 | checked |
+| [Claude Code #9526](https://github.com/anthropics/claude-code/issues/9526) | BOT_SWEPT | macOS · CLI | Unknown | 2.1.1 | Unassessed | 2026-02-14 | 2026-02-07 | checked |
+| [Claude Code #10168](https://github.com/anthropics/claude-code/issues/10168) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-10-07 | 2026-08-17 | pending |
+| [Claude Code #10340](https://github.com/anthropics/claude-code/issues/10340) | BOT_SWEPT | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-01-17 | 2026-01-09 | checked |
+| [Claude Code #10850](https://github.com/anthropics/claude-code/issues/10850) | DUPLICATE | macOS · CLI | Unknown | Unknown | Unassessed | 2025-11-11 | 2025-11-02 | checked |
 | [Claude Code #11371](https://github.com/anthropics/claude-code/issues/11371) | UNKNOWN | Windows · CLI | Unknown | 1.4.3 | Unassessed | 2026-06-21 | 2026-05-02 | pending |
+| [Claude Code #12037](https://github.com/anthropics/claude-code/issues/12037) | BOT_SWEPT | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-01-27 | 2026-01-20 | checked |
+| [Claude Code #12898](https://github.com/anthropics/claude-code/issues/12898) | DUPLICATE | Windows · CLI | Screen reader | Unknown | Unassessed | 2025-12-13 | 2025-12-06 | checked |
+| [Claude Code #13074](https://github.com/anthropics/claude-code/issues/13074) | BOT_SWEPT | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-02-14 | 2026-02-07 | checked |
+| [Claude Code #13183](https://github.com/anthropics/claude-code/issues/13183) | BOT_SWEPT | macOS · CLI | Unknown | Unknown | Unassessed | 2026-03-07 | 2026-02-27 | checked |
 | [Claude Code #13504](https://github.com/anthropics/claude-code/issues/13504) | UNKNOWN | Linux · CLI | Unknown | 2.1.1 | Unassessed | 2026-10-09 | 2026-08-19 | pending |
+| [Claude Code #13848](https://github.com/anthropics/claude-code/issues/13848) | DUPLICATE | Unknown · Unknown | Unknown | Unknown | Unassessed | 2025-12-23 | 2025-12-16 | checked |
+| [Claude Code #13965](https://github.com/anthropics/claude-code/issues/13965) | BOT_SWEPT | Unknown · CLI, Desktop, IDE, Mobile | Unknown | 1.3.1, 1.4.3, 1.4.11, 2.4.7 | Unassessed | 2026-03-07 | 2026-02-27 | checked |
+| [Claude Code #14404](https://github.com/anthropics/claude-code/issues/14404) | DUPLICATE | macOS · CLI | Unknown | 1.4.3 | Unassessed | 2025-12-29 | 2025-12-21 | checked |
+| [Claude Code #15915](https://github.com/anthropics/claude-code/issues/15915) | BOT_SWEPT | Linux · CLI | Unknown | Unknown | Unassessed | 2026-02-22 | 2026-02-15 | checked |
 | [Claude Code #16514](https://github.com/anthropics/claude-code/issues/16514) | UNKNOWN | macOS · CLI | Unknown | 1.4.3 | Unassessed | 2026-11-24 | 2026-11-24 | pending |
+| [Claude Code #17193](https://github.com/anthropics/claude-code/issues/17193) | BOT_SWEPT | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-03-03 | 2026-02-23 | checked |
+| [Claude Code #17779](https://github.com/anthropics/claude-code/issues/17779) | BOT_SWEPT | Linux · CLI | Unknown | 2.1.1 | Unassessed | 2026-03-10 | 2026-02-27 | checked |
+| [Claude Code #17918](https://github.com/anthropics/claude-code/issues/17918) | BOT_SWEPT | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-03-08 | 2026-02-26 | checked |
+| [Claude Code #20196](https://github.com/anthropics/claude-code/issues/20196) | BOT_SWEPT | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-03-08 | 2026-02-28 | checked |
+| [Claude Code #20395](https://github.com/anthropics/claude-code/issues/20395) | DUPLICATE | macOS · CLI, IDE | Unknown | Unknown | Unassessed | 2026-02-03 | 2026-01-27 | checked |
+| [Claude Code #20442](https://github.com/anthropics/claude-code/issues/20442) | BOT_SWEPT | Linux · IDE | Screen reader | Unknown | Unassessed | 2026-03-08 | 2026-02-28 | checked |
+| [Claude Code #20504](https://github.com/anthropics/claude-code/issues/20504) | BOT_SWEPT | Unknown · CLI | Screen reader | Unknown | Unassessed | 2026-03-10 | 2026-02-27 | checked |
+| [Claude Code #20509](https://github.com/anthropics/claude-code/issues/20509) | BOT_SWEPT | Windows · CLI | Unknown | Unknown | Unassessed | 2026-03-10 | 2026-02-27 | checked |
+| [Claude Code #21149](https://github.com/anthropics/claude-code/issues/21149) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-10-09 | 2026-08-19 | pending |
+| [Claude Code #21175](https://github.com/anthropics/claude-code/issues/21175) | UNKNOWN | macOS · CLI | Screen reader | 1.3.1 | Unassessed | 2026-02-03 | 2026-01-27 | checked |
 | [Claude Code #21644](https://github.com/anthropics/claude-code/issues/21644) | UNKNOWN | macOS · CLI, IDE | Unknown | 4.1.2 | Unassessed | 2026-11-28 | 2026-11-28 | pending |
+| [Claude Code #23349](https://github.com/anthropics/claude-code/issues/23349) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-03-13 | 2026-03-05 | pending |
+| [Claude Code #23612](https://github.com/anthropics/claude-code/issues/23612) | DUPLICATE | macOS · Unknown | Unknown | 2.1.1 | Unassessed | 2026-02-16 | 2026-02-09 | checked |
 | [Claude Code #23874](https://github.com/anthropics/claude-code/issues/23874) | BOT_SWEPT | Linux · IDE | Screen reader | Unknown | Unassessed | 2026-04-08 | 2026-04-01 | checked |
+| [Claude Code #23954](https://github.com/anthropics/claude-code/issues/23954) | UNKNOWN | Linux · CLI | Unknown | 2.1.1 | Unassessed | 2026-03-20 | 2026-03-12 | pending |
+| [Claude Code #24563](https://github.com/anthropics/claude-code/issues/24563) | UNKNOWN | macOS · CLI | Unknown | 2.1.1 | Unassessed | 2026-04-22 | 2026-04-14 | pending |
+| [Claude Code #24945](https://github.com/anthropics/claude-code/issues/24945) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-03-01 | 2026-02-22 | checked |
 | [Claude Code #24949](https://github.com/anthropics/claude-code/issues/24949) | BOT_SWEPT | macOS · CLI | Unknown | Unknown | Unassessed | 2026-03-30 | 2026-03-22 | checked |
+| [Claude Code #25056](https://github.com/anthropics/claude-code/issues/25056) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-02-27 | 2026-02-11 | checked |
+| [Claude Code #25095](https://github.com/anthropics/claude-code/issues/25095) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-03-05 | 2026-02-25 | checked |
+| [Claude Code #25101](https://github.com/anthropics/claude-code/issues/25101) | DUPLICATE | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-02-24 | 2026-02-15 | checked |
 | [Claude Code #25785](https://github.com/anthropics/claude-code/issues/25785) | BOT_SWEPT | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-04-04 | 2026-03-25 | checked |
+| [Claude Code #25786](https://github.com/anthropics/claude-code/issues/25786) | DUPLICATE | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-02-26 | 2026-02-18 | checked |
 | [Claude Code #25814](https://github.com/anthropics/claude-code/issues/25814) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-10-24 | 2026-08-25 | checked |
+| [Claude Code #25856](https://github.com/anthropics/claude-code/issues/25856) | UNKNOWN | macOS, Linux · CLI | Unknown | Unknown | Unassessed | 2026-02-23 | 2026-02-15 | checked |
 | [Claude Code #26293](https://github.com/anthropics/claude-code/issues/26293) | BOT_SWEPT | Unknown · CLI, IDE | Unknown | 1.4.3 | Unassessed | 2026-03-26 | 2026-03-18 | checked |
+| [Claude Code #26646](https://github.com/anthropics/claude-code/issues/26646) | DUPLICATE | macOS · Desktop | Unknown | 4.1.2 | Unassessed | 2026-03-02 | 2026-02-22 | checked |
+| [Claude Code #26701](https://github.com/anthropics/claude-code/issues/26701) | DUPLICATE | Unknown · IDE | Screen reader | Unknown | Unassessed | 2026-03-02 | 2026-02-22 | checked |
+| [Claude Code #26730](https://github.com/anthropics/claude-code/issues/26730) | UNKNOWN | Unknown · CLI | Unknown | 2.1.1 | Unassessed | 2026-03-27 | 2026-03-19 | pending |
+| [Claude Code #27357](https://github.com/anthropics/claude-code/issues/27357) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-03-01 | 2026-02-22 | checked |
+| [Claude Code #28058](https://github.com/anthropics/claude-code/issues/28058) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-03-03 | 2026-02-24 | checked |
+| [Claude Code #28130](https://github.com/anthropics/claude-code/issues/28130) | DUPLICATE | Unknown · IDE | Screen reader | Unknown | Unassessed | 2026-03-09 | 2026-02-27 | checked |
+| [Claude Code #28131](https://github.com/anthropics/claude-code/issues/28131) | UNKNOWN | Unknown · IDE | Screen reader | Unknown | Unassessed | 2026-03-03 | 2026-02-24 | checked |
+| [Claude Code #28742](https://github.com/anthropics/claude-code/issues/28742) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-04-05 | 2026-03-26 | pending |
+| [Claude Code #29065](https://github.com/anthropics/claude-code/issues/29065) | UNKNOWN | macOS · CLI | Magnification | Unknown | Unassessed | 2026-03-10 | 2026-03-03 | pending |
 | [Claude Code #29719](https://github.com/anthropics/claude-code/issues/29719) | BOT_SWEPT | Unknown · CLI, Desktop, Mobile | Unknown | Unknown | Unassessed | 2026-04-07 | 2026-03-29 | checked |
+| [Claude Code #29946](https://github.com/anthropics/claude-code/issues/29946) | UNKNOWN | Unknown · CLI | Unknown | 2.1.1 | Unassessed | 2026-03-13 | 2026-03-05 | pending |
+| [Claude Code #30099](https://github.com/anthropics/claude-code/issues/30099) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-03-10 | 2026-03-02 | pending |
+| [Claude Code #30368](https://github.com/anthropics/claude-code/issues/30368) | UNKNOWN | Unknown · IDE | Screen reader | Unknown | Unassessed | 2026-03-14 | 2026-03-07 | pending |
+| [Claude Code #30406](https://github.com/anthropics/claude-code/issues/30406) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-04-08 | 2026-03-31 | pending |
+| [Claude Code #31477](https://github.com/anthropics/claude-code/issues/31477) | UNKNOWN | macOS · CLI, Desktop, Web | Unknown | 1.3.1 | Unassessed | 2026-03-18 | 2026-03-10 | pending |
+| [Claude Code #31632](https://github.com/anthropics/claude-code/issues/31632) | UNKNOWN | Windows · CLI, Desktop | Unknown | 4.1.2 | Unassessed | 2026-03-18 | 2026-03-10 | pending |
+| [Claude Code #32006](https://github.com/anthropics/claude-code/issues/32006) | UNKNOWN | Windows · Desktop | Screen reader | Unknown | Unassessed | 2026-03-18 | 2026-03-11 | pending |
+| [Claude Code #32907](https://github.com/anthropics/claude-code/issues/32907) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-04-15 | 2026-04-07 | pending |
+| [Claude Code #32948](https://github.com/anthropics/claude-code/issues/32948) | UNKNOWN | Unknown · Unknown | Screen reader | 4.1.3 | Unassessed | 2026-03-21 | 2026-03-13 | pending |
+| [Claude Code #33014](https://github.com/anthropics/claude-code/issues/33014) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-03-22 | 2026-03-14 | pending |
+| [Claude Code #33274](https://github.com/anthropics/claude-code/issues/33274) | UNKNOWN | Unknown · IDE | Screen reader | Unknown | Unassessed | 2026-03-24 | 2026-03-15 | pending |
 | [Claude Code #33361](https://github.com/anthropics/claude-code/issues/33361) | DUPLICATE | Windows, Linux · CLI | Unknown | Unknown | Unassessed | 2026-03-22 | 2026-03-15 | checked |
+| [Claude Code #33452](https://github.com/anthropics/claude-code/issues/33452) | UNKNOWN | Unknown · IDE | Screen reader | Unknown | Unassessed | 2026-03-22 | 2026-03-15 | pending |
+| [Claude Code #34513](https://github.com/anthropics/claude-code/issues/34513) | UNKNOWN | macOS, Windows · CLI, Desktop | Unknown | 4.1.2 | Unassessed | 2026-04-20 | 2026-04-13 | pending |
 | [Claude Code #34541](https://github.com/anthropics/claude-code/issues/34541) | UNKNOWN | Unknown · CLI | Braille | Unknown | Unassessed | 2026-07-29 | 2026-05-04 | pending |
 | [Claude Code #35086](https://github.com/anthropics/claude-code/issues/35086) | BOT_SWEPT | Linux · CLI | Unknown | Unknown | Unassessed | 2026-04-30 | 2026-04-23 | checked |
+| [Claude Code #35251](https://github.com/anthropics/claude-code/issues/35251) | UNKNOWN | Unknown · CLI, IDE | Unknown | 2.1.1 | Unassessed | 2026-03-28 | 2026-03-21 | pending |
 | [Claude Code #35257](https://github.com/anthropics/claude-code/issues/35257) | UNKNOWN | Windows · CLI, Desktop | Screen reader, Voice control | 1.1.1, 2.1.1, 4.1.2 | Unassessed | 2026-03-29 | 2026-03-20 | checked |
+| [Claude Code #35263](https://github.com/anthropics/claude-code/issues/35263) | UNKNOWN | Windows · CLI, Desktop, Mobile | Unknown | 4.1.2 | Unassessed | 2026-03-29 | 2026-03-20 | pending |
 | [Claude Code #35273](https://github.com/anthropics/claude-code/issues/35273) | BOT_SWEPT | Windows · CLI, Desktop, Web | Screen reader | 2.4.3, 4.1.2 | Unassessed | 2026-04-30 | 2026-04-18 | checked |
+| [Claude Code #35510](https://github.com/anthropics/claude-code/issues/35510) | UNKNOWN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-03-29 | 2026-03-21 | pending |
 | [Claude Code #35753](https://github.com/anthropics/claude-code/issues/35753) | DUPLICATE | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-03-29 | 2026-03-22 | checked |
 | [Claude Code #35806](https://github.com/anthropics/claude-code/issues/35806) | UNKNOWN | macOS · CLI | Braille | Unknown | Unassessed | 2026-07-06 | 2026-05-16 | pending |
+| [Claude Code #35962](https://github.com/anthropics/claude-code/issues/35962) | UNKNOWN | macOS · IDE | Unknown | 2.1.1, 2.4.3 | Unassessed | 2026-04-25 | 2026-04-15 | pending |
 | [Claude Code #36055](https://github.com/anthropics/claude-code/issues/36055) | BOT_SWEPT | macOS, Windows, Linux · CLI, IDE, Mobile | Unknown | Unknown | Unassessed | 2026-04-30 | 2026-04-19 | checked |
+| [Claude Code #36522](https://github.com/anthropics/claude-code/issues/36522) | UNKNOWN | Windows · CLI, Desktop | Unknown | 4.1.2 | Unassessed | 2026-03-30 | 2026-03-23 | pending |
+| [Claude Code #36765](https://github.com/anthropics/claude-code/issues/36765) | UNKNOWN | Linux · CLI | Screen reader, Braille | Unknown | Unassessed | 2026-04-04 | 2026-03-24 | pending |
 | [Claude Code #36782](https://github.com/anthropics/claude-code/issues/36782) | BOT_SWEPT | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-04-30 | 2026-04-17 | checked |
+| [Claude Code #37367](https://github.com/anthropics/claude-code/issues/37367) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-04-06 | 2026-03-29 | pending |
+| [Claude Code #37403](https://github.com/anthropics/claude-code/issues/37403) | UNKNOWN | Linux · Unknown | Unknown | 4.1.3 | Unassessed | 2026-03-30 | 2026-03-22 | pending |
+| [Claude Code #37412](https://github.com/anthropics/claude-code/issues/37412) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-04-02 | 2026-03-25 | pending |
 | [Claude Code #38473](https://github.com/anthropics/claude-code/issues/38473) | BOT_SWEPT | macOS · CLI, Desktop | Unknown | Unknown | Unassessed | 2026-04-30 | 2026-04-22 | checked |
 | [Claude Code #38958](https://github.com/anthropics/claude-code/issues/38958) | DUPLICATE | macOS · CLI | Unknown | 1.4.3 | Unassessed | 2026-04-05 | 2026-03-29 | checked |
 | [Claude Code #39112](https://github.com/anthropics/claude-code/issues/39112) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-09-27 | 2026-08-07 | pending |
 | [Claude Code #39254](https://github.com/anthropics/claude-code/issues/39254) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-04-04 | 2026-03-27 | checked |
+| [Claude Code #39495](https://github.com/anthropics/claude-code/issues/39495) | UNKNOWN | Unknown · CLI | Unknown | 2.1.1 | Unassessed | 2026-04-07 | 2026-03-30 | pending |
+| [Claude Code #39900](https://github.com/anthropics/claude-code/issues/39900) | UNKNOWN | macOS, Windows, Linux · CLI | Screen reader | Unknown | Unassessed | 2026-04-04 | 2026-03-27 | pending |
 | [Claude Code #39934](https://github.com/anthropics/claude-code/issues/39934) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-06-19 | 2026-04-30 | pending |
 | [Claude Code #40403](https://github.com/anthropics/claude-code/issues/40403) | BOT_SWEPT | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-05-07 | 2026-04-29 | checked |
 | [Claude Code #40939](https://github.com/anthropics/claude-code/issues/40939) | UNKNOWN | Unknown · Mobile | Screen reader | Unknown | Unassessed | 2026-06-22 | 2026-05-03 | pending |
@@ -107,20 +184,28 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #41132](https://github.com/anthropics/claude-code/issues/41132) | UNKNOWN | macOS · IDE | Unknown | 4.1.2 | Unassessed | 2026-06-22 | 2026-05-03 | pending |
 | [Claude Code #41166](https://github.com/anthropics/claude-code/issues/41166) | UNKNOWN | macOS · CLI | Unknown | 2.1.1 | Unassessed | 2026-06-23 | 2026-05-04 | pending |
 | [Claude Code #41173](https://github.com/anthropics/claude-code/issues/41173) | UNKNOWN | Linux · CLI | Unknown | Unknown | Unassessed | 2026-07-01 | 2026-05-12 | pending |
+| [Claude Code #41395](https://github.com/anthropics/claude-code/issues/41395) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-04-07 | 2026-03-31 | pending |
 | [Claude Code #41519](https://github.com/anthropics/claude-code/issues/41519) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-06-24 | 2026-05-05 | pending |
 | [Claude Code #42134](https://github.com/anthropics/claude-code/issues/42134) | UNKNOWN | macOS, Windows · CLI, Desktop | Unknown | 4.1.2 | Unassessed | 2026-07-03 | 2026-05-13 | pending |
 | [Claude Code #42153](https://github.com/anthropics/claude-code/issues/42153) | UNKNOWN | macOS, Windows · Desktop | Unknown | 1.3.1, 2.1.1 | Unassessed | 2026-08-06 | 2026-06-03 | pending |
+| [Claude Code #42684](https://github.com/anthropics/claude-code/issues/42684) | UNKNOWN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-04-11 | 2026-04-03 | pending |
 | [Claude Code #42878](https://github.com/anthropics/claude-code/issues/42878) | UNKNOWN | macOS · IDE | Unknown | 1.4.3 | Unassessed | 2026-07-01 | 2026-05-12 | pending |
 | [Claude Code #43290](https://github.com/anthropics/claude-code/issues/43290) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-07-08 | 2026-05-18 | pending |
 | [Claude Code #43300](https://github.com/anthropics/claude-code/issues/43300) | DUPLICATE | Linux · CLI | Unknown | 1.4.3 | Unassessed | 2026-04-11 | 2026-04-03 | checked |
+| [Claude Code #43347](https://github.com/anthropics/claude-code/issues/43347) | UNKNOWN | iOS · Mobile | Screen reader | 4.1.2 | Unassessed | 2026-04-14 | 2026-04-07 | pending |
+| [Claude Code #43491](https://github.com/anthropics/claude-code/issues/43491) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-04-16 | 2026-04-09 | pending |
 | [Claude Code #43543](https://github.com/anthropics/claude-code/issues/43543) | UNKNOWN | Windows · CLI | Unknown | 2.1.1 | Unassessed | 2026-08-05 | 2026-06-02 | pending |
+| [Claude Code #43780](https://github.com/anthropics/claude-code/issues/43780) | UNKNOWN | Unknown · Unknown | Screen reader | 2.1.1, 4.1.2 | Unassessed | 2026-04-15 | 2026-04-08 | pending |
+| [Claude Code #44510](https://github.com/anthropics/claude-code/issues/44510) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-04-16 | 2026-04-09 | pending |
 | [Claude Code #44538](https://github.com/anthropics/claude-code/issues/44538) | UNKNOWN | macOS · CLI | Unknown | 2.1.1 | Unassessed | 2026-07-09 | 2026-05-19 | pending |
 | [Claude Code #44739](https://github.com/anthropics/claude-code/issues/44739) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-04-18 | 2026-04-10 | checked |
 | [Claude Code #44906](https://github.com/anthropics/claude-code/issues/44906) | UNKNOWN | macOS · CLI | Screen reader, Magnification | Unknown | Unassessed | 2026-09-20 | 2026-07-25 | pending |
+| [Claude Code #45742](https://github.com/anthropics/claude-code/issues/45742) | UNKNOWN | Unknown · CLI | Unknown | 2.1.1 | Unassessed | 2026-04-17 | 2026-04-10 | pending |
 | [Claude Code #46034](https://github.com/anthropics/claude-code/issues/46034) | DUPLICATE | macOS · CLI | Unknown | 1.4.3 | Unassessed | 2026-04-21 | 2026-04-13 | checked |
 | [Claude Code #46828](https://github.com/anthropics/claude-code/issues/46828) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-07-15 | 2026-05-23 | pending |
 | [Claude Code #46859](https://github.com/anthropics/claude-code/issues/46859) | DUPLICATE | macOS · CLI | Unknown | Unknown | Unassessed | 2026-04-22 | 2026-04-15 | checked |
 | [Claude Code #47046](https://github.com/anthropics/claude-code/issues/47046) | UNKNOWN | Windows · CLI | Unknown | Unknown | Unassessed | 2026-07-14 | 2026-05-23 | pending |
+| [Claude Code #47594](https://github.com/anthropics/claude-code/issues/47594) | UNKNOWN | macOS · CLI | Unknown | 4.1.2 | Unassessed | 2026-04-24 | 2026-04-17 | pending |
 | [Claude Code #48226](https://github.com/anthropics/claude-code/issues/48226) | UNKNOWN | macOS · CLI | Unknown | 4.1.2 | Unassessed | 2026-07-28 | 2026-05-29 | pending |
 | [Claude Code #48464](https://github.com/anthropics/claude-code/issues/48464) | UNKNOWN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-07-16 | 2026-05-24 | pending |
 | [Claude Code #48559](https://github.com/anthropics/claude-code/issues/48559) | UNKNOWN | Windows · CLI | Unknown | Unknown | Unassessed | 2026-12-02 | 2026-09-01 | pending |
@@ -130,6 +215,7 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #49286](https://github.com/anthropics/claude-code/issues/49286) | UNKNOWN | Unknown · Unknown | Unknown | 2.1.1 | Unassessed | 2026-05-07 | 2026-04-29 | checked |
 | [Claude Code #49578](https://github.com/anthropics/claude-code/issues/49578) | DUPLICATE | Windows · CLI, Desktop | Screen reader | 2.1.1 | Unassessed | 2026-04-30 | 2026-04-20 | checked |
 | [Claude Code #49602](https://github.com/anthropics/claude-code/issues/49602) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-07-18 | 2026-05-24 | pending |
+| [Claude Code #50179](https://github.com/anthropics/claude-code/issues/50179) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-09-26 | 2026-06-09 | pending |
 | [Claude Code #50415](https://github.com/anthropics/claude-code/issues/50415) | DUPLICATE | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-05-01 | 2026-04-22 | checked |
 | [Claude Code #50719](https://github.com/anthropics/claude-code/issues/50719) | UNKNOWN | macOS · CLI, Desktop | Magnification | 1.3.1, 2.1.1 | Unassessed | 2026-11-29 | 2026-11-29 | pending |
 | [Claude Code #51941](https://github.com/anthropics/claude-code/issues/51941) | UNKNOWN | macOS, Linux · CLI | Unknown | Unknown | Unassessed | 2026-04-30 | 2026-04-22 | checked |
@@ -141,6 +227,7 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #53411](https://github.com/anthropics/claude-code/issues/53411) | UNKNOWN | macOS, Windows, iOS, Android · CLI, Desktop, Mobile | Voice control | Unknown | Unassessed | 2026-07-30 | 2026-05-30 | pending |
 | [Claude Code #53758](https://github.com/anthropics/claude-code/issues/53758) | UNKNOWN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-05-07 | 2026-04-27 | checked |
 | [Claude Code #54116](https://github.com/anthropics/claude-code/issues/54116) | DUPLICATE | Unknown · IDE | Screen reader | Unknown | Unassessed | 2026-05-08 | 2026-05-01 | checked |
+| [Claude Code #54173](https://github.com/anthropics/claude-code/issues/54173) | UNKNOWN | Unknown · IDE | Unknown | Unknown | Unassessed | 2026-09-29 | 2026-08-13 | pending |
 | [Claude Code #54285](https://github.com/anthropics/claude-code/issues/54285) | UNKNOWN | macOS · Desktop | Unknown | 4.1.2 | Unassessed | 2026-06-20 | 2026-05-01 | pending |
 | [Claude Code #54896](https://github.com/anthropics/claude-code/issues/54896) | UNKNOWN | Windows · CLI | Unknown | 1.4.3 | Unassessed | 2026-08-01 | 2026-05-31 | pending |
 | [Claude Code #55199](https://github.com/anthropics/claude-code/issues/55199) | UNKNOWN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-06-22 | 2026-05-04 | pending |
@@ -186,25 +273,34 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #62869](https://github.com/anthropics/claude-code/issues/62869) | BOT_SWEPT | macOS · CLI | Unknown | 1.4.3 | Unassessed | 2026-08-31 | 2026-06-27 | checked |
 | [Claude Code #63490](https://github.com/anthropics/claude-code/issues/63490) | BOT_SWEPT | macOS · CLI | Unknown | Unknown | Unassessed | 2026-09-02 | 2026-07-01 | checked |
 | [Claude Code #63500](https://github.com/anthropics/claude-code/issues/63500) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-30 | 2026-08-05 | pending |
+| [Claude Code #64020](https://github.com/anthropics/claude-code/issues/64020) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-09-09 | 2026-07-06 | pending |
 | [Claude Code #64469](https://github.com/anthropics/claude-code/issues/64469) | BOT_SWEPT | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-09-09 | 2026-07-08 | checked |
 | [Claude Code #64471](https://github.com/anthropics/claude-code/issues/64471) | BOT_SWEPT | macOS · CLI | Unknown | 2.1.1 | Unassessed | 2026-09-06 | 2026-07-04 | checked |
 | [Claude Code #64616](https://github.com/anthropics/claude-code/issues/64616) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-08-05 | 2026-06-02 | pending |
+| [Claude Code #64727](https://github.com/anthropics/claude-code/issues/64727) | UNKNOWN | Windows · CLI | Unknown | Unknown | Unassessed | 2026-09-07 | 2026-07-06 | pending |
+| [Claude Code #64730](https://github.com/anthropics/claude-code/issues/64730) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-09-28 | 2026-08-10 | pending |
 | [Claude Code #64930](https://github.com/anthropics/claude-code/issues/64930) | DUPLICATE | macOS, Windows, Linux · CLI | Unknown | Unknown | Unassessed | 2026-08-08 | 2026-06-06 | checked |
 | [Claude Code #65799](https://github.com/anthropics/claude-code/issues/65799) | BOT_SWEPT | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-09-12 | 2026-07-13 | checked |
+| [Claude Code #65929](https://github.com/anthropics/claude-code/issues/65929) | UNKNOWN | Linux · CLI | Unknown | Unknown | Unassessed | 2026-09-13 | 2026-07-15 | pending |
 | [Claude Code #66472](https://github.com/anthropics/claude-code/issues/66472) | UNKNOWN | Linux · IDE | Screen reader | Unknown | Unassessed | 2026-08-11 | 2026-06-09 | pending |
+| [Claude Code #66507](https://github.com/anthropics/claude-code/issues/66507) | UNKNOWN | macOS · IDE | Unknown | Unknown | Unassessed | 2026-09-14 | 2026-07-17 | pending |
 | [Claude Code #66808](https://github.com/anthropics/claude-code/issues/66808) | UNKNOWN | Linux · CLI | Unknown | 2.1.1 | Unassessed | 2026-09-19 | 2026-07-24 | pending |
 | [Claude Code #66816](https://github.com/anthropics/claude-code/issues/66816) | DUPLICATE | macOS · CLI | Unknown | Unknown | Unassessed | 2026-08-15 | 2026-06-13 | checked |
 | [Claude Code #66930](https://github.com/anthropics/claude-code/issues/66930) | BOT_SWEPT | macOS · CLI, Desktop | Unknown | Unknown | Unassessed | 2026-09-15 | 2026-07-19 | checked |
+| [Claude Code #66996](https://github.com/anthropics/claude-code/issues/66996) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-09-17 | 2026-07-21 | pending |
 | [Claude Code #67003](https://github.com/anthropics/claude-code/issues/67003) | UNKNOWN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-08-16 | 2026-06-14 | pending |
 | [Claude Code #67099](https://github.com/anthropics/claude-code/issues/67099) | UNKNOWN | Unknown · CLI | Screen reader | Unknown | Unassessed | 2026-08-16 | 2026-06-14 | pending |
 | [Claude Code #67289](https://github.com/anthropics/claude-code/issues/67289) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-09-24 | 2026-07-28 | pending |
 | [Claude Code #67477](https://github.com/anthropics/claude-code/issues/67477) | UNKNOWN | macOS · CLI, Desktop | Unknown | 4.1.2 | Unassessed | 2026-09-17 | 2026-07-21 | pending |
 | [Claude Code #67598](https://github.com/anthropics/claude-code/issues/67598) | DUPLICATE | Linux · CLI | Unknown | Unknown | Unassessed | 2026-08-17 | 2026-06-15 | checked |
+| [Claude Code #67711](https://github.com/anthropics/claude-code/issues/67711) | UNKNOWN | Linux · CLI | Unknown | Unknown | Unassessed | 2026-10-09 | 2026-07-22 | pending |
 | [Claude Code #67965](https://github.com/anthropics/claude-code/issues/67965) | UNKNOWN | macOS · Desktop | Screen reader | 2.1.1, 2.4.3, 2.4.7 | Unassessed | 2026-08-18 | 2026-06-15 | checked |
 | [Claude Code #68499](https://github.com/anthropics/claude-code/issues/68499) | UNKNOWN | macOS · Desktop | Unknown | 1.4.3 | Unassessed | 2026-09-21 | 2026-07-27 | pending |
 | [Claude Code #68643](https://github.com/anthropics/claude-code/issues/68643) | UNKNOWN | macOS · CLI | Braille | Unknown | Unassessed | 2026-08-18 | 2026-06-15 | pending |
 | [Claude Code #69144](https://github.com/anthropics/claude-code/issues/69144) | UNKNOWN | macOS, Linux · IDE | Screen reader | Unknown | Unassessed | 2026-08-23 | 2026-06-21 | pending |
 | [Claude Code #69229](https://github.com/anthropics/claude-code/issues/69229) | UNKNOWN | Linux · CLI | Unknown | 1.4.3 | Unassessed | 2026-08-20 | 2026-06-18 | checked |
+| [Claude Code #69625](https://github.com/anthropics/claude-code/issues/69625) | UNKNOWN | Unknown · CLI | Screen reader | Unknown | Unassessed | 2026-09-24 | 2026-08-01 | pending |
+| [Claude Code #69674](https://github.com/anthropics/claude-code/issues/69674) | UNKNOWN | Windows · CLI | Unknown | Unknown | Unassessed | 2026-09-24 | 2026-08-01 | pending |
 | [Claude Code #69718](https://github.com/anthropics/claude-code/issues/69718) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-08-23 | 2026-06-20 | pending |
 | [Claude Code #69853](https://github.com/anthropics/claude-code/issues/69853) | DUPLICATE | macOS · CLI, Web | Screen reader | Unknown | Unassessed | 2026-08-26 | 2026-06-24 | checked |
 | [Claude Code #69996](https://github.com/anthropics/claude-code/issues/69996) | UNKNOWN | Windows · Desktop | Screen reader | 1.3.1, 2.1.1, 2.4.3, 4.1.2, 4.1.3 | Unassessed | 2026-09-17 | 2026-07-21 | pending |
@@ -220,23 +316,30 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #70512](https://github.com/anthropics/claude-code/issues/70512) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-09-27 | 2026-08-08 | pending |
 | [Claude Code #70577](https://github.com/anthropics/claude-code/issues/70577) | UNKNOWN | Windows, Linux · CLI | Unknown | 2.1.1 | Unassessed | 2026-12-14 | 2026-10-25 | pending |
 | [Claude Code #70616](https://github.com/anthropics/claude-code/issues/70616) | UNKNOWN | Windows · CLI | Screen reader, Magnification | 2.4.3 | Unassessed | 2026-08-26 | 2026-06-24 | checked |
+| [Claude Code #70736](https://github.com/anthropics/claude-code/issues/70736) | UNKNOWN | macOS · Desktop, IDE | Unknown | Unknown | Unassessed | 2026-09-28 | 2026-08-09 | pending |
 | [Claude Code #70955](https://github.com/anthropics/claude-code/issues/70955) | UNKNOWN | Windows · CLI | Unknown | Unknown | Unassessed | 2026-11-26 | 2026-09-15 | pending |
 | [Claude Code #71091](https://github.com/anthropics/claude-code/issues/71091) | UNKNOWN | macOS · CLI, Desktop | Unknown | Unknown | Unassessed | 2026-08-31 | 2026-06-28 | checked |
+| [Claude Code #71219](https://github.com/anthropics/claude-code/issues/71219) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-09-28 | 2026-08-10 | pending |
 | [Claude Code #71466](https://github.com/anthropics/claude-code/issues/71466) | UNKNOWN | macOS · Desktop | Screen reader | 1.3.1, 4.1.2, 4.1.3 | Unassessed | 2026-09-01 | 2026-06-29 | checked |
 | [Claude Code #71469](https://github.com/anthropics/claude-code/issues/71469) | BOT_SWEPT | macOS, Windows · Desktop | Screen reader | 4.1.2, 4.1.3 | Unassessed | 2026-11-15 | 2026-09-15 | checked |
 | [Claude Code #71470](https://github.com/anthropics/claude-code/issues/71470) | UNKNOWN | macOS · Desktop | Screen reader | Unknown | Unassessed | 2026-09-28 | 2026-08-11 | pending |
 | [Claude Code #71471](https://github.com/anthropics/claude-code/issues/71471) | UNKNOWN | macOS · Desktop | Screen reader, Voice control | Unknown | Unassessed | 2026-09-01 | 2026-06-29 | checked |
+| [Claude Code #71786](https://github.com/anthropics/claude-code/issues/71786) | UNKNOWN | Unknown · IDE | Unknown | Unknown | Unassessed | 2026-09-29 | 2026-08-13 | pending |
 | [Claude Code #71944](https://github.com/anthropics/claude-code/issues/71944) | UNKNOWN | macOS · Desktop | Magnification | Unknown | Unassessed | 2026-12-08 | 2026-12-08 | pending |
 | [Claude Code #72050](https://github.com/anthropics/claude-code/issues/72050) | DUPLICATE | Windows · Desktop | Screen reader | 1.3.1, 2.2.2 | Unassessed | 2026-09-03 | 2026-07-02 | checked |
+| [Claude Code #72159](https://github.com/anthropics/claude-code/issues/72159) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-10-04 | 2026-08-16 | pending |
 | [Claude Code #72200](https://github.com/anthropics/claude-code/issues/72200) | UNKNOWN | Windows · CLI, IDE | Screen reader | Unknown | Unassessed | 2026-11-01 | 2026-09-05 | pending |
 | [Claude Code #72303](https://github.com/anthropics/claude-code/issues/72303) | UNKNOWN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-10-04 | 2026-08-16 | pending |
 | [Claude Code #72468](https://github.com/anthropics/claude-code/issues/72468) | UNKNOWN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-12-20 | 2026-09-16 | pending |
 | [Claude Code #72614](https://github.com/anthropics/claude-code/issues/72614) | UNKNOWN | Linux · CLI | Unknown | 2.1.1 | Unassessed | 2026-10-11 | 2026-07-03 | pending |
+| [Claude Code #72629](https://github.com/anthropics/claude-code/issues/72629) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-10-09 | 2026-08-18 | pending |
 | [Claude Code #72698](https://github.com/anthropics/claude-code/issues/72698) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-10-09 | 2026-08-18 | pending |
 | [Claude Code #73073](https://github.com/anthropics/claude-code/issues/73073) | UNKNOWN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-10-12 | 2026-08-20 | pending |
 | [Claude Code #73406](https://github.com/anthropics/claude-code/issues/73406) | UNKNOWN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-10-16 | 2026-08-25 | pending |
 | [Claude Code #73408](https://github.com/anthropics/claude-code/issues/73408) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-05 | 2026-08-17 | pending |
+| [Claude Code #73529](https://github.com/anthropics/claude-code/issues/73529) | UNKNOWN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-10-13 | 2026-08-23 | pending |
 | [Claude Code #73530](https://github.com/anthropics/claude-code/issues/73530) | BOT_SWEPT | macOS · CLI | Unknown | 2.1.1 | Unassessed | 2026-11-14 | 2026-09-14 | checked |
+| [Claude Code #73738](https://github.com/anthropics/claude-code/issues/73738) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-17 | 2026-08-25 | pending |
 | [Claude Code #73993](https://github.com/anthropics/claude-code/issues/73993) | UNKNOWN | Unknown · CLI | Screen reader, Magnification | Unknown | Unassessed | 2026-10-18 | 2026-08-26 | pending |
 | [Claude Code #73996](https://github.com/anthropics/claude-code/issues/73996) | UNKNOWN | Unknown · CLI | Screen reader | Unknown | Unassessed | 2026-10-08 | 2026-08-17 | pending |
 | [Claude Code #74102](https://github.com/anthropics/claude-code/issues/74102) | UNKNOWN | Linux · IDE | Screen reader | Unknown | Unassessed | 2026-09-10 | 2026-07-11 | checked |
@@ -249,40 +352,52 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #74632](https://github.com/anthropics/claude-code/issues/74632) | UNKNOWN | Linux · CLI | Unknown | 2.1.1 | Unassessed | 2026-11-29 | 2026-11-29 | pending |
 | [Claude Code #74694](https://github.com/anthropics/claude-code/issues/74694) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-20 | 2026-09-20 | pending |
 | [Claude Code #74759](https://github.com/anthropics/claude-code/issues/74759) | UNKNOWN | Unknown · Unknown | Unknown | Unknown | Unassessed | 2026-10-20 | 2026-08-31 | pending |
+| [Claude Code #74895](https://github.com/anthropics/claude-code/issues/74895) | UNKNOWN | Windows · CLI | Unknown | 2.1.1 | Unassessed | 2026-10-08 | 2026-08-17 | pending |
 | [Claude Code #74897](https://github.com/anthropics/claude-code/issues/74897) | BOT_SWEPT | macOS · CLI, Desktop | Unknown | Unknown | Unassessed | 2026-11-10 | 2026-09-10 | checked |
 | [Claude Code #75196](https://github.com/anthropics/claude-code/issues/75196) | UNKNOWN | macOS · IDE | Unknown | Unknown | Unassessed | 2026-11-04 | 2026-09-06 | pending |
 | [Claude Code #75360](https://github.com/anthropics/claude-code/issues/75360) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-11-24 | 2026-09-26 | pending |
 | [Claude Code #75683](https://github.com/anthropics/claude-code/issues/75683) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-09-08 | 2026-07-08 | checked |
 | [Claude Code #75871](https://github.com/anthropics/claude-code/issues/75871) | UNKNOWN | Windows · CLI, Desktop | Unknown | Unknown | Unassessed | 2026-10-15 | 2026-08-25 | pending |
+| [Claude Code #75920](https://github.com/anthropics/claude-code/issues/75920) | UNKNOWN | Windows · CLI | Unknown | Unknown | Unassessed | 2026-09-09 | 2026-07-09 | pending |
 | [Claude Code #76157](https://github.com/anthropics/claude-code/issues/76157) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-23 | 2026-09-01 | pending |
 | [Claude Code #76252](https://github.com/anthropics/claude-code/issues/76252) | UNKNOWN | macOS · Desktop | Screen reader | 4.1.3 | Unassessed | 2026-10-26 | 2026-09-03 | pending |
 | [Claude Code #76423](https://github.com/anthropics/claude-code/issues/76423) | UNKNOWN | Windows · CLI, Desktop | Unknown | Unknown | Unassessed | 2026-10-27 | 2026-09-03 | pending |
 | [Claude Code #76488](https://github.com/anthropics/claude-code/issues/76488) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-10-26 | 2026-09-03 | pending |
 | [Claude Code #76712](https://github.com/anthropics/claude-code/issues/76712) | UNKNOWN | Windows · IDE, Mobile | Unknown | Unknown | Unassessed | 2026-11-01 | 2026-09-05 | pending |
+| [Claude Code #76781](https://github.com/anthropics/claude-code/issues/76781) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-26 | 2026-09-03 | pending |
 | [Claude Code #76802](https://github.com/anthropics/claude-code/issues/76802) | UNKNOWN | Windows · CLI, Desktop, IDE | Unknown | 4.1.2 | Unassessed | 2026-09-11 | 2026-07-12 | checked |
 | [Claude Code #77072](https://github.com/anthropics/claude-code/issues/77072) | UNKNOWN | Windows · CLI, IDE | Unknown | Unknown | Unassessed | 2026-10-25 | 2026-09-02 | pending |
 | [Claude Code #77161](https://github.com/anthropics/claude-code/issues/77161) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-11-19 | 2026-09-18 | pending |
 | [Claude Code #77174](https://github.com/anthropics/claude-code/issues/77174) | UNKNOWN | macOS · Desktop, IDE | Unknown | Unknown | Unassessed | 2026-10-26 | 2026-09-03 | pending |
 | [Claude Code #77243](https://github.com/anthropics/claude-code/issues/77243) | UNKNOWN | Windows, Linux · CLI | Unknown | 1.4.3 | Unassessed | 2026-11-20 | 2026-11-20 | pending |
 | [Claude Code #77394](https://github.com/anthropics/claude-code/issues/77394) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-11-02 | 2026-09-05 | pending |
+| [Claude Code #77457](https://github.com/anthropics/claude-code/issues/77457) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-26 | 2026-09-03 | pending |
 | [Claude Code #77481](https://github.com/anthropics/claude-code/issues/77481) | UNKNOWN | macOS · Desktop | Unknown | Unknown | Unassessed | 2026-11-19 | 2026-09-18 | pending |
 | [Claude Code #77486](https://github.com/anthropics/claude-code/issues/77486) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-10-26 | 2026-09-03 | pending |
 | [Claude Code #77648](https://github.com/anthropics/claude-code/issues/77648) | UNKNOWN | Unknown · CLI | Screen reader | 4.1.3 | Unassessed | 2026-10-07 | 2026-08-17 | pending |
 | [Claude Code #77808](https://github.com/anthropics/claude-code/issues/77808) | UNKNOWN | Linux · IDE | Unknown | 1.4.3 | Unassessed | 2026-11-25 | 2026-09-28 | pending |
 | [Claude Code #78068](https://github.com/anthropics/claude-code/issues/78068) | UNKNOWN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-11-25 | 2026-09-29 | pending |
 | [Claude Code #78069](https://github.com/anthropics/claude-code/issues/78069) | UNKNOWN | macOS, Linux · IDE | Screen reader | Unknown | Unassessed | 2026-09-15 | 2026-07-19 | checked |
+| [Claude Code #78456](https://github.com/anthropics/claude-code/issues/78456) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-09-18 | 2026-07-24 | pending |
 | [Claude Code #78506](https://github.com/anthropics/claude-code/issues/78506) | UNKNOWN | macOS · CLI | Unknown | 2.1.1 | Unassessed | 2026-10-29 | 2026-09-04 | pending |
 | [Claude Code #78625](https://github.com/anthropics/claude-code/issues/78625) | UNKNOWN | Unknown · IDE | Unknown | Unknown | Unassessed | 2026-12-03 | 2026-10-10 | pending |
+| [Claude Code #78634](https://github.com/anthropics/claude-code/issues/78634) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-30 | 2026-09-04 | pending |
 | [Claude Code #78763](https://github.com/anthropics/claude-code/issues/78763) | UNKNOWN | macOS · CLI | Unknown | 4.1.2 | Unassessed | 2026-10-29 | 2026-09-04 | pending |
 | [Claude Code #78765](https://github.com/anthropics/claude-code/issues/78765) | UNKNOWN | Windows · Unknown | Unknown | 4.1.2 | Unassessed | 2026-11-19 | 2026-09-19 | pending |
 | [Claude Code #78851](https://github.com/anthropics/claude-code/issues/78851) | UNKNOWN | macOS · Desktop | Unknown | 2.1.1 | Unassessed | 2026-11-18 | 2026-09-18 | pending |
+| [Claude Code #78854](https://github.com/anthropics/claude-code/issues/78854) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-09-19 | 2026-07-25 | pending |
 | [Claude Code #79372](https://github.com/anthropics/claude-code/issues/79372) | UNKNOWN | Windows · CLI | Unknown | Unknown | Unassessed | 2026-10-31 | 2026-09-05 | pending |
 | [Claude Code #79506](https://github.com/anthropics/claude-code/issues/79506) | UNKNOWN | Windows · CLI | Screen reader | 1.3.1 | Unassessed | 2026-10-28 | 2026-09-03 | pending |
+| [Claude Code #79632](https://github.com/anthropics/claude-code/issues/79632) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-29 | 2026-09-04 | pending |
 | [Claude Code #80151](https://github.com/anthropics/claude-code/issues/80151) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-03 | 2026-10-11 | pending |
 | [Claude Code #80163](https://github.com/anthropics/claude-code/issues/80163) | UNKNOWN | Windows · IDE | Screen reader | 4.1.3 | Unassessed | 2026-10-11 | 2026-08-20 | pending |
 | [Claude Code #80226](https://github.com/anthropics/claude-code/issues/80226) | UNKNOWN | macOS · CLI, IDE | Screen reader | Unknown | Unassessed | 2026-11-19 | 2026-09-06 | pending |
+| [Claude Code #80450](https://github.com/anthropics/claude-code/issues/80450) | UNKNOWN | Windows, iOS, Android · CLI, Mobile | Screen reader | Unknown | Unassessed | 2026-10-31 | 2026-09-04 | pending |
+| [Claude Code #80464](https://github.com/anthropics/claude-code/issues/80464) | UNKNOWN | macOS · Unknown | Screen reader | Unknown | Unassessed | 2026-10-30 | 2026-09-04 | pending |
+| [Claude Code #80771](https://github.com/anthropics/claude-code/issues/80771) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-10-31 | 2026-09-04 | pending |
 | [Claude Code #81272](https://github.com/anthropics/claude-code/issues/81272) | BOT_SWEPT | Unknown · Unknown | Unknown | Unknown | Unassessed | 2026-11-01 | 2026-09-05 | checked |
 | [Claude Code #81605](https://github.com/anthropics/claude-code/issues/81605) | UNKNOWN | Windows, Linux · CLI | Screen reader | Unknown | Unassessed | 2026-11-26 | 2026-10-01 | pending |
+| [Claude Code #81717](https://github.com/anthropics/claude-code/issues/81717) | UNKNOWN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-11-05 | 2026-09-06 | pending |
 | [Claude Code #81763](https://github.com/anthropics/claude-code/issues/81763) | UNKNOWN | Unknown · IDE | Screen reader | Unknown | Unassessed | 2026-12-02 | 2026-10-09 | pending |
 | [Claude Code #81790](https://github.com/anthropics/claude-code/issues/81790) | UNKNOWN | Linux · IDE | Screen reader | Unknown | Unassessed | 2026-12-02 | 2026-10-09 | pending |
 | [Claude Code #81891](https://github.com/anthropics/claude-code/issues/81891) | UNKNOWN | Unknown · Desktop | Unknown | 1.4.3 | Unassessed | 2026-12-01 | 2026-10-09 | pending |
@@ -290,25 +405,41 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #82257](https://github.com/anthropics/claude-code/issues/82257) | UNKNOWN | Unknown · Unknown | Screen reader | 1.3.1 | Unassessed | 2026-11-05 | 2026-09-07 | pending |
 | [Claude Code #82288](https://github.com/anthropics/claude-code/issues/82288) | UNKNOWN | Windows · Desktop | Screen reader | Unknown | Unassessed | 2026-12-01 | 2026-10-08 | pending |
 | [Claude Code #82289](https://github.com/anthropics/claude-code/issues/82289) | UNKNOWN | Windows · Desktop | Screen reader | Unknown | Unassessed | 2026-12-01 | 2026-10-08 | pending |
+| [Claude Code #82329](https://github.com/anthropics/claude-code/issues/82329) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-05 | 2026-09-06 | pending |
+| [Claude Code #82434](https://github.com/anthropics/claude-code/issues/82434) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-26 | 2026-11-12 | pending |
 | [Claude Code #82559](https://github.com/anthropics/claude-code/issues/82559) | UNKNOWN | Windows · Desktop | Screen reader | 4.1.2 | Unassessed | 2026-11-26 | 2026-10-01 | pending |
+| [Claude Code #83067](https://github.com/anthropics/claude-code/issues/83067) | UNKNOWN | Windows · CLI, Desktop | Screen reader | Unknown | Unassessed | 2026-09-23 | 2026-08-01 | pending |
 | [Claude Code #83167](https://github.com/anthropics/claude-code/issues/83167) | BOT_SWEPT | Windows · Desktop | Screen reader | 1.3.1, 2.1.1, 2.4.3, 4.1.2, 4.1.3 | Unassessed | 2026-11-09 | 2026-09-09 | checked |
+| [Claude Code #83176](https://github.com/anthropics/claude-code/issues/83176) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-09-24 | 2026-08-01 | pending |
 | [Claude Code #83236](https://github.com/anthropics/claude-code/issues/83236) | UNKNOWN | Windows · CLI | Screen reader | 2.1.1 | Unassessed | 2026-11-30 | 2026-10-07 | pending |
 | [Claude Code #83305](https://github.com/anthropics/claude-code/issues/83305) | BOT_SWEPT | Windows · Unknown | Unknown | 4.1.2 | Unassessed | 2026-11-06 | 2026-09-07 | checked |
+| [Claude Code #83370](https://github.com/anthropics/claude-code/issues/83370) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-11-07 | 2026-09-08 | pending |
 | [Claude Code #83651](https://github.com/anthropics/claude-code/issues/83651) | UNKNOWN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-10-15 | 2026-08-25 | pending |
+| [Claude Code #83657](https://github.com/anthropics/claude-code/issues/83657) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-05 | 2026-09-06 | pending |
 | [Claude Code #83670](https://github.com/anthropics/claude-code/issues/83670) | UNKNOWN | macOS · Unknown | Unknown | 4.1.2 | Unassessed | 2026-11-30 | 2026-10-06 | pending |
 | [Claude Code #83929](https://github.com/anthropics/claude-code/issues/83929) | UNKNOWN | macOS · Desktop | Unknown | Unknown | Unassessed | 2026-11-30 | 2026-10-07 | pending |
 | [Claude Code #83994](https://github.com/anthropics/claude-code/issues/83994) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-12-15 | 2026-10-27 | pending |
 | [Claude Code #84197](https://github.com/anthropics/claude-code/issues/84197) | UNKNOWN | Windows · CLI, Desktop | Screen reader | Unknown | Unassessed | 2026-12-19 | 2026-12-19 | pending |
 | [Claude Code #84226](https://github.com/anthropics/claude-code/issues/84226) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-11-28 | 2026-10-03 | pending |
+| [Claude Code #84239](https://github.com/anthropics/claude-code/issues/84239) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-06 | 2026-09-07 | pending |
+| [Claude Code #84283](https://github.com/anthropics/claude-code/issues/84283) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-08 | 2026-09-08 | pending |
 | [Claude Code #84347](https://github.com/anthropics/claude-code/issues/84347) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-11-29 | 2026-10-05 | pending |
 | [Claude Code #84671](https://github.com/anthropics/claude-code/issues/84671) | UNKNOWN | macOS · CLI, Desktop | Unknown | 2.1.1 | Unassessed | 2026-11-29 | 2026-10-05 | pending |
+| [Claude Code #84679](https://github.com/anthropics/claude-code/issues/84679) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-11-07 | 2026-09-07 | pending |
 | [Claude Code #84902](https://github.com/anthropics/claude-code/issues/84902) | UNKNOWN | macOS · Desktop | Unknown | Unknown | Unassessed | 2026-11-29 | 2026-10-05 | pending |
 | [Claude Code #84948](https://github.com/anthropics/claude-code/issues/84948) | UNKNOWN | macOS · Unknown | Unknown | Unknown | Unassessed | 2026-11-08 | 2026-09-08 | pending |
 | [Claude Code #84963](https://github.com/anthropics/claude-code/issues/84963) | UNKNOWN | macOS · Desktop | Unknown | Unknown | Unassessed | 2026-11-29 | 2026-10-05 | pending |
 | [Claude Code #85067](https://github.com/anthropics/claude-code/issues/85067) | BOT_SWEPT | Linux · CLI, Desktop | Unknown | 2.1.1 | Unassessed | 2026-11-08 | 2026-09-08 | checked |
+| [Claude Code #85682](https://github.com/anthropics/claude-code/issues/85682) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-10 | 2026-09-10 | pending |
 | [Claude Code #85773](https://github.com/anthropics/claude-code/issues/85773) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-09-30 | 2026-08-15 | pending |
+| [Claude Code #85780](https://github.com/anthropics/claude-code/issues/85780) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-10 | 2026-09-10 | pending |
+| [Claude Code #85790](https://github.com/anthropics/claude-code/issues/85790) | UNKNOWN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-11-09 | 2026-09-09 | pending |
+| [Claude Code #85814](https://github.com/anthropics/claude-code/issues/85814) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-09 | 2026-08-18 | pending |
 | [Claude Code #85915](https://github.com/anthropics/claude-code/issues/85915) | UNKNOWN | Unknown · IDE | Unknown | Unknown | Unassessed | 2026-11-20 | 2026-11-20 | pending |
+| [Claude Code #85945](https://github.com/anthropics/claude-code/issues/85945) | UNKNOWN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-10-01 | 2026-08-15 | pending |
 | [Claude Code #85972](https://github.com/anthropics/claude-code/issues/85972) | UNKNOWN | Linux · CLI | Unknown | Unknown | Unassessed | 2026-12-13 | 2026-10-22 | pending |
+| [Claude Code #85974](https://github.com/anthropics/claude-code/issues/85974) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-08 | 2026-08-18 | pending |
+| [Claude Code #85975](https://github.com/anthropics/claude-code/issues/85975) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-09-30 | 2026-08-15 | pending |
 | [Claude Code #86190](https://github.com/anthropics/claude-code/issues/86190) | UNKNOWN | macOS · Desktop | Unknown | Unknown | Unassessed | 2026-11-19 | 2026-08-25 | pending |
 | [Claude Code #86216](https://github.com/anthropics/claude-code/issues/86216) | UNKNOWN | Unknown · IDE | Unknown | Unknown | Unassessed | 2026-10-01 | 2026-08-15 | pending |
 | [Claude Code #86221](https://github.com/anthropics/claude-code/issues/86221) | UNKNOWN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-11-21 | 2026-09-20 | pending |
@@ -328,11 +459,15 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #88108](https://github.com/anthropics/claude-code/issues/88108) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-11-28 | 2026-10-04 | pending |
 | [Claude Code #88221](https://github.com/anthropics/claude-code/issues/88221) | UNKNOWN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-12-03 | 2026-10-11 | pending |
 | [Claude Code #88298](https://github.com/anthropics/claude-code/issues/88298) | UNKNOWN | macOS · CLI, Desktop | Unknown | 4.1.2 | Unassessed | 2026-12-05 | 2026-10-13 | pending |
+| [Claude Code #88547](https://github.com/anthropics/claude-code/issues/88547) | UNKNOWN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-10-18 | 2026-08-28 | pending |
 | [Claude Code #88839](https://github.com/anthropics/claude-code/issues/88839) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-12-06 | 2026-10-15 | pending |
+| [Claude Code #88869](https://github.com/anthropics/claude-code/issues/88869) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-10-19 | 2026-08-29 | pending |
 | [Claude Code #89062](https://github.com/anthropics/claude-code/issues/89062) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-13 | 2026-12-13 | pending |
+| [Claude Code #89109](https://github.com/anthropics/claude-code/issues/89109) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-10-18 | 2026-08-27 | pending |
 | [Claude Code #89186](https://github.com/anthropics/claude-code/issues/89186) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-12-08 | 2026-10-17 | pending |
 | [Claude Code #89194](https://github.com/anthropics/claude-code/issues/89194) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-08 | 2026-10-17 | pending |
 | [Claude Code #89269](https://github.com/anthropics/claude-code/issues/89269) | UNKNOWN | macOS · Desktop | Unknown | 1.4.3 | Unassessed | 2026-12-09 | 2026-10-18 | pending |
+| [Claude Code #89375](https://github.com/anthropics/claude-code/issues/89375) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-10-21 | 2026-09-01 | pending |
 | [Claude Code #89489](https://github.com/anthropics/claude-code/issues/89489) | UNKNOWN | Linux · CLI | Unknown | Unknown | Unassessed | 2026-12-16 | 2026-12-16 | pending |
 | [Claude Code #89893](https://github.com/anthropics/claude-code/issues/89893) | UNKNOWN | Linux · IDE | Unknown | Unknown | Unassessed | 2026-12-14 | 2026-10-25 | pending |
 | [Claude Code #89910](https://github.com/anthropics/claude-code/issues/89910) | UNKNOWN | macOS · CLI, Desktop | Unknown | 2.1.1 | Unassessed | 2026-12-22 | 2026-12-22 | pending |
@@ -345,12 +480,14 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #90609](https://github.com/anthropics/claude-code/issues/90609) | BOT_SWEPT | Windows · CLI | Unknown | 2.1.1 | Unassessed | 2026-11-17 | 2026-11-17 | checked |
 | [Claude Code #90635](https://github.com/anthropics/claude-code/issues/90635) | UNKNOWN | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-12-18 | 2026-10-31 | pending |
 | [Claude Code #90737](https://github.com/anthropics/claude-code/issues/90737) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-18 | 2026-11-01 | pending |
+| [Claude Code #90905](https://github.com/anthropics/claude-code/issues/90905) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-05 | 2026-09-07 | pending |
 | [Claude Code #90922](https://github.com/anthropics/claude-code/issues/90922) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-20 | 2026-11-04 | pending |
 | [Claude Code #90958](https://github.com/anthropics/claude-code/issues/90958) | UNKNOWN | Windows · IDE | Screen reader | Unknown | Unassessed | 2026-12-20 | 2026-11-03 | pending |
 | [Claude Code #91058](https://github.com/anthropics/claude-code/issues/91058) | UNKNOWN | macOS · CLI | Screen reader | 1.3.1 | Unassessed | 2026-12-20 | 2026-11-04 | pending |
 | [Claude Code #91118](https://github.com/anthropics/claude-code/issues/91118) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-20 | 2026-11-04 | pending |
 | [Claude Code #91232](https://github.com/anthropics/claude-code/issues/91232) | UNKNOWN | macOS · Desktop | Screen reader | 4.1.2 | Unassessed | 2026-12-21 | 2026-11-05 | pending |
 | [Claude Code #91286](https://github.com/anthropics/claude-code/issues/91286) | UNKNOWN | Linux · CLI | Unknown | Unknown | Unassessed | 2026-12-14 | 2026-11-05 | pending |
+| [Claude Code #91360](https://github.com/anthropics/claude-code/issues/91360) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-09 | 2026-09-09 | pending |
 | [Claude Code #91368](https://github.com/anthropics/claude-code/issues/91368) | UNKNOWN | Unknown · Unknown | Screen reader | Unknown | Unassessed | 2026-12-21 | 2026-11-06 | pending |
 | [Claude Code #91407](https://github.com/anthropics/claude-code/issues/91407) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-22 | 2026-11-06 | pending |
 | [Claude Code #91466](https://github.com/anthropics/claude-code/issues/91466) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-12-22 | 2026-11-07 | pending |
@@ -364,12 +501,13 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #92409](https://github.com/anthropics/claude-code/issues/92409) | UNKNOWN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-12-12 | 2026-10-22 | pending |
 | [Claude Code #92441](https://github.com/anthropics/claude-code/issues/92441) | UNKNOWN | macOS, Linux, iOS · CLI, Mobile | Braille | Unknown | Unassessed | 2026-12-25 | 2026-11-10 | pending |
 | [Claude Code #92508](https://github.com/anthropics/claude-code/issues/92508) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-25 | 2026-11-11 | pending |
-| [Claude Code #92641](https://github.com/anthropics/claude-code/issues/92641) | BOT_SWEPT | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-11-12 | 2026-11-12 | checked |
+| [Claude Code #92641](https://github.com/anthropics/claude-code/issues/92641) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-12-26 | 2026-11-12 | pending |
 | [Claude Code #92943](https://github.com/anthropics/claude-code/issues/92943) | BOT_SWEPT | Unknown · CLI | Unknown | Unknown | Unassessed | 2026-11-13 | 2026-11-13 | checked |
 | [Claude Code #92959](https://github.com/anthropics/claude-code/issues/92959) | UNKNOWN | Windows · IDE | Unknown | Unknown | Unassessed | 2026-11-30 | 2026-11-29 | pending |
 | [Claude Code #93030](https://github.com/anthropics/claude-code/issues/93030) | UNKNOWN | macOS · IDE | Unknown | Unknown | Unassessed | 2026-11-14 | 2026-11-14 | pending |
 | [Claude Code #93125](https://github.com/anthropics/claude-code/issues/93125) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-15 | 2026-11-15 | pending |
 | [Claude Code #93126](https://github.com/anthropics/claude-code/issues/93126) | UNKNOWN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-11-15 | 2026-11-15 | pending |
+| [Claude Code #93127](https://github.com/anthropics/claude-code/issues/93127) | UNKNOWN | Linux · Unknown | Screen reader | Unknown | Unassessed | 2026-11-10 | 2026-09-10 | pending |
 | [Claude Code #93134](https://github.com/anthropics/claude-code/issues/93134) | BOT_SWEPT | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-11-15 | 2026-11-15 | checked |
 | [Claude Code #93214](https://github.com/anthropics/claude-code/issues/93214) | UNKNOWN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-17 | 2026-09-17 | pending |
 | [Claude Code #93221](https://github.com/anthropics/claude-code/issues/93221) | UNKNOWN | Windows · CLI, Desktop | Unknown | 4.1.2 | Unassessed | 2026-11-20 | 2026-11-20 | pending |
@@ -542,6 +680,7 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #111068](https://github.com/anthropics/claude-code/issues/111068) | UNKNOWN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-12-17 | 2026-12-17 | pending |
 | [Claude Code #111262](https://github.com/anthropics/claude-code/issues/111262) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-12-24 | 2026-12-24 | pending |
 | [Claude Code #111645](https://github.com/anthropics/claude-code/issues/111645) | UNKNOWN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-11-22 | 2026-11-22 | pending |
+| [Claude Code #111654](https://github.com/anthropics/claude-code/issues/111654) | UNKNOWN | Linux · IDE | Unknown | Unknown | Unassessed | 2026-12-26 | 2026-12-25 | pending |
 | [Claude Code #111683](https://github.com/anthropics/claude-code/issues/111683) | UNKNOWN | macOS, Windows · Desktop | Screen reader | Unknown | Unassessed | 2026-12-21 | 2026-11-25 | pending |
 | [Claude Code #112180](https://github.com/anthropics/claude-code/issues/112180) | UNKNOWN | Unknown · Unknown | Unknown | Unknown | Unassessed | 2026-12-05 | 2026-12-05 | pending |
 | [Claude Code #112308](https://github.com/anthropics/claude-code/issues/112308) | UNKNOWN | Unknown · Unknown | Unknown | Unknown | Unassessed | 2026-12-05 | 2026-12-05 | pending |
@@ -629,6 +768,8 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [OpenAI Codex #3933](https://github.com/openai/codex/issues/3933) | UNKNOWN | macOS, Windows, Linux · CLI | Screen reader | Unknown | Unassessed | 2025-11-20 | 2025-11-20 | checked |
 | [OpenAI Codex #4008](https://github.com/openai/codex/issues/4008) | UNRESOLVED_CLOSED | Windows · IDE | Unknown | 4.1.2 | Unassessed | 2026-01-24 | 2026-01-24 | checked |
 | [OpenAI Codex #4023](https://github.com/openai/codex/issues/4023) | UNKNOWN | Unknown · CLI | Unknown | 1.4.3 | Unassessed | 2025-09-25 | 2025-09-25 | checked |
+| [OpenAI Codex #4345](https://github.com/openai/codex/issues/4345) | UNKNOWN | macOS · Unknown | Voice control | Unknown | Unassessed | 2025-09-29 | 2025-09-29 | checked |
+| [OpenAI Codex #6088](https://github.com/openai/codex/issues/6088) | DUPLICATE | Unknown · Unknown | Voice control | Unknown | Unassessed | 2025-11-22 | 2025-11-15 | checked |
 | [OpenAI Codex #10588](https://github.com/openai/codex/issues/10588) | UNKNOWN | Unknown · CLI | Unknown | 2.1.1 | Unassessed | 2026-05-10 | 2026-05-10 | pending |
 | [OpenAI Codex #11823](https://github.com/openai/codex/issues/11823) | UNKNOWN | Windows · CLI | Screen reader | Unknown | Unassessed | 2026-10-12 | 2026-10-12 | checked |
 | [OpenAI Codex #11849](https://github.com/openai/codex/issues/11849) | UNRESOLVED_CLOSED | Unknown · IDE | Unknown | 2.1.1 | Unassessed | 2026-03-29 | 2026-03-29 | checked |
@@ -657,6 +798,7 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [OpenAI Codex #21191](https://github.com/openai/codex/issues/21191) | UNKNOWN | Windows · Desktop | Unknown | 4.1.2 | Unassessed | 2026-12-19 | 2026-12-19 | pending |
 | [OpenAI Codex #22787](https://github.com/openai/codex/issues/22787) | UNKNOWN | macOS · Desktop | Unknown | Unknown | Unassessed | 2026-05-23 | 2026-05-23 | checked |
 | [OpenAI Codex #22817](https://github.com/openai/codex/issues/22817) | UNKNOWN | Unknown · Desktop, IDE | Screen reader | Unknown | Unassessed | 2026-11-27 | 2026-08-05 | pending |
+| [OpenAI Codex #22942](https://github.com/openai/codex/issues/22942) | UNKNOWN | Unknown · CLI | Screen reader | Unknown | Unassessed | 2026-05-16 | 2026-05-16 | pending |
 | [OpenAI Codex #23652](https://github.com/openai/codex/issues/23652) | UNKNOWN | Unknown · CLI | Unknown | 2.1.1 | Unassessed | 2026-10-12 | 2026-10-12 | checked, linked code |
 | [OpenAI Codex #26851](https://github.com/openai/codex/issues/26851) | UNKNOWN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-12-19 | 2026-12-19 | pending |
 | [OpenAI Codex #28637](https://github.com/openai/codex/issues/28637) | UNKNOWN | macOS · CLI | Screen reader | 4.1.2, 4.1.3 | Unassessed | 2026-11-22 | 2026-11-22 | pending |
@@ -731,7 +873,7 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #1547](https://github.com/anthropics/claude-code/issues/1547) | OPEN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-11-20 | — | not required |
 | [Claude Code #21382](https://github.com/anthropics/claude-code/issues/21382) | OPEN | macOS · Desktop | Unknown | Unknown | Unassessed | 2026-11-20 | — | not required |
 | [Claude Code #37183](https://github.com/anthropics/claude-code/issues/37183) | OPEN | Unknown · CLI, IDE | Unknown | Unknown | Unassessed | 2026-12-08 | — | not required |
-| [Claude Code #38005](https://github.com/anthropics/claude-code/issues/38005) | OPEN | Unknown · Desktop | Unknown | Unknown | Unassessed | 2026-12-15 | — | not required |
+| [Claude Code #38005](https://github.com/anthropics/claude-code/issues/38005) | OPEN | Unknown · Desktop | Unknown | Unknown | Unassessed | 2026-12-26 | — | not required |
 | [Claude Code #42700](https://github.com/anthropics/claude-code/issues/42700) | OPEN | macOS, Linux · CLI | Unknown | Unknown | Unassessed | 2026-12-25 | — | not required |
 | [Claude Code #56079](https://github.com/anthropics/claude-code/issues/56079) | OPEN | macOS · CLI | Unknown | Unknown | Unassessed | 2026-07-29 | — | not required |
 | [Claude Code #61021](https://github.com/anthropics/claude-code/issues/61021) | OPEN | Windows · CLI, IDE | Screen reader | Unknown | Unassessed | 2026-11-10 | — | not required |
@@ -753,6 +895,7 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #97635](https://github.com/anthropics/claude-code/issues/97635) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-26 | — | not required |
 | [Claude Code #97831](https://github.com/anthropics/claude-code/issues/97831) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-26 | — | not required |
 | [Claude Code #97889](https://github.com/anthropics/claude-code/issues/97889) | OPEN | macOS · IDE | Screen reader | Unknown | Unassessed | 2026-11-20 | — | not required |
+| [Claude Code #98349](https://github.com/anthropics/claude-code/issues/98349) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-05 | — | not required |
 | [Claude Code #98872](https://github.com/anthropics/claude-code/issues/98872) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-09 | — | not required |
 | [Claude Code #99140](https://github.com/anthropics/claude-code/issues/99140) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-10 | — | not required |
 | [Claude Code #99332](https://github.com/anthropics/claude-code/issues/99332) | OPEN | Windows · Desktop | Screen reader | 1.3.1 | Unassessed | 2026-12-08 | — | not required |
@@ -780,6 +923,8 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #105975](https://github.com/anthropics/claude-code/issues/105975) | OPEN | Windows · Unknown | Unknown | 4.1.2 | Unassessed | 2026-12-06 | — | not required |
 | [Claude Code #106445](https://github.com/anthropics/claude-code/issues/106445) | OPEN | Windows, Linux · CLI | Unknown | Unknown | Unassessed | 2026-11-26 | — | not required |
 | [Claude Code #107140](https://github.com/anthropics/claude-code/issues/107140) | OPEN | macOS · IDE | Screen reader, Voice control | 4.1.2 | Unassessed | 2026-11-20 | — | not required |
+| [Claude Code #107375](https://github.com/anthropics/claude-code/issues/107375) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-11-05 | — | not required |
+| [Claude Code #107924](https://github.com/anthropics/claude-code/issues/107924) | OPEN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-11-06 | — | not required |
 | [Claude Code #107960](https://github.com/anthropics/claude-code/issues/107960) | OPEN | macOS · Desktop | Screen reader | Unknown | Unassessed | 2026-11-06 | — | not required |
 | [Claude Code #108481](https://github.com/anthropics/claude-code/issues/108481) | OPEN | macOS · Desktop | Unknown | 2.1.1 | Unassessed | 2026-11-09 | — | not required |
 | [Claude Code #108705](https://github.com/anthropics/claude-code/issues/108705) | OPEN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-12-09 | — | not required |
@@ -790,7 +935,6 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #110187](https://github.com/anthropics/claude-code/issues/110187) | OPEN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-11-17 | — | not required |
 | [Claude Code #110262](https://github.com/anthropics/claude-code/issues/110262) | OPEN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-11-15 | — | not required |
 | [Claude Code #110806](https://github.com/anthropics/claude-code/issues/110806) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-11 | — | not required |
-| [Claude Code #111654](https://github.com/anthropics/claude-code/issues/111654) | OPEN | Linux · IDE | Unknown | Unknown | Unassessed | 2026-12-11 | — | not required |
 | [Claude Code #112894](https://github.com/anthropics/claude-code/issues/112894) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-21 | — | not required |
 | [Claude Code #113130](https://github.com/anthropics/claude-code/issues/113130) | OPEN | iOS · Mobile | Unknown | Unknown | Unassessed | 2026-12-18 | — | not required |
 | [Claude Code #113163](https://github.com/anthropics/claude-code/issues/113163) | OPEN | Windows · Desktop | Unknown | Unknown | Unassessed | 2026-12-18 | — | not required |
@@ -802,8 +946,8 @@ BOT_SWEPT requires a bot closure and inactivity evidence. UNRESOLVED_CLOSED indi
 | [Claude Code #113931](https://github.com/anthropics/claude-code/issues/113931) | OPEN | Linux · CLI | Screen reader | Unknown | Unassessed | 2026-12-24 | — | not required |
 | [Claude Code #114084](https://github.com/anthropics/claude-code/issues/114084) | OPEN | Windows · CLI, Desktop | Screen reader | Unknown | Unassessed | 2026-12-25 | — | not required |
 | [Claude Code #114100](https://github.com/anthropics/claude-code/issues/114100) | OPEN | Windows · Desktop | Screen reader | 4.1.2 | Unassessed | 2026-12-25 | — | not required |
-| [Claude Code #114234](https://github.com/anthropics/claude-code/issues/114234) | OPEN | Unknown · Unknown | Unknown | Unknown | Unassessed | 2026-12-05 | — | not required |
-| [Claude Code #114379](https://github.com/anthropics/claude-code/issues/114379) | OPEN | Windows, Android · Mobile | Screen reader | Unknown | Unassessed | 2026-12-06 | — | not required |
+| [Claude Code #114234](https://github.com/anthropics/claude-code/issues/114234) | OPEN | Unknown · Unknown | Unknown | Unknown | Unassessed | 2026-12-25 | — | not required |
+| [Claude Code #114379](https://github.com/anthropics/claude-code/issues/114379) | OPEN | Windows, Android · Mobile | Screen reader | Unknown | Unassessed | 2026-12-26 | — | not required |
 | [Claude Code #114463](https://github.com/anthropics/claude-code/issues/114463) | OPEN | macOS · Desktop | Unknown | Unknown | Unassessed | 2026-12-06 | — | not required |
 | [Claude Code #114799](https://github.com/anthropics/claude-code/issues/114799) | OPEN | macOS · CLI | Screen reader | Unknown | Unassessed | 2026-12-07 | — | not required |
 | [Claude Code #114845](https://github.com/anthropics/claude-code/issues/114845) | OPEN | Unknown · Desktop | Unknown | Unknown | Unassessed | 2026-12-07 | — | not required |

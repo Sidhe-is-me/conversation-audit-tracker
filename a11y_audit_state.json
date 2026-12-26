@@ -1,215 +1,226 @@
 {
-  "checked_at": "2026-12-25T17:56:19Z",
+  "checked_at": "2026-12-26T16:58:45Z",
   "delta": {
     "first_seen": [
-      "https://github.com/anthropics/claude-code/issues/11371",
-      "https://github.com/anthropics/claude-code/issues/23874",
-      "https://github.com/anthropics/claude-code/issues/24949",
-      "https://github.com/anthropics/claude-code/issues/25785",
-      "https://github.com/anthropics/claude-code/issues/26293",
-      "https://github.com/anthropics/claude-code/issues/29719",
-      "https://github.com/anthropics/claude-code/issues/33361",
-      "https://github.com/anthropics/claude-code/issues/34541",
-      "https://github.com/anthropics/claude-code/issues/35086",
-      "https://github.com/anthropics/claude-code/issues/35257",
-      "https://github.com/anthropics/claude-code/issues/35273",
-      "https://github.com/anthropics/claude-code/issues/35753",
-      "https://github.com/anthropics/claude-code/issues/35806",
-      "https://github.com/anthropics/claude-code/issues/36055",
-      "https://github.com/anthropics/claude-code/issues/36782",
-      "https://github.com/anthropics/claude-code/issues/38473",
-      "https://github.com/anthropics/claude-code/issues/38958",
-      "https://github.com/anthropics/claude-code/issues/39254",
-      "https://github.com/anthropics/claude-code/issues/39934",
-      "https://github.com/anthropics/claude-code/issues/40403",
-      "https://github.com/anthropics/claude-code/issues/40939",
-      "https://github.com/anthropics/claude-code/issues/41000",
-      "https://github.com/anthropics/claude-code/issues/41132",
-      "https://github.com/anthropics/claude-code/issues/41166",
-      "https://github.com/anthropics/claude-code/issues/41173",
-      "https://github.com/anthropics/claude-code/issues/41519",
-      "https://github.com/anthropics/claude-code/issues/42134",
-      "https://github.com/anthropics/claude-code/issues/42153",
-      "https://github.com/anthropics/claude-code/issues/42878",
-      "https://github.com/anthropics/claude-code/issues/43290",
-      "https://github.com/anthropics/claude-code/issues/43300",
-      "https://github.com/anthropics/claude-code/issues/43543",
-      "https://github.com/anthropics/claude-code/issues/44538",
-      "https://github.com/anthropics/claude-code/issues/44739",
-      "https://github.com/anthropics/claude-code/issues/46034",
-      "https://github.com/anthropics/claude-code/issues/46828",
-      "https://github.com/anthropics/claude-code/issues/46859",
-      "https://github.com/anthropics/claude-code/issues/47046",
-      "https://github.com/anthropics/claude-code/issues/48226",
-      "https://github.com/anthropics/claude-code/issues/48464",
-      "https://github.com/anthropics/claude-code/issues/48598",
-      "https://github.com/anthropics/claude-code/issues/48924",
-      "https://github.com/anthropics/claude-code/issues/49286",
-      "https://github.com/anthropics/claude-code/issues/49578",
-      "https://github.com/anthropics/claude-code/issues/49602",
-      "https://github.com/anthropics/claude-code/issues/50415",
-      "https://github.com/anthropics/claude-code/issues/51941",
-      "https://github.com/anthropics/claude-code/issues/52356",
-      "https://github.com/anthropics/claude-code/issues/52373",
-      "https://github.com/anthropics/claude-code/issues/52567",
-      "https://github.com/anthropics/claude-code/issues/52981",
-      "https://github.com/anthropics/claude-code/issues/53232",
-      "https://github.com/anthropics/claude-code/issues/53411",
-      "https://github.com/anthropics/claude-code/issues/53758",
-      "https://github.com/anthropics/claude-code/issues/54116",
-      "https://github.com/anthropics/claude-code/issues/54285",
-      "https://github.com/anthropics/claude-code/issues/54896",
-      "https://github.com/anthropics/claude-code/issues/55199",
-      "https://github.com/anthropics/claude-code/issues/55361",
-      "https://github.com/anthropics/claude-code/issues/55412",
-      "https://github.com/anthropics/claude-code/issues/55705",
-      "https://github.com/anthropics/claude-code/issues/55890",
-      "https://github.com/anthropics/claude-code/issues/55924",
-      "https://github.com/anthropics/claude-code/issues/56079",
-      "https://github.com/anthropics/claude-code/issues/56526",
-      "https://github.com/anthropics/claude-code/issues/56536",
-      "https://github.com/anthropics/claude-code/issues/56559",
-      "https://github.com/anthropics/claude-code/issues/56783",
-      "https://github.com/anthropics/claude-code/issues/57302",
-      "https://github.com/anthropics/claude-code/issues/57729",
-      "https://github.com/anthropics/claude-code/issues/58338",
-      "https://github.com/anthropics/claude-code/issues/58536",
-      "https://github.com/anthropics/claude-code/issues/59068",
-      "https://github.com/anthropics/claude-code/issues/59253",
-      "https://github.com/anthropics/claude-code/issues/59392",
-      "https://github.com/anthropics/claude-code/issues/60278",
-      "https://github.com/anthropics/claude-code/issues/60621",
-      "https://github.com/anthropics/claude-code/issues/61408",
-      "https://github.com/anthropics/claude-code/issues/61497",
-      "https://github.com/anthropics/claude-code/issues/61558",
-      "https://github.com/anthropics/claude-code/issues/61920",
-      "https://github.com/anthropics/claude-code/issues/62057",
-      "https://github.com/anthropics/claude-code/issues/62531",
-      "https://github.com/anthropics/claude-code/issues/64616",
-      "https://github.com/anthropics/claude-code/issues/66275",
-      "https://github.com/anthropics/claude-code/issues/66472",
-      "https://github.com/anthropics/claude-code/issues/67003",
-      "https://github.com/anthropics/claude-code/issues/67099",
-      "https://github.com/anthropics/claude-code/issues/68643",
-      "https://github.com/anthropics/claude-code/issues/69144",
-      "https://github.com/anthropics/claude-code/issues/69718",
-      "https://github.com/anthropics/claude-code/issues/69997",
-      "https://github.com/anthropics/claude-code/issues/73406",
-      "https://github.com/anthropics/claude-code/issues/74419",
-      "https://github.com/anthropics/claude-code/issues/74585",
-      "https://github.com/anthropics/claude-code/issues/74759",
-      "https://github.com/anthropics/claude-code/issues/75196",
-      "https://github.com/anthropics/claude-code/issues/75871",
-      "https://github.com/anthropics/claude-code/issues/76712",
-      "https://github.com/anthropics/claude-code/issues/77072",
-      "https://github.com/anthropics/claude-code/issues/77174",
-      "https://github.com/anthropics/claude-code/issues/77243",
-      "https://github.com/anthropics/claude-code/issues/77394",
-      "https://github.com/anthropics/claude-code/issues/77481",
-      "https://github.com/anthropics/claude-code/issues/77486",
-      "https://github.com/anthropics/claude-code/issues/78506",
-      "https://github.com/anthropics/claude-code/issues/78851",
-      "https://github.com/anthropics/claude-code/issues/79372",
-      "https://github.com/anthropics/claude-code/issues/84352",
-      "https://github.com/anthropics/claude-code/issues/85915",
-      "https://github.com/anthropics/claude-code/issues/86190",
-      "https://github.com/anthropics/claude-code/issues/87104",
-      "https://github.com/anthropics/claude-code/issues/92290",
-      "https://github.com/anthropics/claude-code/issues/92418",
-      "https://github.com/anthropics/claude-code/issues/92508",
-      "https://github.com/anthropics/claude-code/issues/93030",
-      "https://github.com/anthropics/claude-code/issues/93125",
-      "https://github.com/anthropics/claude-code/issues/93126",
-      "https://github.com/anthropics/claude-code/issues/93214",
-      "https://github.com/anthropics/claude-code/issues/93258",
-      "https://github.com/anthropics/claude-code/issues/93497",
-      "https://github.com/anthropics/claude-code/issues/93813",
-      "https://github.com/anthropics/claude-code/issues/94183",
-      "https://github.com/anthropics/claude-code/issues/94692",
-      "https://github.com/anthropics/claude-code/issues/94842",
-      "https://github.com/anthropics/claude-code/issues/95015",
-      "https://github.com/anthropics/claude-code/issues/95303",
-      "https://github.com/anthropics/claude-code/issues/95346",
-      "https://github.com/anthropics/claude-code/issues/95854",
-      "https://github.com/anthropics/claude-code/issues/96578",
-      "https://github.com/anthropics/claude-code/issues/97635",
-      "https://github.com/anthropics/claude-code/issues/97831",
-      "https://github.com/anthropics/claude-code/issues/98557",
-      "https://github.com/anthropics/claude-code/issues/98574",
-      "https://github.com/anthropics/claude-code/issues/100654",
-      "https://github.com/anthropics/claude-code/issues/101456",
-      "https://github.com/anthropics/claude-code/issues/101804",
-      "https://github.com/anthropics/claude-code/issues/101991",
-      "https://github.com/anthropics/claude-code/issues/102901",
-      "https://github.com/anthropics/claude-code/issues/103178",
-      "https://github.com/anthropics/claude-code/issues/103182",
-      "https://github.com/anthropics/claude-code/issues/103392",
-      "https://github.com/anthropics/claude-code/issues/106971",
-      "https://github.com/anthropics/claude-code/issues/108700",
-      "https://github.com/anthropics/claude-code/issues/109668",
-      "https://github.com/anthropics/claude-code/issues/110346",
-      "https://github.com/anthropics/claude-code/issues/111645",
-      "https://github.com/anthropics/claude-code/issues/120366",
-      "https://github.com/anthropics/claude-code/issues/120400",
-      "https://github.com/anthropics/claude-code/issues/120401",
-      "https://github.com/anthropics/claude-code/issues/120476",
-      "https://github.com/anthropics/claude-code/issues/120543",
-      "https://github.com/openai/codex/issues/1992",
-      "https://github.com/openai/codex/issues/2836",
-      "https://github.com/openai/codex/issues/3007",
-      "https://github.com/openai/codex/issues/3383",
-      "https://github.com/openai/codex/issues/3418",
-      "https://github.com/openai/codex/issues/3778",
-      "https://github.com/openai/codex/issues/10588",
-      "https://github.com/openai/codex/issues/11849",
-      "https://github.com/openai/codex/issues/12447",
-      "https://github.com/openai/codex/issues/13952",
-      "https://github.com/openai/codex/issues/14386",
-      "https://github.com/openai/codex/issues/16091",
-      "https://github.com/openai/codex/issues/16941",
-      "https://github.com/openai/codex/issues/18149",
-      "https://github.com/openai/codex/issues/19230",
-      "https://github.com/openai/codex/issues/20632",
-      "https://github.com/openai/codex/issues/20651",
-      "https://github.com/openai/codex/issues/21084",
-      "https://github.com/openai/codex/issues/21902",
-      "https://github.com/openai/codex/issues/26448",
-      "https://github.com/openai/codex/issues/26856",
-      "https://github.com/openai/codex/issues/28293",
-      "https://github.com/openai/codex/issues/29708",
-      "https://github.com/openai/codex/issues/30189",
-      "https://github.com/openai/codex/issues/33045",
-      "https://github.com/openai/codex/issues/35374",
-      "https://github.com/openai/codex/issues/35551",
-      "https://github.com/openai/codex/issues/36269",
-      "https://github.com/openai/codex/issues/36566",
-      "https://github.com/openai/codex/issues/36618",
-      "https://github.com/openai/codex/issues/36957",
-      "https://github.com/openai/codex/issues/36985",
-      "https://github.com/openai/codex/issues/37003",
-      "https://github.com/openai/codex/issues/37150",
-      "https://github.com/openai/codex/issues/37899",
-      "https://github.com/openai/codex/issues/40111",
-      "https://github.com/openai/codex/issues/40212",
-      "https://github.com/openai/codex/issues/40247",
-      "https://github.com/openai/codex/issues/41506",
-      "https://github.com/openai/codex/issues/42274",
-      "https://github.com/openai/codex/issues/42289",
-      "https://github.com/openai/codex/issues/43226",
-      "https://github.com/openai/codex/issues/43346",
-      "https://github.com/openai/codex/issues/70610",
-      "https://github.com/openai/codex/issues/70611",
-      "https://github.com/openai/codex/issues/70722"
+      "https://github.com/anthropics/claude-code/issues/247",
+      "https://github.com/anthropics/claude-code/issues/942",
+      "https://github.com/anthropics/claude-code/issues/2237",
+      "https://github.com/anthropics/claude-code/issues/4857",
+      "https://github.com/anthropics/claude-code/issues/5134",
+      "https://github.com/anthropics/claude-code/issues/5586",
+      "https://github.com/anthropics/claude-code/issues/7858",
+      "https://github.com/anthropics/claude-code/issues/8508",
+      "https://github.com/anthropics/claude-code/issues/9158",
+      "https://github.com/anthropics/claude-code/issues/9307",
+      "https://github.com/anthropics/claude-code/issues/9526",
+      "https://github.com/anthropics/claude-code/issues/10168",
+      "https://github.com/anthropics/claude-code/issues/10340",
+      "https://github.com/anthropics/claude-code/issues/10850",
+      "https://github.com/anthropics/claude-code/issues/12037",
+      "https://github.com/anthropics/claude-code/issues/12898",
+      "https://github.com/anthropics/claude-code/issues/13074",
+      "https://github.com/anthropics/claude-code/issues/13183",
+      "https://github.com/anthropics/claude-code/issues/13848",
+      "https://github.com/anthropics/claude-code/issues/13965",
+      "https://github.com/anthropics/claude-code/issues/14404",
+      "https://github.com/anthropics/claude-code/issues/15915",
+      "https://github.com/anthropics/claude-code/issues/17193",
+      "https://github.com/anthropics/claude-code/issues/17779",
+      "https://github.com/anthropics/claude-code/issues/17918",
+      "https://github.com/anthropics/claude-code/issues/20196",
+      "https://github.com/anthropics/claude-code/issues/20395",
+      "https://github.com/anthropics/claude-code/issues/20442",
+      "https://github.com/anthropics/claude-code/issues/20504",
+      "https://github.com/anthropics/claude-code/issues/20509",
+      "https://github.com/anthropics/claude-code/issues/21149",
+      "https://github.com/anthropics/claude-code/issues/21175",
+      "https://github.com/anthropics/claude-code/issues/23349",
+      "https://github.com/anthropics/claude-code/issues/23612",
+      "https://github.com/anthropics/claude-code/issues/23954",
+      "https://github.com/anthropics/claude-code/issues/24563",
+      "https://github.com/anthropics/claude-code/issues/24945",
+      "https://github.com/anthropics/claude-code/issues/25056",
+      "https://github.com/anthropics/claude-code/issues/25095",
+      "https://github.com/anthropics/claude-code/issues/25101",
+      "https://github.com/anthropics/claude-code/issues/25786",
+      "https://github.com/anthropics/claude-code/issues/25856",
+      "https://github.com/anthropics/claude-code/issues/26646",
+      "https://github.com/anthropics/claude-code/issues/26701",
+      "https://github.com/anthropics/claude-code/issues/26730",
+      "https://github.com/anthropics/claude-code/issues/27357",
+      "https://github.com/anthropics/claude-code/issues/28058",
+      "https://github.com/anthropics/claude-code/issues/28130",
+      "https://github.com/anthropics/claude-code/issues/28131",
+      "https://github.com/anthropics/claude-code/issues/28742",
+      "https://github.com/anthropics/claude-code/issues/29065",
+      "https://github.com/anthropics/claude-code/issues/29946",
+      "https://github.com/anthropics/claude-code/issues/30099",
+      "https://github.com/anthropics/claude-code/issues/30368",
+      "https://github.com/anthropics/claude-code/issues/30406",
+      "https://github.com/anthropics/claude-code/issues/31477",
+      "https://github.com/anthropics/claude-code/issues/31632",
+      "https://github.com/anthropics/claude-code/issues/32006",
+      "https://github.com/anthropics/claude-code/issues/32907",
+      "https://github.com/anthropics/claude-code/issues/32948",
+      "https://github.com/anthropics/claude-code/issues/33014",
+      "https://github.com/anthropics/claude-code/issues/33274",
+      "https://github.com/anthropics/claude-code/issues/33452",
+      "https://github.com/anthropics/claude-code/issues/34513",
+      "https://github.com/anthropics/claude-code/issues/35251",
+      "https://github.com/anthropics/claude-code/issues/35263",
+      "https://github.com/anthropics/claude-code/issues/35510",
+      "https://github.com/anthropics/claude-code/issues/35962",
+      "https://github.com/anthropics/claude-code/issues/36522",
+      "https://github.com/anthropics/claude-code/issues/36765",
+      "https://github.com/anthropics/claude-code/issues/37367",
+      "https://github.com/anthropics/claude-code/issues/37403",
+      "https://github.com/anthropics/claude-code/issues/37412",
+      "https://github.com/anthropics/claude-code/issues/39495",
+      "https://github.com/anthropics/claude-code/issues/39900",
+      "https://github.com/anthropics/claude-code/issues/41395",
+      "https://github.com/anthropics/claude-code/issues/42684",
+      "https://github.com/anthropics/claude-code/issues/43347",
+      "https://github.com/anthropics/claude-code/issues/43491",
+      "https://github.com/anthropics/claude-code/issues/43780",
+      "https://github.com/anthropics/claude-code/issues/44510",
+      "https://github.com/anthropics/claude-code/issues/45742",
+      "https://github.com/anthropics/claude-code/issues/47594",
+      "https://github.com/anthropics/claude-code/issues/50179",
+      "https://github.com/anthropics/claude-code/issues/54173",
+      "https://github.com/anthropics/claude-code/issues/64020",
+      "https://github.com/anthropics/claude-code/issues/64727",
+      "https://github.com/anthropics/claude-code/issues/64730",
+      "https://github.com/anthropics/claude-code/issues/65929",
+      "https://github.com/anthropics/claude-code/issues/66507",
+      "https://github.com/anthropics/claude-code/issues/66996",
+      "https://github.com/anthropics/claude-code/issues/67711",
+      "https://github.com/anthropics/claude-code/issues/69625",
+      "https://github.com/anthropics/claude-code/issues/69674",
+      "https://github.com/anthropics/claude-code/issues/70736",
+      "https://github.com/anthropics/claude-code/issues/71219",
+      "https://github.com/anthropics/claude-code/issues/71786",
+      "https://github.com/anthropics/claude-code/issues/72159",
+      "https://github.com/anthropics/claude-code/issues/72629",
+      "https://github.com/anthropics/claude-code/issues/73529",
+      "https://github.com/anthropics/claude-code/issues/73738",
+      "https://github.com/anthropics/claude-code/issues/74895",
+      "https://github.com/anthropics/claude-code/issues/75920",
+      "https://github.com/anthropics/claude-code/issues/76781",
+      "https://github.com/anthropics/claude-code/issues/77457",
+      "https://github.com/anthropics/claude-code/issues/78456",
+      "https://github.com/anthropics/claude-code/issues/78634",
+      "https://github.com/anthropics/claude-code/issues/78854",
+      "https://github.com/anthropics/claude-code/issues/79632",
+      "https://github.com/anthropics/claude-code/issues/80450",
+      "https://github.com/anthropics/claude-code/issues/80464",
+      "https://github.com/anthropics/claude-code/issues/80771",
+      "https://github.com/anthropics/claude-code/issues/81717",
+      "https://github.com/anthropics/claude-code/issues/82329",
+      "https://github.com/anthropics/claude-code/issues/82434",
+      "https://github.com/anthropics/claude-code/issues/83067",
+      "https://github.com/anthropics/claude-code/issues/83176",
+      "https://github.com/anthropics/claude-code/issues/83370",
+      "https://github.com/anthropics/claude-code/issues/83657",
+      "https://github.com/anthropics/claude-code/issues/84239",
+      "https://github.com/anthropics/claude-code/issues/84283",
+      "https://github.com/anthropics/claude-code/issues/84679",
+      "https://github.com/anthropics/claude-code/issues/85682",
+      "https://github.com/anthropics/claude-code/issues/85780",
+      "https://github.com/anthropics/claude-code/issues/85790",
+      "https://github.com/anthropics/claude-code/issues/85814",
+      "https://github.com/anthropics/claude-code/issues/85945",
+      "https://github.com/anthropics/claude-code/issues/85974",
+      "https://github.com/anthropics/claude-code/issues/85975",
+      "https://github.com/anthropics/claude-code/issues/88547",
+      "https://github.com/anthropics/claude-code/issues/88869",
+      "https://github.com/anthropics/claude-code/issues/89109",
+      "https://github.com/anthropics/claude-code/issues/89375",
+      "https://github.com/anthropics/claude-code/issues/90905",
+      "https://github.com/anthropics/claude-code/issues/91360",
+      "https://github.com/anthropics/claude-code/issues/93127",
+      "https://github.com/anthropics/claude-code/issues/98349",
+      "https://github.com/anthropics/claude-code/issues/107375",
+      "https://github.com/anthropics/claude-code/issues/107924",
+      "https://github.com/openai/codex/issues/4345",
+      "https://github.com/openai/codex/issues/6088",
+      "https://github.com/openai/codex/issues/22942"
     ],
     "newly_closed": [
-      "https://github.com/anthropics/claude-code/issues/111262",
-      "https://github.com/openai/codex/issues/67722",
-      "https://github.com/openai/codex/issues/70427"
+      "https://github.com/anthropics/claude-code/issues/111654"
     ],
-    "regression_signals": [],
+    "regression_signals": [
+      "https://github.com/anthropics/claude-code/issues/8508",
+      "https://github.com/anthropics/claude-code/issues/64020"
+    ],
     "reopened": []
   },
   "issues": [
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-08T10:21:37Z",
+      "created_at": "2025-03-01T05:16:50Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 247,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-01-15T14:20:15Z",
+      "url": "https://github.com/anthropics/claude-code/issues/247"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2025-06-11T19:33:26Z",
+      "created_at": "2025-05-02T17:08:01Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 942,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2025-08-11T14:08:33Z",
+      "url": "https://github.com/anthropics/claude-code/issues/942"
+    },
     {
       "audit_state": "UNREVIEWED",
       "closed_at": null,
@@ -239,6 +250,41 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-07T10:10:29Z",
+      "created_at": "2025-06-18T08:07:51Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 2237,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [
+        "502.3.12"
+      ],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Magnification"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-01-15T14:12:39Z",
+      "url": "https://github.com/anthropics/claude-code/issues/2237"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-08-17T03:39:02Z",
       "created_at": "2025-07-12T17:04:06Z",
       "criteria": [],
@@ -263,6 +309,354 @@
       "timeline": "pending",
       "updated_at": "2026-12-11T14:16:38Z",
       "url": "https://github.com/anthropics/claude-code/issues/3412"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2025-07-31T18:10:40Z",
+      "created_at": "2025-07-31T12:29:06Z",
+      "criteria": [
+        "1.4.3"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 4857,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-08-08T14:07:55Z",
+      "url": "https://github.com/anthropics/claude-code/issues/4857"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-06T10:15:17Z",
+      "created_at": "2025-08-05T08:08:52Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 5134,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-01-14T14:13:49Z",
+      "url": "https://github.com/anthropics/claude-code/issues/5134"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-03T10:13:15Z",
+      "created_at": "2025-08-12T03:44:38Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 5586,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-01-10T14:09:45Z",
+      "url": "https://github.com/anthropics/claude-code/issues/5586"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-29T10:19:56Z",
+      "created_at": "2025-09-19T06:11:14Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 7858,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-07T14:14:38Z",
+      "url": "https://github.com/anthropics/claude-code/issues/7858"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2025-10-04T12:00:09Z",
+      "created_at": "2025-09-30T17:18:22Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 8508,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": true,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-10-12T14:05:56Z",
+      "url": "https://github.com/anthropics/claude-code/issues/8508"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2025-10-12T09:05:28Z",
+      "created_at": "2025-10-08T14:42:56Z",
+      "criteria": [
+        "4.1.3"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 9158,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-10-19T14:06:33Z",
+      "url": "https://github.com/anthropics/claude-code/issues/9158"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-08T10:20:59Z",
+      "created_at": "2025-10-10T16:43:02Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 9307,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-01-18T14:07:31Z",
+      "url": "https://github.com/anthropics/claude-code/issues/9307"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-07T10:10:23Z",
+      "created_at": "2025-10-14T12:18:55Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 9526,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-14T14:16:31Z",
+      "url": "https://github.com/anthropics/claude-code/issues/9526"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-17T03:34:21Z",
+      "created_at": "2025-10-23T07:51:00Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 10168,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-10-07T14:12:54Z",
+      "url": "https://github.com/anthropics/claude-code/issues/10168"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-09T10:14:23Z",
+      "created_at": "2025-10-25T22:22:31Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 10340,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-01-17T14:10:34Z",
+      "url": "https://github.com/anthropics/claude-code/issues/10340"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2025-11-02T12:04:02Z",
+      "created_at": "2025-11-02T11:10:02Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 10850,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-11-11T14:07:07Z",
+      "url": "https://github.com/anthropics/claude-code/issues/10850"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -295,6 +689,133 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-20T10:14:08Z",
+      "created_at": "2025-11-20T17:05:14Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 12037,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-01-27T14:20:39Z",
+      "url": "https://github.com/anthropics/claude-code/issues/12037"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2025-12-06T09:05:41Z",
+      "created_at": "2025-12-02T16:50:53Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 12898,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2025-12-13T14:07:16Z",
+      "url": "https://github.com/anthropics/claude-code/issues/12898"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-07T10:11:06Z",
+      "created_at": "2025-12-04T15:07:35Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 13074,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-02-14T14:16:48Z",
+      "url": "https://github.com/anthropics/claude-code/issues/13074"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-27T22:07:27Z",
+      "created_at": "2025-12-06T04:16:06Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 13183,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-07T14:20:05Z",
+      "url": "https://github.com/anthropics/claude-code/issues/13183"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-08-19T20:17:14Z",
       "created_at": "2025-12-09T21:13:39Z",
       "criteria": [
@@ -322,6 +843,136 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2025-12-16T09:08:48Z",
+      "created_at": "2025-12-12T23:25:33Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 13848,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-12-23T14:08:36Z",
+      "url": "https://github.com/anthropics/claude-code/issues/13848"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-27T22:07:59Z",
+      "created_at": "2025-12-14T16:29:07Z",
+      "criteria": [
+        "1.3.1",
+        "1.4.3",
+        "1.4.11",
+        "2.4.7"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 13965,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "IDE",
+        "Mobile"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-07T14:20:26Z",
+      "url": "https://github.com/anthropics/claude-code/issues/13965"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2025-12-21T09:05:49Z",
+      "created_at": "2025-12-18T04:15:16Z",
+      "criteria": [
+        "1.4.3"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 14404,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2025-12-29T14:09:03Z",
+      "url": "https://github.com/anthropics/claude-code/issues/14404"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-15T10:13:13Z",
+      "created_at": "2025-12-31T16:44:50Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 15915,
+      "parent": null,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-22T14:20:41Z",
+      "url": "https://github.com/anthropics/claude-code/issues/15915"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-11-24T10:15:14Z",
       "created_at": "2026-01-06T20:45:44Z",
       "criteria": [
@@ -346,6 +997,316 @@
       "timeline": "pending",
       "updated_at": "2026-11-24T10:15:14Z",
       "url": "https://github.com/anthropics/claude-code/issues/16514"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-23T22:22:48Z",
+      "created_at": "2026-01-09T21:12:37Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 17193,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-03T14:27:14Z",
+      "url": "https://github.com/anthropics/claude-code/issues/17193"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-27T10:25:58Z",
+      "created_at": "2026-01-12T21:23:19Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 17779,
+      "parent": null,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-10T14:27:31Z",
+      "url": "https://github.com/anthropics/claude-code/issues/17779"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-26T22:13:48Z",
+      "created_at": "2026-01-13T11:52:12Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 17918,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-08T14:13:09Z",
+      "url": "https://github.com/anthropics/claude-code/issues/17918"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-28T22:09:12Z",
+      "created_at": "2026-01-22T23:16:59Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 20196,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-08T14:20:36Z",
+      "url": "https://github.com/anthropics/claude-code/issues/20196"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-01-27T09:12:46Z",
+      "created_at": "2026-01-23T16:21:12Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 20395,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-03T14:26:51Z",
+      "url": "https://github.com/anthropics/claude-code/issues/20395"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-28T10:16:31Z",
+      "created_at": "2026-01-23T19:57:51Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 20442,
+      "parent": null,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-08T14:18:24Z",
+      "url": "https://github.com/anthropics/claude-code/issues/20442"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-27T22:15:53Z",
+      "created_at": "2026-01-24T01:36:57Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 20504,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-10T14:28:45Z",
+      "url": "https://github.com/anthropics/claude-code/issues/20504"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-27T22:15:56Z",
+      "created_at": "2026-01-24T02:04:24Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 20509,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "BOT_SWEPT",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-10T14:28:48Z",
+      "url": "https://github.com/anthropics/claude-code/issues/20509"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-19T18:56:04Z",
+      "created_at": "2026-01-27T02:50:52Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 21149,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-10-09T14:20:52Z",
+      "url": "https://github.com/anthropics/claude-code/issues/21149"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-01-27T05:35:37Z",
+      "created_at": "2026-01-27T05:25:33Z",
+      "criteria": [
+        "1.3.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 21175,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-02-03T14:26:29Z",
+      "url": "https://github.com/anthropics/claude-code/issues/21175"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -404,6 +1365,65 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-05T22:13:47Z",
+      "created_at": "2026-02-05T12:46:47Z",
+      "criteria": [],
+      "labels": [],
+      "number": 23349,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-13T14:31:47Z",
+      "url": "https://github.com/anthropics/claude-code/issues/23349"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-09T09:23:17Z",
+      "created_at": "2026-02-06T07:52:40Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 23612,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-16T14:27:35Z",
+      "url": "https://github.com/anthropics/claude-code/issues/23612"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-04-01T10:30:39Z",
       "created_at": "2026-02-07T05:58:20Z",
@@ -434,6 +1454,91 @@
       "timeline": "checked",
       "updated_at": "2026-04-08T14:55:20Z",
       "url": "https://github.com/anthropics/claude-code/issues/23874"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-12T10:20:31Z",
+      "created_at": "2026-02-07T15:02:48Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 23954,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-20T14:28:12Z",
+      "url": "https://github.com/anthropics/claude-code/issues/23954"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-14T22:21:48Z",
+      "created_at": "2026-02-10T01:45:47Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 24563,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-04-22T14:52:24Z",
+      "url": "https://github.com/anthropics/claude-code/issues/24563"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-22T09:59:25Z",
+      "created_at": "2026-02-11T10:14:12Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 24945,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-01T14:14:52Z",
+      "url": "https://github.com/anthropics/claude-code/issues/24945"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -468,6 +1573,102 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-11T19:53:05Z",
+      "created_at": "2026-02-11T18:22:57Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 25056,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-02-27T14:22:32Z",
+      "url": "https://github.com/anthropics/claude-code/issues/25056"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-25T09:11:29Z",
+      "created_at": "2026-02-11T21:05:29Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "linked_code": false,
+      "number": 25095,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-05T14:27:53Z",
+      "url": "https://github.com/anthropics/claude-code/issues/25095"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-15T09:11:33Z",
+      "created_at": "2026-02-11T21:38:42Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 25101,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-02-24T14:31:45Z",
+      "url": "https://github.com/anthropics/claude-code/issues/25101"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-03-25T22:17:33Z",
       "created_at": "2026-02-14T17:17:35Z",
@@ -499,6 +1700,38 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-18T09:20:05Z",
+      "created_at": "2026-02-14T17:22:07Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 25786,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-02-26T14:29:37Z",
+      "url": "https://github.com/anthropics/claude-code/issues/25786"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": false,
       "closed_at": "2026-08-25T14:15:11Z",
       "created_at": "2026-02-14T21:35:14Z",
@@ -527,6 +1760,36 @@
       "timeline": "checked",
       "updated_at": "2026-10-24T14:11:36Z",
       "url": "https://github.com/anthropics/claude-code/issues/25814"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-15T04:49:36Z",
+      "created_at": "2026-02-15T04:14:15Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 25856,
+      "parent": null,
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-02-23T14:29:44Z",
+      "url": "https://github.com/anthropics/claude-code/issues/25856"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -563,6 +1826,278 @@
     {
       "audit_state": "UNREVIEWED",
       "bot": true,
+      "closed_at": "2026-02-22T09:11:35Z",
+      "created_at": "2026-02-18T18:11:15Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 26646,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-02T14:26:30Z",
+      "url": "https://github.com/anthropics/claude-code/issues/26646"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-22T09:10:54Z",
+      "created_at": "2026-02-18T21:50:23Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 26701,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-02T14:26:04Z",
+      "url": "https://github.com/anthropics/claude-code/issues/26701"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-19T22:11:24Z",
+      "created_at": "2026-02-18T23:44:23Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 26730,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-27T14:35:48Z",
+      "url": "https://github.com/anthropics/claude-code/issues/26730"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-22T10:24:04Z",
+      "created_at": "2026-02-21T08:19:53Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "linked_code": false,
+      "number": 27357,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "checked",
+      "updated_at": "2026-03-01T14:15:10Z",
+      "url": "https://github.com/anthropics/claude-code/issues/27357"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-24T07:14:44Z",
+      "created_at": "2026-02-24T02:48:58Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 28058,
+      "parent": null,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-03T14:28:24Z",
+      "url": "https://github.com/anthropics/claude-code/issues/28058"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
+      "closed_at": "2026-02-27T09:16:40Z",
+      "created_at": "2026-02-24T07:09:07Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 28130,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-09T14:30:11Z",
+      "url": "https://github.com/anthropics/claude-code/issues/28130"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2026-02-24T07:14:11Z",
+      "created_at": "2026-02-24T07:13:19Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 28131,
+      "parent": null,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "checked",
+      "updated_at": "2026-03-03T14:28:32Z",
+      "url": "https://github.com/anthropics/claude-code/issues/28131"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-26T10:28:20Z",
+      "created_at": "2026-02-25T21:25:01Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 28742,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-05T14:20:45Z",
+      "url": "https://github.com/anthropics/claude-code/issues/28742"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-03T09:21:50Z",
+      "created_at": "2026-02-26T17:15:39Z",
+      "criteria": [],
+      "labels": [],
+      "number": 29065,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Magnification"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-10T14:35:44Z",
+      "url": "https://github.com/anthropics/claude-code/issues/29065"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": true,
       "closed_at": "2026-03-29T10:16:37Z",
       "created_at": "2026-03-01T00:59:40Z",
       "criteria": [],
@@ -590,6 +2125,308 @@
       "timeline": "checked",
       "updated_at": "2026-04-07T14:47:25Z",
       "url": "https://github.com/anthropics/claude-code/issues/29719"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-05T09:17:06Z",
+      "created_at": "2026-03-02T01:38:04Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 29946,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-13T14:28:45Z",
+      "url": "https://github.com/anthropics/claude-code/issues/29946"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-02T14:59:05Z",
+      "created_at": "2026-03-02T14:58:53Z",
+      "criteria": [],
+      "labels": [],
+      "number": 30099,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-10T14:32:24Z",
+      "url": "https://github.com/anthropics/claude-code/issues/30099"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-07T09:11:55Z",
+      "created_at": "2026-03-03T11:50:27Z",
+      "criteria": [],
+      "labels": [],
+      "number": 30368,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-14T14:20:43Z",
+      "url": "https://github.com/anthropics/claude-code/issues/30368"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-31T22:18:10Z",
+      "created_at": "2026-03-03T14:32:05Z",
+      "criteria": [],
+      "labels": [],
+      "number": 30406,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-08T14:53:04Z",
+      "url": "https://github.com/anthropics/claude-code/issues/30406"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-10T09:20:16Z",
+      "created_at": "2026-03-06T13:46:39Z",
+      "criteria": [
+        "1.3.1"
+      ],
+      "labels": [],
+      "number": 31477,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "Web"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-18T14:46:05Z",
+      "url": "https://github.com/anthropics/claude-code/issues/31477"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-10T09:18:17Z",
+      "created_at": "2026-03-06T23:03:49Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 31632,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-18T14:45:05Z",
+      "url": "https://github.com/anthropics/claude-code/issues/31632"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-11T09:18:16Z",
+      "created_at": "2026-03-08T02:56:48Z",
+      "criteria": [],
+      "labels": [],
+      "number": 32006,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-18T14:47:39Z",
+      "url": "https://github.com/anthropics/claude-code/issues/32006"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-07T22:18:50Z",
+      "created_at": "2026-03-10T17:31:56Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 32907,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-15T14:50:46Z",
+      "url": "https://github.com/anthropics/claude-code/issues/32907"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-13T22:10:10Z",
+      "created_at": "2026-03-10T19:32:03Z",
+      "criteria": [
+        "4.1.3"
+      ],
+      "labels": [],
+      "number": 32948,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-21T14:17:31Z",
+      "url": "https://github.com/anthropics/claude-code/issues/32948"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-14T09:12:26Z",
+      "created_at": "2026-03-10T23:44:35Z",
+      "criteria": [],
+      "labels": [],
+      "number": 33014,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-22T14:18:28Z",
+      "url": "https://github.com/anthropics/claude-code/issues/33014"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-15T09:15:15Z",
+      "created_at": "2026-03-11T17:10:34Z",
+      "criteria": [],
+      "labels": [],
+      "number": 33274,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-24T14:38:41Z",
+      "url": "https://github.com/anthropics/claude-code/issues/33274"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -621,6 +2458,62 @@
       "timeline": "checked",
       "updated_at": "2026-03-22T14:21:10Z",
       "url": "https://github.com/anthropics/claude-code/issues/33361"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-15T09:13:01Z",
+      "created_at": "2026-03-12T02:08:35Z",
+      "criteria": [],
+      "labels": [],
+      "number": 33452,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-22T14:20:39Z",
+      "url": "https://github.com/anthropics/claude-code/issues/33452"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-13T10:39:15Z",
+      "created_at": "2026-03-15T02:02:33Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 34513,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-04-20T14:56:38Z",
+      "url": "https://github.com/anthropics/claude-code/issues/34513"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -680,6 +2573,34 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-21T09:14:38Z",
+      "created_at": "2026-03-17T09:13:17Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 35251,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-28T14:22:37Z",
+      "url": "https://github.com/anthropics/claude-code/issues/35251"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-03-20T10:16:04Z",
       "created_at": "2026-03-17T09:43:23Z",
@@ -717,6 +2638,35 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-20T10:16:00Z",
+      "created_at": "2026-03-17T10:07:31Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 35263,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "Mobile"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-29T14:20:00Z",
+      "url": "https://github.com/anthropics/claude-code/issues/35263"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-04-18T10:22:02Z",
       "created_at": "2026-03-17T10:35:14Z",
@@ -750,6 +2700,33 @@
       "timeline": "checked",
       "updated_at": "2026-04-30T15:00:49Z",
       "url": "https://github.com/anthropics/claude-code/issues/35273"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-21T09:11:51Z",
+      "created_at": "2026-03-17T20:47:42Z",
+      "criteria": [],
+      "labels": [],
+      "number": 35510,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-03-29T14:21:48Z",
+      "url": "https://github.com/anthropics/claude-code/issues/35510"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -810,6 +2787,36 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-15T22:22:29Z",
+      "created_at": "2026-03-18T21:58:25Z",
+      "criteria": [
+        "2.1.1",
+        "2.4.3"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 35962,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-04-25T14:29:18Z",
+      "url": "https://github.com/anthropics/claude-code/issues/35962"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-04-19T10:19:13Z",
       "created_at": "2026-03-19T04:47:25Z",
@@ -842,6 +2849,64 @@
       "timeline": "checked",
       "updated_at": "2026-04-30T15:03:28Z",
       "url": "https://github.com/anthropics/claude-code/issues/36055"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-23T09:25:31Z",
+      "created_at": "2026-03-20T07:27:30Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 36522,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-30T14:48:28Z",
+      "url": "https://github.com/anthropics/claude-code/issues/36522"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-24T17:37:25Z",
+      "created_at": "2026-03-20T18:06:25Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 36765,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader",
+        "Braille"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-04T14:23:59Z",
+      "url": "https://github.com/anthropics/claude-code/issues/36765"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -906,6 +2971,87 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-29T10:14:21Z",
+      "created_at": "2026-03-22T09:11:05Z",
+      "criteria": [],
+      "labels": [],
+      "number": 37367,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-06T14:34:12Z",
+      "url": "https://github.com/anthropics/claude-code/issues/37367"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-22T12:17:38Z",
+      "created_at": "2026-03-22T11:24:35Z",
+      "criteria": [
+        "4.1.3"
+      ],
+      "labels": [],
+      "number": 37403,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-03-30T14:46:24Z",
+      "url": "https://github.com/anthropics/claude-code/issues/37403"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-25T22:14:36Z",
+      "created_at": "2026-03-22T11:53:52Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 37412,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-04-02T14:41:34Z",
+      "url": "https://github.com/anthropics/claude-code/issues/37412"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": null,
       "created_at": "2026-03-23T22:54:34Z",
       "criteria": [],
@@ -928,7 +3074,7 @@
       ],
       "technologies": [],
       "timeline": "not required",
-      "updated_at": "2026-12-15T02:36:31Z",
+      "updated_at": "2026-12-26T07:37:33Z",
       "url": "https://github.com/anthropics/claude-code/issues/38005"
     },
     {
@@ -1052,6 +3198,64 @@
       "timeline": "checked",
       "updated_at": "2026-04-04T14:22:17Z",
       "url": "https://github.com/anthropics/claude-code/issues/39254"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-30T09:37:37Z",
+      "created_at": "2026-03-26T18:32:06Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 39495,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-04-07T14:48:56Z",
+      "url": "https://github.com/anthropics/claude-code/issues/39495"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-27T18:37:54Z",
+      "created_at": "2026-03-27T15:51:01Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 39900,
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-04T14:24:07Z",
+      "url": "https://github.com/anthropics/claude-code/issues/39900"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -1255,6 +3459,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-03-31T09:00:39Z",
+      "created_at": "2026-03-31T09:00:27Z",
+      "criteria": [],
+      "labels": [],
+      "number": 41395,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-07T14:51:16Z",
+      "url": "https://github.com/anthropics/claude-code/issues/41395"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-05-05T22:28:21Z",
       "created_at": "2026-03-31T14:42:52Z",
       "criteria": [],
@@ -1339,6 +3570,35 @@
       "timeline": "pending",
       "updated_at": "2026-08-06T14:50:21Z",
       "url": "https://github.com/anthropics/claude-code/issues/42153"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-03T21:44:20Z",
+      "created_at": "2026-04-02T17:13:55Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 42684,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-11T14:24:12Z",
+      "url": "https://github.com/anthropics/claude-code/issues/42684"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -1456,6 +3716,64 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-07T10:26:39Z",
+      "created_at": "2026-04-04T01:45:04Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 43347,
+      "platforms": [
+        "iOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Mobile"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-14T14:55:57Z",
+      "url": "https://github.com/anthropics/claude-code/issues/43347"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-09T00:46:40Z",
+      "created_at": "2026-04-04T11:26:20Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 43491,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-16T14:56:21Z",
+      "url": "https://github.com/anthropics/claude-code/issues/43491"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-06-02T22:47:53Z",
       "created_at": "2026-04-04T14:26:37Z",
       "criteria": [
@@ -1482,6 +3800,61 @@
       "timeline": "pending",
       "updated_at": "2026-08-05T14:52:35Z",
       "url": "https://github.com/anthropics/claude-code/issues/43543"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-08T10:27:52Z",
+      "created_at": "2026-04-05T07:11:13Z",
+      "criteria": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 43780,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-04-15T14:52:23Z",
+      "url": "https://github.com/anthropics/claude-code/issues/43780"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-09T00:49:19Z",
+      "created_at": "2026-04-07T04:23:20Z",
+      "criteria": [],
+      "labels": [],
+      "number": 44510,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-04-16T14:56:23Z",
+      "url": "https://github.com/anthropics/claude-code/issues/44510"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -1572,6 +3945,33 @@
       "timeline": "pending",
       "updated_at": "2026-09-20T14:10:08Z",
       "url": "https://github.com/anthropics/claude-code/issues/44906"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-10T05:09:35Z",
+      "created_at": "2026-04-09T13:27:43Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [],
+      "number": 45742,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-04-17T14:47:34Z",
+      "url": "https://github.com/anthropics/claude-code/issues/45742"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -1684,6 +4084,33 @@
       "timeline": "pending",
       "updated_at": "2026-07-14T14:42:59Z",
       "url": "https://github.com/anthropics/claude-code/issues/47046"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-04-17T09:37:17Z",
+      "created_at": "2026-04-13T20:42:53Z",
+      "criteria": [
+        "4.1.2"
+      ],
+      "labels": [],
+      "number": 47594,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-04-24T14:57:34Z",
+      "url": "https://github.com/anthropics/claude-code/issues/47594"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -1938,6 +4365,33 @@
       "timeline": "pending",
       "updated_at": "2026-07-18T14:29:22Z",
       "url": "https://github.com/anthropics/claude-code/issues/49602"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-06-09T22:38:13Z",
+      "created_at": "2026-04-17T21:36:38Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 50179,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-26T14:18:31Z",
+      "url": "https://github.com/anthropics/claude-code/issues/50179"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -2277,6 +4731,31 @@
       "timeline": "checked",
       "updated_at": "2026-05-08T14:57:43Z",
       "url": "https://github.com/anthropics/claude-code/issues/54116"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-13T22:21:04Z",
+      "created_at": "2026-04-28T03:20:13Z",
+      "criteria": [],
+      "labels": [],
+      "number": 54173,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-29T14:21:06Z",
+      "url": "https://github.com/anthropics/claude-code/issues/54173"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -3637,6 +6116,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-06T11:37:03Z",
+      "created_at": "2026-05-30T17:10:25Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 64020,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": true,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-09T14:20:50Z",
+      "url": "https://github.com/anthropics/claude-code/issues/64020"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-07-08T22:26:29Z",
       "created_at": "2026-06-01T12:02:53Z",
@@ -3726,6 +6232,60 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-06T11:38:24Z",
+      "created_at": "2026-06-02T12:26:34Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 64727,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-07T14:17:25Z",
+      "url": "https://github.com/anthropics/claude-code/issues/64727"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-10T10:33:59Z",
+      "created_at": "2026-06-02T12:37:45Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 64730,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-28T14:15:40Z",
+      "url": "https://github.com/anthropics/claude-code/issues/64730"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-06-06T09:44:09Z",
       "created_at": "2026-06-03T02:26:04Z",
@@ -3791,6 +6351,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-15T10:39:50Z",
+      "created_at": "2026-06-06T21:31:17Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 65929,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-13T14:12:52Z",
+      "url": "https://github.com/anthropics/claude-code/issues/65929"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": null,
       "created_at": "2026-06-08T14:01:43Z",
       "criteria": [
@@ -3842,6 +6429,33 @@
       "timeline": "pending",
       "updated_at": "2026-08-11T14:28:33Z",
       "url": "https://github.com/anthropics/claude-code/issues/66472"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-17T10:38:19Z",
+      "created_at": "2026-06-09T11:48:40Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 66507,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-14T14:17:20Z",
+      "url": "https://github.com/anthropics/claude-code/issues/66507"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -3929,6 +6543,33 @@
       "timeline": "checked",
       "updated_at": "2026-09-15T14:20:29Z",
       "url": "https://github.com/anthropics/claude-code/issues/66930"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-21T22:23:19Z",
+      "created_at": "2026-06-10T12:45:36Z",
+      "criteria": [],
+      "labels": [],
+      "number": 66996,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-09-17T14:17:53Z",
+      "url": "https://github.com/anthropics/claude-code/issues/66996"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -4066,6 +6707,33 @@
       "timeline": "checked",
       "updated_at": "2026-08-17T14:14:12Z",
       "url": "https://github.com/anthropics/claude-code/issues/67598"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-22T22:27:01Z",
+      "created_at": "2026-06-12T00:46:01Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 67711,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-10-09T14:15:57Z",
+      "url": "https://github.com/anthropics/claude-code/issues/67711"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -4220,6 +6888,60 @@
       "timeline": "checked",
       "updated_at": "2026-08-20T14:18:47Z",
       "url": "https://github.com/anthropics/claude-code/issues/69229"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-01T10:35:41Z",
+      "created_at": "2026-06-19T18:37:32Z",
+      "criteria": [],
+      "labels": [],
+      "number": 69625,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-09-24T14:13:43Z",
+      "url": "https://github.com/anthropics/claude-code/issues/69625"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-01T10:36:23Z",
+      "created_at": "2026-06-20T04:19:59Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 69674,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-24T14:14:37Z",
+      "url": "https://github.com/anthropics/claude-code/issues/69674"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -4722,6 +7444,34 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-09T22:10:34Z",
+      "created_at": "2026-06-25T04:01:39Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 70736,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop",
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-28T14:14:09Z",
+      "url": "https://github.com/anthropics/claude-code/issues/70736"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-09-15T09:39:56Z",
       "created_at": "2026-06-25T11:14:51Z",
       "criteria": [],
@@ -4776,6 +7526,33 @@
       "timeline": "checked",
       "updated_at": "2026-08-31T14:20:14Z",
       "url": "https://github.com/anthropics/claude-code/issues/71091"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-10T10:33:56Z",
+      "created_at": "2026-06-25T15:20:19Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 71219,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-28T14:15:35Z",
+      "url": "https://github.com/anthropics/claude-code/issues/71219"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -4912,6 +7689,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-13T10:28:11Z",
+      "created_at": "2026-06-27T11:00:31Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 71786,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "IDE"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-29T14:17:14Z",
+      "url": "https://github.com/anthropics/claude-code/issues/71786"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-12-08T19:09:04Z",
       "created_at": "2026-06-28T02:56:44Z",
       "criteria": [],
@@ -4971,6 +7775,33 @@
       "timeline": "checked",
       "updated_at": "2026-09-03T14:17:32Z",
       "url": "https://github.com/anthropics/claude-code/issues/72050"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-16T10:09:53Z",
+      "created_at": "2026-06-28T22:34:38Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 72159,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-10-04T15:36:41Z",
+      "url": "https://github.com/anthropics/claude-code/issues/72159"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -5080,6 +7911,33 @@
       "timeline": "pending",
       "updated_at": "2026-10-11T14:21:17Z",
       "url": "https://github.com/anthropics/claude-code/issues/72614"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-18T10:15:24Z",
+      "created_at": "2026-07-01T00:14:04Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 72629,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-10-09T14:14:50Z",
+      "url": "https://github.com/anthropics/claude-code/issues/72629"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -5193,6 +8051,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-23T10:13:38Z",
+      "created_at": "2026-07-02T17:14:48Z",
+      "criteria": [],
+      "labels": [],
+      "number": 73529,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-13T14:25:16Z",
+      "url": "https://github.com/anthropics/claude-code/issues/73529"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-09-14T22:17:01Z",
       "created_at": "2026-07-02T17:19:41Z",
@@ -5221,6 +8106,33 @@
       "timeline": "checked",
       "updated_at": "2026-11-14T14:13:16Z",
       "url": "https://github.com/anthropics/claude-code/issues/73530"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-25T22:13:57Z",
+      "created_at": "2026-07-03T05:56:40Z",
+      "criteria": [],
+      "labels": [],
+      "number": 73738,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-17T14:12:46Z",
+      "url": "https://github.com/anthropics/claude-code/issues/73738"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -5572,6 +8484,35 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-17T17:18:32Z",
+      "created_at": "2026-07-06T18:19:34Z",
+      "criteria": [
+        "2.1.1"
+      ],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 74895,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-10-08T14:18:15Z",
+      "url": "https://github.com/anthropics/claude-code/issues/74895"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-09-10T10:18:00Z",
       "created_at": "2026-07-06T18:31:22Z",
@@ -5715,6 +8656,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-09T00:09:30Z",
+      "created_at": "2026-07-09T00:04:11Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 75920,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-09-09T14:14:24Z",
+      "url": "https://github.com/anthropics/claude-code/issues/75920"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-09-01T22:18:25Z",
       "created_at": "2026-07-09T18:23:26Z",
       "criteria": [],
@@ -5855,6 +8823,33 @@
       "timeline": "pending",
       "updated_at": "2026-11-01T14:14:19Z",
       "url": "https://github.com/anthropics/claude-code/issues/76712"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-03T10:19:32Z",
+      "created_at": "2026-07-11T23:08:16Z",
+      "criteria": [],
+      "labels": [],
+      "number": 76781,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-26T15:06:33Z",
+      "url": "https://github.com/anthropics/claude-code/issues/76781"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -6031,6 +9026,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-03T10:19:50Z",
+      "created_at": "2026-07-14T11:48:26Z",
+      "criteria": [],
+      "labels": [],
+      "number": 77457,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-26T15:06:59Z",
+      "url": "https://github.com/anthropics/claude-code/issues/77457"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-09-18T22:14:41Z",
       "created_at": "2026-07-14T13:07:02Z",
       "criteria": [],
@@ -6204,6 +9226,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-24T10:44:17Z",
+      "created_at": "2026-07-17T09:55:13Z",
+      "criteria": [],
+      "labels": [],
+      "number": 78456,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-09-18T14:18:39Z",
+      "url": "https://github.com/anthropics/claude-code/issues/78456"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-09-04T10:18:54Z",
       "created_at": "2026-07-17T13:03:08Z",
       "criteria": [
@@ -6257,6 +9306,33 @@
       "timeline": "pending",
       "updated_at": "2026-12-03T14:12:19Z",
       "url": "https://github.com/anthropics/claude-code/issues/78625"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-04T22:15:49Z",
+      "created_at": "2026-07-17T19:24:29Z",
+      "criteria": [],
+      "labels": [],
+      "number": 78634,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-30T14:14:57Z",
+      "url": "https://github.com/anthropics/claude-code/issues/78634"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -6343,6 +9419,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-07-25T22:20:45Z",
+      "created_at": "2026-07-18T15:12:48Z",
+      "criteria": [],
+      "labels": [],
+      "number": 78854,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-09-19T14:18:30Z",
+      "url": "https://github.com/anthropics/claude-code/issues/78854"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-09-05T10:15:52Z",
       "created_at": "2026-07-20T09:45:06Z",
       "criteria": [],
@@ -6398,6 +9501,33 @@
       "timeline": "pending",
       "updated_at": "2026-10-28T14:17:09Z",
       "url": "https://github.com/anthropics/claude-code/issues/79506"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-04T10:20:04Z",
+      "created_at": "2026-07-21T02:57:39Z",
+      "criteria": [],
+      "labels": [],
+      "number": 79632,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-29T14:14:55Z",
+      "url": "https://github.com/anthropics/claude-code/issues/79632"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -6485,6 +9615,90 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-04T22:21:16Z",
+      "created_at": "2026-07-23T05:54:07Z",
+      "criteria": [],
+      "labels": [],
+      "number": 80450,
+      "platforms": [
+        "Windows",
+        "iOS",
+        "Android"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Mobile"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-31T14:08:58Z",
+      "url": "https://github.com/anthropics/claude-code/issues/80450"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-04T22:17:39Z",
+      "created_at": "2026-07-23T06:38:58Z",
+      "criteria": [],
+      "labels": [],
+      "number": 80464,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-30T14:17:29Z",
+      "url": "https://github.com/anthropics/claude-code/issues/80464"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-04T22:21:15Z",
+      "created_at": "2026-07-24T04:01:00Z",
+      "criteria": [],
+      "labels": [],
+      "number": 80771,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-31T14:08:56Z",
+      "url": "https://github.com/anthropics/claude-code/issues/80771"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "bot": true,
       "closed_at": "2026-09-05T10:18:54Z",
       "created_at": "2026-07-26T00:30:43Z",
@@ -6539,6 +9753,33 @@
       "timeline": "pending",
       "updated_at": "2026-11-26T14:17:51Z",
       "url": "https://github.com/anthropics/claude-code/issues/81605"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-06T22:15:29Z",
+      "created_at": "2026-07-27T17:35:53Z",
+      "criteria": [],
+      "labels": [],
+      "number": 81717,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-05T14:07:38Z",
+      "url": "https://github.com/anthropics/claude-code/issues/81717"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -6738,6 +9979,60 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-06T22:15:46Z",
+      "created_at": "2026-07-29T16:18:40Z",
+      "criteria": [],
+      "labels": [],
+      "number": 82329,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-05T14:08:10Z",
+      "url": "https://github.com/anthropics/claude-code/issues/82329"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-11-12T10:13:20Z",
+      "created_at": "2026-07-30T00:36:45Z",
+      "criteria": [],
+      "labels": [],
+      "number": 82434,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-12-26T14:05:30Z",
+      "url": "https://github.com/anthropics/claude-code/issues/82434"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-10-01T10:18:28Z",
       "created_at": "2026-07-30T11:37:44Z",
       "criteria": [
@@ -6764,6 +10059,34 @@
       "timeline": "pending",
       "updated_at": "2026-11-26T14:14:12Z",
       "url": "https://github.com/anthropics/claude-code/issues/82559"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-01T07:47:07Z",
+      "created_at": "2026-08-01T07:13:03Z",
+      "criteria": [],
+      "labels": [],
+      "number": 83067,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-09-23T14:21:05Z",
+      "url": "https://github.com/anthropics/claude-code/issues/83067"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -6801,6 +10124,33 @@
       "timeline": "checked",
       "updated_at": "2026-11-09T14:11:39Z",
       "url": "https://github.com/anthropics/claude-code/issues/83167"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-01T20:30:07Z",
+      "created_at": "2026-08-01T20:21:38Z",
+      "criteria": [],
+      "labels": [],
+      "number": 83176,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-09-24T14:15:06Z",
+      "url": "https://github.com/anthropics/claude-code/issues/83176"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -6864,6 +10214,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-08T10:16:48Z",
+      "created_at": "2026-08-02T17:08:33Z",
+      "criteria": [],
+      "labels": [],
+      "number": 83370,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-07T14:10:31Z",
+      "url": "https://github.com/anthropics/claude-code/issues/83370"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": null,
       "created_at": "2026-08-03T09:37:31Z",
       "criteria": [],
@@ -6913,6 +10290,33 @@
       "timeline": "pending",
       "updated_at": "2026-10-15T14:22:23Z",
       "url": "https://github.com/anthropics/claude-code/issues/83651"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-06T22:17:39Z",
+      "created_at": "2026-08-03T21:24:26Z",
+      "criteria": [],
+      "labels": [],
+      "number": 83657,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-05T14:11:12Z",
+      "url": "https://github.com/anthropics/claude-code/issues/83657"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -7050,6 +10454,60 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-07T22:19:58Z",
+      "created_at": "2026-08-05T17:27:02Z",
+      "criteria": [],
+      "labels": [],
+      "number": 84239,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-06T14:15:29Z",
+      "url": "https://github.com/anthropics/claude-code/issues/84239"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-08T22:16:55Z",
+      "created_at": "2026-08-05T19:39:57Z",
+      "criteria": [],
+      "labels": [],
+      "number": 84283,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-08T14:13:09Z",
+      "url": "https://github.com/anthropics/claude-code/issues/84283"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-10-05T22:19:09Z",
       "created_at": "2026-08-06T00:27:02Z",
       "criteria": [],
@@ -7129,6 +10587,33 @@
       "timeline": "pending",
       "updated_at": "2026-11-29T14:08:25Z",
       "url": "https://github.com/anthropics/claude-code/issues/84671"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-07T22:23:16Z",
+      "created_at": "2026-08-07T01:10:47Z",
+      "criteria": [],
+      "labels": [],
+      "number": 84679,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-07T14:07:21Z",
+      "url": "https://github.com/anthropics/claude-code/issues/84679"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -7300,6 +10785,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-10T10:18:06Z",
+      "created_at": "2026-08-11T02:08:58Z",
+      "criteria": [],
+      "labels": [],
+      "number": 85682,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-10T14:14:52Z",
+      "url": "https://github.com/anthropics/claude-code/issues/85682"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-08-15T16:08:00Z",
       "created_at": "2026-08-11T09:14:59Z",
       "criteria": [],
@@ -7324,6 +10836,87 @@
       "timeline": "pending",
       "updated_at": "2026-09-30T14:22:15Z",
       "url": "https://github.com/anthropics/claude-code/issues/85773"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-10T10:16:04Z",
+      "created_at": "2026-08-11T09:58:56Z",
+      "criteria": [],
+      "labels": [],
+      "number": 85780,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-10T14:12:40Z",
+      "url": "https://github.com/anthropics/claude-code/issues/85780"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-09T22:12:35Z",
+      "created_at": "2026-08-11T10:49:05Z",
+      "criteria": [],
+      "labels": [],
+      "number": 85790,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-09T14:16:52Z",
+      "url": "https://github.com/anthropics/claude-code/issues/85790"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-18T22:10:04Z",
+      "created_at": "2026-08-11T12:39:49Z",
+      "criteria": [],
+      "labels": [],
+      "number": 85814,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-09T14:17:15Z",
+      "url": "https://github.com/anthropics/claude-code/issues/85814"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -7354,6 +10947,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-15T16:15:15Z",
+      "created_at": "2026-08-11T22:41:29Z",
+      "criteria": [],
+      "labels": [
+        "area:a11y"
+      ],
+      "number": 85945,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Desktop"
+      ],
+      "technologies": [],
+      "timeline": "pending",
+      "updated_at": "2026-10-01T14:15:09Z",
+      "url": "https://github.com/anthropics/claude-code/issues/85945"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-10-22T22:16:42Z",
       "created_at": "2026-08-12T01:54:00Z",
       "criteria": [],
@@ -7378,6 +10998,60 @@
       "timeline": "pending",
       "updated_at": "2026-12-13T14:09:10Z",
       "url": "https://github.com/anthropics/claude-code/issues/85972"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-18T03:23:29Z",
+      "created_at": "2026-08-12T01:58:07Z",
+      "criteria": [],
+      "labels": [],
+      "number": 85974,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-08T14:22:59Z",
+      "url": "https://github.com/anthropics/claude-code/issues/85974"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-15T16:01:01Z",
+      "created_at": "2026-08-12T01:58:12Z",
+      "criteria": [],
+      "labels": [],
+      "number": 85975,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-09-30T14:19:55Z",
+      "url": "https://github.com/anthropics/claude-code/issues/85975"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -7924,6 +11598,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-28T14:04:44Z",
+      "created_at": "2026-08-21T13:49:31Z",
+      "criteria": [],
+      "labels": [],
+      "number": 88547,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-18T14:15:39Z",
+      "url": "https://github.com/anthropics/claude-code/issues/88547"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-10-15T10:20:17Z",
       "created_at": "2026-08-22T15:17:55Z",
       "criteria": [],
@@ -7953,6 +11654,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-29T22:10:30Z",
+      "created_at": "2026-08-22T18:56:20Z",
+      "criteria": [],
+      "labels": [],
+      "number": 88869,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-19T14:16:52Z",
+      "url": "https://github.com/anthropics/claude-code/issues/88869"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-12-13T10:12:41Z",
       "created_at": "2026-08-23T20:21:05Z",
       "criteria": [],
@@ -7977,6 +11705,33 @@
       "timeline": "pending",
       "updated_at": "2026-12-13T10:12:41Z",
       "url": "https://github.com/anthropics/claude-code/issues/89062"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-08-27T20:22:07Z",
+      "created_at": "2026-08-24T02:05:58Z",
+      "criteria": [],
+      "labels": [],
+      "number": 89109,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-18T14:13:22Z",
+      "url": "https://github.com/anthropics/claude-code/issues/89109"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -8058,6 +11813,33 @@
       "timeline": "pending",
       "updated_at": "2026-12-09T14:14:27Z",
       "url": "https://github.com/anthropics/claude-code/issues/89269"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-01T10:15:51Z",
+      "created_at": "2026-08-25T00:57:07Z",
+      "criteria": [],
+      "labels": [],
+      "number": 89375,
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-10-21T14:21:15Z",
+      "url": "https://github.com/anthropics/claude-code/issues/89375"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -8451,6 +12233,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-07T10:14:35Z",
+      "created_at": "2026-08-31T06:01:24Z",
+      "criteria": [],
+      "labels": [],
+      "number": 90905,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-05T14:13:24Z",
+      "url": "https://github.com/anthropics/claude-code/issues/90905"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-11-04T22:12:55Z",
       "created_at": "2026-08-31T07:40:00Z",
       "criteria": [],
@@ -8616,6 +12425,33 @@
       "timeline": "pending",
       "updated_at": "2026-12-14T18:53:45Z",
       "url": "https://github.com/anthropics/claude-code/issues/91286"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-09T10:12:25Z",
+      "created_at": "2026-09-02T01:00:14Z",
+      "criteria": [],
+      "labels": [],
+      "number": 91360,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-09T14:10:36Z",
+      "url": "https://github.com/anthropics/claude-code/issues/91360"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -9011,33 +12847,29 @@
     },
     {
       "audit_state": "UNREVIEWED",
-      "bot": true,
       "closed_at": "2026-11-12T22:11:45Z",
       "created_at": "2026-09-07T10:44:19Z",
       "criteria": [
         "4.1.2"
       ],
       "labels": [],
-      "linked_code": false,
       "number": 92641,
-      "parent": null,
       "platforms": [
         "Windows"
       ],
       "product": "Claude Code",
       "reason": "not_planned",
       "regression_signal": false,
-      "release_signal": false,
       "repo": "anthropics/claude-code",
       "section508": [],
       "severity": "Unassessed",
-      "state": "BOT_SWEPT",
+      "state": "UNKNOWN",
       "surfaces": [
         "Desktop"
       ],
       "technologies": [],
-      "timeline": "checked",
-      "updated_at": "2026-11-12T22:11:45Z",
+      "timeline": "pending",
+      "updated_at": "2026-12-26T14:08:58Z",
       "url": "https://github.com/anthropics/claude-code/issues/92641"
     },
     {
@@ -9178,6 +13010,33 @@
       "timeline": "pending",
       "updated_at": "2026-11-15T22:12:17Z",
       "url": "https://github.com/anthropics/claude-code/issues/93126"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-09-10T11:47:49Z",
+      "created_at": "2026-09-09T15:37:07Z",
+      "criteria": [],
+      "labels": [],
+      "number": 93127,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": "not_planned",
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-11-10T14:15:23Z",
+      "url": "https://github.com/anthropics/claude-code/issues/93127"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -10664,6 +14523,33 @@
       "timeline": "pending",
       "updated_at": "2026-11-29T18:03:22Z",
       "url": "https://github.com/anthropics/claude-code/issues/97992"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-09-30T07:37:04Z",
+      "criteria": [],
+      "labels": [],
+      "number": 98349,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-11-05T16:21:02Z",
+      "url": "https://github.com/anthropics/claude-code/issues/98349"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -14302,6 +18188,33 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-11-05T02:56:20Z",
+      "criteria": [],
+      "labels": [],
+      "number": 107375,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-11-05T02:57:08Z",
+      "url": "https://github.com/anthropics/claude-code/issues/107375"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-12-24T10:12:24Z",
       "created_at": "2026-11-06T06:24:43Z",
       "criteria": [
@@ -14331,6 +18244,33 @@
       "timeline": "pending",
       "updated_at": "2026-12-24T10:12:24Z",
       "url": "https://github.com/anthropics/claude-code/issues/107855"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": null,
+      "created_at": "2026-11-06T12:41:40Z",
+      "criteria": [],
+      "labels": [],
+      "number": 107924,
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Claude Code",
+      "reason": null,
+      "regression_signal": false,
+      "repo": "anthropics/claude-code",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "OPEN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "not required",
+      "updated_at": "2026-11-06T12:42:28Z",
+      "url": "https://github.com/anthropics/claude-code/issues/107924"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -15199,7 +19139,7 @@
     },
     {
       "audit_state": "UNREVIEWED",
-      "closed_at": null,
+      "closed_at": "2026-12-25T22:13:20Z",
       "created_at": "2026-11-22T12:12:16Z",
       "criteria": [],
       "labels": [],
@@ -15208,18 +19148,18 @@
         "Linux"
       ],
       "product": "Claude Code",
-      "reason": null,
+      "reason": "not_planned",
       "regression_signal": false,
       "repo": "anthropics/claude-code",
       "section508": [],
       "severity": "Unassessed",
-      "state": "OPEN",
+      "state": "UNKNOWN",
       "surfaces": [
         "IDE"
       ],
       "technologies": [],
-      "timeline": "not required",
-      "updated_at": "2026-12-11T22:10:09Z",
+      "timeline": "pending",
+      "updated_at": "2026-12-26T10:01:50Z",
       "url": "https://github.com/anthropics/claude-code/issues/111654"
     },
     {
@@ -15793,7 +19733,7 @@
       ],
       "technologies": [],
       "timeline": "not required",
-      "updated_at": "2026-12-05T15:57:00Z",
+      "updated_at": "2026-12-25T22:07:58Z",
       "url": "https://github.com/anthropics/claude-code/issues/114234"
     },
     {
@@ -15821,7 +19761,7 @@
         "Screen reader"
       ],
       "timeline": "not required",
-      "updated_at": "2026-12-06T10:48:08Z",
+      "updated_at": "2026-12-26T10:08:42Z",
       "url": "https://github.com/anthropics/claude-code/issues/114379"
     },
     {
@@ -19806,6 +23746,69 @@
     },
     {
       "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2025-09-29T14:35:29Z",
+      "created_at": "2025-09-27T09:04:13Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 4345,
+      "parent": null,
+      "platforms": [
+        "macOS"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Voice control"
+      ],
+      "timeline": "checked",
+      "updated_at": "2025-09-29T14:35:29Z",
+      "url": "https://github.com/openai/codex/issues/4345"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "bot": false,
+      "closed_at": "2025-11-15T18:56:40Z",
+      "created_at": "2025-11-01T16:46:46Z",
+      "criteria": [],
+      "labels": [],
+      "linked_code": false,
+      "number": 6088,
+      "parent": null,
+      "parent_state": "parent outside sample",
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "duplicate",
+      "regression_signal": false,
+      "release_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "DUPLICATE",
+      "surfaces": [
+        "Unknown"
+      ],
+      "technologies": [
+        "Voice control"
+      ],
+      "timeline": "checked",
+      "updated_at": "2025-11-22T16:56:51Z",
+      "url": "https://github.com/openai/codex/issues/6088"
+    },
+    {
+      "audit_state": "UNREVIEWED",
       "closed_at": "2026-05-10T04:14:31Z",
       "created_at": "2026-02-04T03:52:04Z",
       "criteria": [
@@ -20899,6 +24902,33 @@
       "timeline": "pending",
       "updated_at": "2026-11-27T14:41:56Z",
       "url": "https://github.com/openai/codex/issues/22817"
+    },
+    {
+      "audit_state": "UNREVIEWED",
+      "closed_at": "2026-05-16T03:18:52Z",
+      "created_at": "2026-05-16T02:40:17Z",
+      "criteria": [],
+      "labels": [],
+      "number": 22942,
+      "platforms": [
+        "Unknown"
+      ],
+      "product": "OpenAI Codex",
+      "reason": "completed",
+      "regression_signal": false,
+      "repo": "openai/codex",
+      "section508": [],
+      "severity": "Unassessed",
+      "state": "UNKNOWN",
+      "surfaces": [
+        "CLI"
+      ],
+      "technologies": [
+        "Screen reader"
+      ],
+      "timeline": "pending",
+      "updated_at": "2026-05-16T03:18:52Z",
+      "url": "https://github.com/openai/codex/issues/22942"
     },
     {
       "audit_state": "UNREVIEWED",
@@ -29725,24 +33755,24 @@
       "status": "partial",
       "streams": {
         "at": {
-          "before": "2026-04-30T15:07:03Z",
-          "through": "2026-12-25T17:56:19Z"
+          "before": "2026-01-27T14:20:39Z",
+          "through": "2026-12-26T16:58:45Z"
         },
         "display": {
-          "before": "2026-03-22T14:18:56Z",
-          "through": "2026-12-25T17:56:19Z"
+          "before": null,
+          "through": "2026-12-26T16:58:45Z"
         },
         "labels": {
-          "before": "2026-10-10T14:19:57Z",
-          "through": "2026-12-25T17:56:19Z"
+          "before": "2026-08-26T14:23:49Z",
+          "through": "2026-12-26T16:58:45Z"
         },
         "speech": {
-          "before": "2026-11-14T14:14:06Z",
-          "through": "2026-12-25T17:56:19Z"
+          "before": "2026-09-17T14:17:53Z",
+          "through": "2026-12-26T16:58:45Z"
         },
         "ui": {
-          "before": "2026-04-25T14:34:02Z",
-          "through": "2026-12-25T17:56:19Z"
+          "before": "2026-02-14T14:16:31Z",
+          "through": "2026-12-26T16:58:45Z"
         }
       }
     },
@@ -29750,27 +33780,27 @@
       "failed": [],
       "product": "OpenAI Codex",
       "repo": "openai/codex",
-      "status": "partial",
+      "status": "searched",
       "streams": {
         "at": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         },
         "display": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         },
         "labels": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         },
         "speech": {
-          "before": "2026-06-04T19:16:29Z",
-          "through": "2026-12-25T17:56:19Z"
+          "before": null,
+          "through": "2026-12-26T16:58:45Z"
         },
         "ui": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         }
       }
     },
@@ -29782,23 +33812,23 @@
       "streams": {
         "at": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         },
         "display": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         },
         "labels": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         },
         "speech": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         },
         "ui": {
           "before": null,
-          "through": "2026-12-25T17:56:19Z"
+          "through": "2026-12-26T16:58:45Z"
         }
       }
     }

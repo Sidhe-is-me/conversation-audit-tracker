@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T17:56:19Z",
+  "checked_at": "2026-12-26T16:58:45Z",
   "items": [
     {
       "id": "chatgpt-warning",
@@ -3239,6 +3239,34 @@
   "issues": [
     {
       "repo": "anthropics/claude-code",
+      "number": 247,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/247",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 942,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/942",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 1547,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/1547",
@@ -3253,10 +3281,189 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 2237,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/2237",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 3412,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/3412",
       "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 4857,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/4857",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 5134,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/5134",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 5586,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/5586",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 7858,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/7858",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 8508,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/8508",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 9158,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/9158",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 9307,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/9307",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 9526,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/9526",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 10168,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/10168",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 10340,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/10340",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 10850,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/10850",
+      "state": "DUPLICATE",
       "platforms": [
         "macOS"
       ],
@@ -3283,6 +3490,62 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 12037,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/12037",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 12898,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/12898",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 13074,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/13074",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 13183,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/13183",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 13504,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/13504",
@@ -3299,6 +3562,72 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 13848,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/13848",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 13965,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/13965",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "IDE",
+        "Mobile"
+      ],
+      "criteria": [
+        "1.3.1",
+        "1.4.3",
+        "1.4.11",
+        "2.4.7"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 14404,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/14404",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.4.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 15915,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/15915",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 16514,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/16514",
@@ -3311,6 +3640,151 @@
       ],
       "criteria": [
         "1.4.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 17193,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/17193",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 17779,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/17779",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 17918,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/17918",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 20196,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/20196",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 20395,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/20395",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 20442,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/20442",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 20504,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/20504",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 20509,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/20509",
+      "state": "BOT_SWEPT",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 21149,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/21149",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 21175,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/21175",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "1.3.1"
       ]
     },
     {
@@ -3346,6 +3820,36 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 23349,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/23349",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 23612,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/23612",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 23874,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/23874",
@@ -3357,6 +3861,54 @@
         "IDE"
       ],
       "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 23954,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/23954",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 24563,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/24563",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 24945,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/24945",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
     },
     {
       "repo": "anthropics/claude-code",
@@ -3374,10 +3926,66 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 25056,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/25056",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 25095,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/25095",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 25101,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/25101",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 25785,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/25785",
       "state": "BOT_SWEPT",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 25786,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/25786",
+      "state": "DUPLICATE",
       "platforms": [
         "Windows"
       ],
@@ -3404,6 +4012,21 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 25856,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/25856",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 26293,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/26293",
@@ -3418,6 +4041,138 @@
       "criteria": [
         "1.4.3"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 26646,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/26646",
+      "state": "DUPLICATE",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 26701,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/26701",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 26730,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/26730",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 27357,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/27357",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 28058,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/28058",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 28130,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/28130",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 28131,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/28131",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 28742,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/28742",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 29065,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/29065",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -3437,6 +4192,171 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 29946,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/29946",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 30099,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/30099",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 30368,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/30368",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 30406,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/30406",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 31477,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/31477",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "Web"
+      ],
+      "criteria": [
+        "1.3.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 31632,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/31632",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 32006,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/32006",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 32907,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/32907",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 32948,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/32948",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 33014,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/33014",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 33274,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/33274",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 33361,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/33361",
@@ -3449,6 +4369,38 @@
         "CLI"
       ],
       "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 33452,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/33452",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 34513,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/34513",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
     },
     {
       "repo": "anthropics/claude-code",
@@ -3480,6 +4432,23 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 35251,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/35251",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI",
+        "IDE"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 35257,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/35257",
@@ -3494,6 +4463,24 @@
       "criteria": [
         "1.1.1",
         "2.1.1",
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 35263,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/35263",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop",
+        "Mobile"
+      ],
+      "criteria": [
         "4.1.2"
       ]
     },
@@ -3515,6 +4502,20 @@
         "2.4.3",
         "4.1.2"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 35510,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/35510",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -3546,6 +4547,23 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 35962,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/35962",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": [
+        "2.1.1",
+        "2.4.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 36055,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/36055",
@@ -3559,6 +4577,37 @@
         "CLI",
         "IDE",
         "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 36522,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/36522",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 36765,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/36765",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -3590,6 +4639,52 @@
         "IDE"
       ],
       "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 37367,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/37367",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 37403,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/37403",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "4.1.3"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 37412,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/37412",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
     },
     {
       "repo": "anthropics/claude-code",
@@ -3658,6 +4753,38 @@
       "state": "UNKNOWN",
       "platforms": [
         "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 39495,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/39495",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 39900,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/39900",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
       ],
       "surfaces": [
         "CLI"
@@ -3770,6 +4897,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 41395,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/41395",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 41519,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/41519",
@@ -3817,6 +4958,20 @@
         "1.3.1",
         "2.1.1"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 42684,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/42684",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -3883,6 +5038,36 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 43347,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/43347",
+      "state": "UNKNOWN",
+      "platforms": [
+        "iOS"
+      ],
+      "surfaces": [
+        "Mobile"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 43491,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/43491",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 43543,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/43543",
@@ -3896,6 +5081,37 @@
       "criteria": [
         "2.1.1"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 43780,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/43780",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": [
+        "2.1.1",
+        "4.1.2"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 44510,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/44510",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -3942,6 +5158,22 @@
         "CLI"
       ],
       "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 45742,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/45742",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
     },
     {
       "repo": "anthropics/claude-code",
@@ -4000,6 +5232,22 @@
         "CLI"
       ],
       "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 47594,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/47594",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "4.1.2"
+      ]
     },
     {
       "repo": "anthropics/claude-code",
@@ -4127,6 +5375,20 @@
       "number": 49602,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/49602",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 50179,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/50179",
       "state": "UNKNOWN",
       "platforms": [
         "Unknown"
@@ -4301,6 +5563,20 @@
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/54116",
       "state": "DUPLICATE",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 54173,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/54173",
+      "state": "UNKNOWN",
       "platforms": [
         "Unknown"
       ],
@@ -5014,6 +6290,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 64020,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/64020",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 64469,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/64469",
@@ -5058,6 +6348,34 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 64727,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/64727",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 64730,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/64730",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 64930,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/64930",
@@ -5088,6 +6406,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 65929,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/65929",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 66275,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/66275",
@@ -5110,6 +6442,20 @@
       "state": "UNKNOWN",
       "platforms": [
         "Linux"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 66507,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/66507",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
       ],
       "surfaces": [
         "IDE"
@@ -5158,6 +6504,20 @@
       "surfaces": [
         "CLI",
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 66996,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/66996",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -5226,6 +6586,20 @@
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/67598",
       "state": "DUPLICATE",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 67711,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/67711",
+      "state": "UNKNOWN",
       "platforms": [
         "Linux"
       ],
@@ -5312,6 +6686,34 @@
       "criteria": [
         "1.4.3"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 69625,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/69625",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 69674,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/69674",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -5569,6 +6971,21 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 70736,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/70736",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Desktop",
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 70955,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/70955",
@@ -5593,6 +7010,20 @@
       "surfaces": [
         "CLI",
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 71219,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/71219",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -5662,6 +7093,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 71786,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/71786",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 71944,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/71944",
@@ -5690,6 +7135,20 @@
         "1.3.1",
         "2.2.2"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 72159,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/72159",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -5752,6 +7211,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 72629,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/72629",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 72698,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/72698",
@@ -5808,6 +7281,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 73529,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/73529",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 73530,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/73530",
@@ -5821,6 +7308,20 @@
       "criteria": [
         "2.1.1"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 73738,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/73738",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -5997,6 +7498,22 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 74895,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/74895",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": [
+        "2.1.1"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 74897,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/74897",
@@ -6064,6 +7581,20 @@
       "surfaces": [
         "CLI",
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 75920,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/75920",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -6138,6 +7669,20 @@
       "surfaces": [
         "IDE",
         "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 76781,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/76781",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -6225,6 +7770,20 @@
       "number": 77394,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/77394",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 77457,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/77457",
       "state": "UNKNOWN",
       "platforms": [
         "macOS"
@@ -6325,6 +7884,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 78456,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/78456",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 78506,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/78506",
@@ -6350,6 +7923,20 @@
       ],
       "surfaces": [
         "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 78634,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/78634",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -6403,6 +7990,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 78854,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/78854",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 79372,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/79372",
@@ -6430,6 +8031,20 @@
       "criteria": [
         "1.3.1"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 79632,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/79632",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -6478,6 +8093,51 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 80450,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/80450",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows",
+        "iOS",
+        "Android"
+      ],
+      "surfaces": [
+        "CLI",
+        "Mobile"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 80464,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/80464",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 80771,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/80771",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 81272,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/81272",
@@ -6498,6 +8158,20 @@
       "state": "UNKNOWN",
       "platforms": [
         "Windows",
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 81717,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/81717",
+      "state": "UNKNOWN",
+      "platforms": [
         "Linux"
       ],
       "surfaces": [
@@ -6612,6 +8286,34 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 82329,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/82329",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 82434,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/82434",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 82559,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/82559",
@@ -6625,6 +8327,21 @@
       "criteria": [
         "4.1.2"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 83067,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/83067",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI",
+        "Desktop"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -6645,6 +8362,20 @@
         "4.1.2",
         "4.1.3"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 83176,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/83176",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -6680,6 +8411,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 83370,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/83370",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 83508,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/83508",
@@ -6703,6 +8448,20 @@
       ],
       "surfaces": [
         "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 83657,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/83657",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -6785,6 +8544,34 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 84239,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/84239",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 84283,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/84283",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 84347,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/84347",
@@ -6827,6 +8614,20 @@
       "criteria": [
         "2.1.1"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 84679,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/84679",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -6924,9 +8725,65 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 85682,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/85682",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 85773,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/85773",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 85780,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/85780",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 85790,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/85790",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 85814,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/85814",
       "state": "UNKNOWN",
       "platforms": [
         "macOS"
@@ -6952,12 +8809,54 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 85945,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/85945",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "Desktop"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 85972,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/85972",
       "state": "UNKNOWN",
       "platforms": [
         "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 85974,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/85974",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 85975,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/85975",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
       ],
       "surfaces": [
         "CLI"
@@ -7252,6 +9151,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 88547,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/88547",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 88839,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/88839",
@@ -7266,12 +9179,40 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 88869,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/88869",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 89062,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/89062",
       "state": "UNKNOWN",
       "platforms": [
         "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 89109,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/89109",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
       ],
       "surfaces": [
         "CLI"
@@ -7321,6 +9262,20 @@
       "criteria": [
         "1.4.3"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 89375,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/89375",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Windows"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -7532,6 +9487,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 90905,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/90905",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 90922,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/90922",
@@ -7612,6 +9581,20 @@
       "state": "UNKNOWN",
       "platforms": [
         "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 91360,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/91360",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
       ],
       "surfaces": [
         "CLI"
@@ -7831,7 +9814,7 @@
       "number": 92641,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/92641",
-      "state": "BOT_SWEPT",
+      "state": "UNKNOWN",
       "platforms": [
         "Windows"
       ],
@@ -7909,6 +9892,20 @@
       ],
       "surfaces": [
         "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 93127,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/93127",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "Unknown"
       ],
       "criteria": []
     },
@@ -8695,6 +10692,20 @@
       "criteria": [
         "2.4.3"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 98349,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/98349",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -10593,6 +12604,20 @@
     },
     {
       "repo": "anthropics/claude-code",
+      "number": 107375,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/107375",
+      "state": "OPEN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "anthropics/claude-code",
       "number": 107855,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/107855",
@@ -10607,6 +12632,20 @@
         "4.1.2",
         "4.1.3"
       ]
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "number": 107924,
+      "product": "Claude Code",
+      "url": "https://github.com/anthropics/claude-code/issues/107924",
+      "state": "OPEN",
+      "platforms": [
+        "Linux"
+      ],
+      "surfaces": [
+        "CLI"
+      ],
+      "criteria": []
     },
     {
       "repo": "anthropics/claude-code",
@@ -11071,7 +13110,7 @@
       "number": 111654,
       "product": "Claude Code",
       "url": "https://github.com/anthropics/claude-code/issues/111654",
-      "state": "OPEN",
+      "state": "UNKNOWN",
       "platforms": [
         "Linux"
       ],
@@ -13371,6 +15410,34 @@
     },
     {
       "repo": "openai/codex",
+      "number": 4345,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/4345",
+      "state": "UNKNOWN",
+      "platforms": [
+        "macOS"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 6088,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/6088",
+      "state": "DUPLICATE",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "Unknown"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
       "number": 10588,
       "product": "OpenAI Codex",
       "url": "https://github.com/openai/codex/issues/10588",
@@ -13932,6 +15999,20 @@
       "surfaces": [
         "Desktop",
         "IDE"
+      ],
+      "criteria": []
+    },
+    {
+      "repo": "openai/codex",
+      "number": 22942,
+      "product": "OpenAI Codex",
+      "url": "https://github.com/openai/codex/issues/22942",
+      "state": "UNKNOWN",
+      "platforms": [
+        "Unknown"
+      ],
+      "surfaces": [
+        "CLI"
       ],
       "criteria": []
     },
@@ -18803,33 +20884,33 @@
       "name": "ChatGPT",
       "kind": "reports",
       "status": "unavailable",
-      "attempt": "2026-12-25T17:56:17+00:00",
+      "attempt": "2026-12-26T16:58:43+00:00",
       "lastGood": null,
-      "capture": "2026-12-25T17:56:17+00:00",
+      "capture": "2026-12-26T16:58:43+00:00",
       "rows": 0,
       "failed": true,
-      "lastFailure": "2026-12-25T17:56:17+00:00",
+      "lastFailure": "2026-12-26T16:58:43+00:00",
       "recovered": null
     },
     {
       "name": "Claude",
       "kind": "reports",
       "status": "unavailable",
-      "attempt": "2026-12-25T17:56:17+00:00",
+      "attempt": "2026-12-26T16:58:43+00:00",
       "lastGood": null,
-      "capture": "2026-12-25T17:56:17+00:00",
+      "capture": "2026-12-26T16:58:43+00:00",
       "rows": 0,
       "failed": true,
-      "lastFailure": "2026-12-25T17:56:17+00:00",
+      "lastFailure": "2026-12-26T16:58:43+00:00",
       "recovered": null
     },
     {
       "name": "Gemini",
       "kind": "reports",
       "status": "checked",
-      "attempt": "2026-12-25T17:56:17+00:00",
-      "lastGood": "2026-12-25T17:56:17+00:00",
-      "capture": "2026-12-25T17:56:17+00:00",
+      "attempt": "2026-12-26T16:58:43+00:00",
+      "lastGood": "2026-12-26T16:58:43+00:00",
+      "capture": "2026-12-26T16:58:43+00:00",
       "rows": 50,
       "failed": false,
       "lastFailure": null,
@@ -18839,21 +20920,21 @@
       "name": "Grok",
       "kind": "reports",
       "status": "unavailable",
-      "attempt": "2026-12-25T17:56:17+00:00",
+      "attempt": "2026-12-26T16:58:43+00:00",
       "lastGood": null,
-      "capture": "2026-12-25T17:56:17+00:00",
+      "capture": "2026-12-26T16:58:43+00:00",
       "rows": 0,
       "failed": true,
-      "lastFailure": "2026-12-25T17:56:17+00:00",
+      "lastFailure": "2026-12-26T16:58:43+00:00",
       "recovered": null
     },
     {
       "name": "Microsoft Copilot",
       "kind": "reports",
       "status": "checked",
-      "attempt": "2026-12-25T17:56:17+00:00",
-      "lastGood": "2026-12-25T17:56:17+00:00",
-      "capture": "2026-12-25T17:56:17+00:00",
+      "attempt": "2026-12-26T16:58:43+00:00",
+      "lastGood": "2026-12-26T16:58:43+00:00",
+      "capture": "2026-12-26T16:58:43+00:00",
       "rows": 87,
       "failed": false,
       "lastFailure": null,
@@ -18863,22 +20944,22 @@
       "name": "Perplexity",
       "kind": "reports",
       "status": "unavailable",
-      "attempt": "2026-12-25T17:56:17+00:00",
+      "attempt": "2026-12-26T16:58:43+00:00",
       "lastGood": null,
-      "capture": "2026-12-25T17:56:17+00:00",
+      "capture": "2026-12-26T16:58:43+00:00",
       "rows": 0,
       "failed": true,
-      "lastFailure": "2026-12-25T17:56:17+00:00",
+      "lastFailure": "2026-12-26T16:58:43+00:00",
       "recovered": null
     },
     {
       "name": "anthropics/claude-code",
       "kind": "tickets",
       "status": "searches completed · older issues pending",
-      "attempt": "2026-12-25T17:56:19Z",
-      "lastGood": "2026-12-25T17:56:19Z",
-      "capture": "2026-12-25T17:56:19Z",
-      "rows": 610,
+      "attempt": "2026-12-26T16:58:45Z",
+      "lastGood": "2026-12-26T16:58:45Z",
+      "capture": "2026-12-26T16:58:45Z",
+      "rows": 749,
       "failed": false,
       "lastFailure": null,
       "recovered": null
@@ -18886,11 +20967,11 @@
     {
       "name": "openai/codex",
       "kind": "tickets",
-      "status": "searches completed · older issues pending",
-      "attempt": "2026-12-25T17:56:19Z",
-      "lastGood": "2026-12-25T17:56:19Z",
-      "capture": "2026-12-25T17:56:19Z",
-      "rows": 372,
+      "status": "searched",
+      "attempt": "2026-12-26T16:58:45Z",
+      "lastGood": "2026-12-26T16:58:45Z",
+      "capture": "2026-12-26T16:58:45Z",
+      "rows": 375,
       "failed": false,
       "lastFailure": null,
       "recovered": null
@@ -18899,9 +20980,9 @@
       "name": "google-gemini/gemini-cli",
       "kind": "tickets",
       "status": "searched",
-      "attempt": "2026-12-25T17:56:19Z",
-      "lastGood": "2026-12-25T17:56:19Z",
-      "capture": "2026-12-25T17:56:19Z",
+      "attempt": "2026-12-26T16:58:45Z",
+      "lastGood": "2026-12-26T16:58:45Z",
+      "capture": "2026-12-26T16:58:45Z",
       "rows": 63,
       "failed": false,
       "lastFailure": null,
